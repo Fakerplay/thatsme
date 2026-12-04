@@ -12,4 +12,19 @@ const projects = defineCollection({
     message: 'Every project visual needs a matching caption.',
   }),
 });
-export const collections = { projects };
+
+const blog = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/blog' }),
+  schema: z.object({
+    title: z.string().min(1),
+    description: z.string().min(1).max(170),
+    slug: z.string().min(1),
+    category: z.string().min(1),
+    keywords: z.array(z.string()).default([]),
+    pubDate: z.coerce.date(),
+    updatedDate: z.coerce.date().optional(),
+    readTime: z.string().default('6 min read'),
+  }),
+});
+
+export const collections = { projects, blog };

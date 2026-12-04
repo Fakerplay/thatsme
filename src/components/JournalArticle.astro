@@ -1,12 +1,13 @@
 ---
 import Portfolio from '../layouts/Portfolio.astro';
 import {origin} from '../lib/seo.js';
-const {slug,title,description,shareImage,shareAlt,published='2026-11-09',keywords=[],projectUrl,projectLabel,ctaText='Open the tool',readTime='1 min read',section='journal'}=Astro.props;
+const {slug,title,description,shareImage='/assets/og-g1-yellow.jpg',shareAlt='Shubham Shinde — design, art direction and hands-on work',published='2026-12-04',keywords=[],projectUrl='/contact/',projectLabel='Have a brand or website to build?',ctaText='Start a project',readTime='6 min read',section='journal',eyebrow,structuredData:providedStructuredData}=Astro.props;
+const isBlog=section==='blog';
 const canonical=new URL(`${section}/${slug}/`,origin).href;
 const imageUrl=new URL(shareImage,origin).href;
 const linkedInShare='https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(canonical);
 const xShare='https://twitter.com/intent/tweet?text='+encodeURIComponent(title+' — a design and AI-making note by Shubham Shinde')+'&url='+encodeURIComponent(canonical);
-const structuredData={
+const articleSchema={
   '@type':'BlogPosting',
   '@id':canonical+'#article',
   headline:title,
@@ -17,17 +18,18 @@ const structuredData={
   author:{'@id':new URL('#person',origin).href},
   publisher:{'@id':new URL('#person',origin).href},
   mainEntityOfPage:{'@type':'WebPage','@id':canonical},
-  isPartOf:section==='journal'?{'@type':'Blog','@id':new URL('journal/',origin).href+'#journal','name':'Notes on design and making'}:{'@type':'CollectionPage','@id':new URL('experiments/',origin).href+'#experiments','name':'Experiments by Shubham Shinde'},
+  isPartOf:isBlog?{'@type':'Blog','@id':new URL('blog/',origin).href+'#blog','name':'Writing by Shubham Shinde'}:section==='journal'?{'@type':'Blog','@id':new URL('journal/',origin).href+'#journal','name':'Notes on design and making'}:{'@type':'CollectionPage','@id':new URL('experiments/',origin).href+'#experiments','name':'Experiments by Shubham Shinde'},
   keywords,
   inLanguage:'en',
   about:[{'@type':'Thing','name':'AI-assisted design'},{'@type':'Thing','name':'Creative technology'}]
 };
+const structuredData=providedStructuredData||articleSchema;
 ---
-<Portfolio page={section} route={`${section}/${slug}/`} title={title+' — Shubham Shinde'} description={description} socialImage={shareImage} socialImageAlt={shareAlt} structuredData={structuredData}>
+<Portfolio page={isBlog?'blog-article':section} route={`${section}/${slug}/`} title={title+' — Shubham Shinde'} description={description} socialImage={shareImage} socialImageAlt={shareAlt} structuredData={structuredData}>
   <article class="jr">
     <header class="jr-head">
-      <a class="jr-back" href={`/${section}/`}><span aria-hidden="true">←</span> {section === 'experiments' ? 'Experiments' : 'Journal'}</a>
-      <p class="jr-eyebrow">Experiment · Diwali 2026</p>
+      <a class="jr-back" href={`/${section}/`}><span aria-hidden="true">←</span> {section === 'experiments' ? 'Experiments' : isBlog ? 'Blog' : 'Journal'}</a>
+      <p class="jr-eyebrow">{eyebrow || (isBlog ? 'Notes on design and making' : 'Experiment · Diwali 2026')}</p>
       <h1>{title}</h1>
       <p class="jr-deck">{description}</p>
       <div class="jr-byline">
@@ -41,7 +43,7 @@ const structuredData={
     </div>
     <div class="jr-foot">
       <div class="jr-try">
-        <div><p class="jr-eyebrow">Made with AI · Directed by me</p><h2>{projectLabel}</h2></div>
+        <div><p class="jr-eyebrow">{isBlog ? 'Work with me' : 'Made with AI · Directed by me'}</p><h2>{projectLabel}</h2></div>
         <a class="case-index-primary" href={projectUrl} target={projectUrl.startsWith('http')?'_blank':undefined} rel={projectUrl.startsWith('http')?'noopener noreferrer':undefined}>{ctaText} ↗</a>
       </div>
     </div>

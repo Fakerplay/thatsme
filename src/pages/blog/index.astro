@@ -1,0 +1,19 @@
+---
+import Portfolio from '../../layouts/Portfolio.astro';
+import { getCollection } from 'astro:content';
+
+const posts = (await getCollection('blog')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+---
+<Portfolio page="blog" route="blog/" title="Notes on Brand Identity and Website Design — Shubham Shinde" description="Practical notes on brand identity, website design and art direction, grounded in selected projects by Shubham Shinde.">
+  <section class="page-intro launch-intro"><p class="eyebrow">Ideas from the work</p><h1>Notes on design<br />and making.</h1><p>Useful answers, drawn from real projects and the decisions behind them.</p></section>
+  <section class="launch-list" aria-label="Articles">
+    {posts.map((post, index) => (
+      <article class="launch-list-item">
+        <span class="launch-index">{String(index + 1).padStart(2, '0')}</span>
+        <div class="launch-list-copy"><p class="launch-kicker">{post.data.category} · {post.data.readTime}</p><h2><a href={`/blog/${post.data.slug}/`}>{post.data.title}</a></h2><p>{post.data.description}</p></div>
+        <a class="launch-read" href={`/blog/${post.data.slug}/`} aria-label={`Read ${post.data.title}`}>Read <span aria-hidden="true">↗</span></a>
+      </article>
+    ))}
+  </section>
+  <section class="launch-end"><p>Have a project in mind?</p><a class="btn fx-93" href="/contact/"><span class="btn-label">Start a project</span></a></section>
+</Portfolio>

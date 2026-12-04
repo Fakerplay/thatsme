@@ -8,11 +8,12 @@ import data from '../data/portfolio.json';
 import mobileMedia from '../data/mobile-media.json';
 import { PROJECTS } from '../lib/projects.js';
 import { metadata, origin } from '../lib/seo.js';
+import launchStyles from '../styles/launch-pages.css?url';
 const { page, title, description, route='', project, preview=false, socialImage, socialImageAlt, structuredData } = Astro.props;
 const { canonical, hero, graph } = metadata({page,title,description,route,project});
 const shareImage = socialImage || hero;
 const shareAlt = socialImageAlt || (project?project.title+' — selected project visual':'Illustrated introduction to Shubham Shinde, designer and art director');
-const pageGraph = structuredData ? [...graph, structuredData] : graph;
+const pageGraph = structuredData ? [...graph, ...(Array.isArray(structuredData) ? structuredData : [structuredData])] : graph;
 const base = route ? '../'.repeat(route.split('/').filter(Boolean).length) : './';
 const clientData = JSON.stringify({A:data.A,M:{v:mobileMedia.videos,a:mobileMedia.anim},PROJECTS:PROJECTS.map(({id,title,desc,role,body,ownership,category})=>({id,title,desc,role,body,ownership,category}))}).replace(/</g,'\\u003c');
 ---
@@ -28,8 +29,9 @@ const clientData = JSON.stringify({A:data.A,M:{v:mobileMedia.videos,a:mobileMedi
   <title>{title}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
-  <meta property="og:type" content={page==='journal' && structuredData ? 'article' : 'website'} />
+  <meta property="og:type" content={(page==='journal'||page==='blog-article') && structuredData ? 'article' : 'website'} />
   <meta property="og:site_name" content="Shubham Shinde" />
+  <meta property="og:locale" content="en_IN" />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
@@ -43,6 +45,7 @@ const clientData = JSON.stringify({A:data.A,M:{v:mobileMedia.videos,a:mobileMedi
   <script is:inline type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':pageGraph}).replace(/</g,'\\u003c')} />
   <noscript><style is:global>.option-enter{opacity:1!important;transform:none!important}.motion-toggle,.rail-prev,.rail-next,.filter-bar{display:none!important}.case-media-open{cursor:default}</style></noscript>
   {page==='home' && <link rel="stylesheet" href="assets/home-intro.css?v=1" />}
+  {['home','services','contact','blog','blog-article'].includes(page) && <link rel="stylesheet" href={launchStyles} />}
 </head>
 <body data-page={page}>
   {page==='home' && <script is:inline src="assets/home-intro.js?v=1"></script>}
@@ -52,6 +55,6 @@ const clientData = JSON.stringify({A:data.A,M:{v:mobileMedia.videos,a:mobileMedi
   {!preview && <Postcard />}
   <script id="portfolio-client-data" is:inline type="application/json" set:html={clientData} />
   <script>import '../scripts/interactions.js';</script>
-  {!preview && process.env.VERCEL === '1' && <Fragment><script is:inline>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script><script is:inline defer src="/_vercel/insights/script.js"></script><script is:inline>window.si=window.si||function(){(window.siq=window.siq||[]).push(arguments);};</script><script is:inline defer src="/_vercel/speed-insights/script.js"></script><script is:inline defer src="/assets/track.js?v=1"></script></Fragment>}
+  {!preview && process.env.VERCEL === '1' && <Fragment><script is:inline>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script><script is:inline defer src="/_vercel/insights/script.js"></script><script is:inline>window.si=window.si||function(){(window.siq=window.siq||[]).push(arguments);};</script><script is:inline defer src="/_vercel/speed-insights/script.js"></script><script is:inline defer src="/assets/track.js?v=2"></script></Fragment>}
 </body>
 </html>

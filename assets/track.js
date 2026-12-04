@@ -10,6 +10,11 @@
     var href = el.getAttribute('href') || '';
     var text = (el.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60);
     if (href.indexOf('mailto:') === 0) return send('Email click', { from: page(), label: text });
+    var destination;
+    try { destination = new URL(href, location.href); } catch (e) { destination = null; }
+    if (destination && destination.origin === location.origin && /^\/contact\/?$/.test(destination.pathname)) return send('Start project click', { from: page(), label: text });
+    if (destination && destination.origin === location.origin && /^\/services\/?$/.test(destination.pathname)) return send('Services click', { from: page(), label: text });
+    if (destination && destination.origin === location.origin && /^\/blog\/?$/.test(destination.pathname)) return send('Blog index click', { from: page(), label: text });
     if (/resume/i.test(href)) return send('Resume click', { from: page() });
     if (/behance\.net/.test(href)) return send('Behance click', { from: page() });
     if (/linkedin\.com/.test(href)) return send('LinkedIn click', { from: page() });
@@ -18,8 +23,8 @@
       return send('Case study click', { project: slug, from: page() });
     }
     if (el.id === 'search-toggle' || el.id === 'mobile-search') return send('Ask chat opened', { from: page() });
-    if (/^https?:\/\//.test(href) && el.hostname !== location.hostname) {
-      return send('Outbound click', { host: el.hostname, from: page() });
+    if (destination && /^https?:$/.test(destination.protocol) && destination.hostname !== location.hostname) {
+      return send('Outbound click', { host: destination.hostname, from: page() });
     }
   }, { capture: true, passive: true });
 })();

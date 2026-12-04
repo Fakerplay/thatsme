@@ -1,0 +1,32 @@
+---
+import Portfolio from '../layouts/Portfolio.astro';
+import { origin } from '../lib/seo.js';
+
+const serviceTypes = [
+  { id: 'brand-identity', name: 'Brand identity', text: 'A visual identity that gives the business a clear point of view and helps the team use it consistently.', links: [{ href: '/project/vistara/', label: 'Studio Vistara — identity across touchpoints' }, { href: '/project/daulat/', label: 'Daulat — illustration and digital expression' }] },
+  { id: 'website-design', name: 'Website design', text: 'Page structure, visual direction and responsive design that make the offer easier to understand and act on.', links: [{ href: '/project/daulat/', label: 'Daulat — wealth-management website' }, { href: '/project/wizcrm/', label: 'WizCRM — product landing page' }] },
+  { id: 'art-direction-motion', name: 'Art direction and motion', text: 'A visual direction for a brand, campaign or film, with motion used to make the story and information clearer.', links: [{ href: '/project/ecolab/', label: 'Ecolab — campaign and event work' }, { href: '/project/indentured/', label: 'Indentured — film and visual storytelling' }] },
+];
+const serviceSchema = serviceTypes.map((service) => ({
+  '@type': 'Service',
+  '@id': new URL(`services/#${service.id}`, origin).href,
+  name: service.name,
+  description: service.text,
+  provider: { '@id': new URL('#person', origin).href },
+  areaServed: { '@type': 'Country', name: 'India' },
+  url: new URL(`services/#${service.id}`, origin).href,
+}));
+---
+<Portfolio page="services" route="services/" title="Brand Identity, Website Design & Art Direction — Shubham Shinde" description="Brand identity, website design, art direction and motion for businesses in Bengaluru and across India. Explore selected projects and ways to work together." structuredData={serviceSchema}>
+  <section class="page-intro launch-intro"><p class="eyebrow">Ways to work together</p><h1>Good design makes<br />the next step clear.</h1><p>Brand identity, website design and art direction, shaped around what the project needs.</p></section>
+  <section class="launch-services" aria-label="Services">
+    {serviceTypes.map((service, index) => (
+      <article class="launch-service" id={service.id}>
+        <span class="launch-index">{String(index + 1).padStart(2, '0')}</span>
+        <div><h2>{service.name}</h2><p>{service.text}</p><nav aria-label={`${service.name} projects`}>{service.links.map((link) => <a href={link.href}>{link.label} <span aria-hidden="true">↗</span></a>)}</nav></div>
+      </article>
+    ))}
+  </section>
+  <section class="launch-process"><p class="eyebrow">A clear start</p><h2>First, the brief.<br />Then the right scope.</h2><div><p>Share what you are building, who it is for, what is not working yet and where the work needs to show up. We can use that to agree the deliverables, timeline and fee before the project begins.</p><p>No package is assumed in advance; the scope follows the actual job.</p></div></section>
+  <section class="launch-end"><p>Have a project in mind?</p><a class="btn fx-93" href="/contact/"><span class="btn-label">Start a project</span></a></section>
+</Portfolio>
