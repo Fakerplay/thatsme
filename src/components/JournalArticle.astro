@@ -1,8 +1,9 @@
 ---
 import Portfolio from '../layouts/Portfolio.astro';
 import {origin} from '../lib/seo.js';
-const {slug,title,description,shareImage='/assets/og-g1-yellow.jpg',shareAlt='Shubham Shinde — design, art direction and hands-on work',published='2026-12-04',keywords=[],projectUrl='/contact/',projectLabel='Have a brand or website to build?',ctaText='Start a project',readTime='6 min read',section='journal',eyebrow,structuredData:providedStructuredData}=Astro.props;
+const {slug,title,seoTitle,author='Shubham Shinde',description,shareImage='/assets/og-g1-yellow.jpg',shareAlt='Shubham Shinde — design, art direction and hands-on work',published='2026-12-04',keywords=[],projectUrl='/contact/',projectLabel='Have a brand or website to build?',ctaText='Start a project',readTime='6 min read',section='journal',eyebrow,structuredData:providedStructuredData}=Astro.props;
 const isBlog=section==='blog';
+const pageTitle=seoTitle||title+' — Shubham Shinde';
 const canonical=new URL(`${section}/${slug}/`,origin).href;
 const imageUrl=new URL(shareImage,origin).href;
 const linkedInShare='https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(canonical);
@@ -25,7 +26,7 @@ const articleSchema={
 };
 const structuredData=providedStructuredData||articleSchema;
 ---
-<Portfolio page={isBlog?'blog-article':section} route={`${section}/${slug}/`} title={title+' — Shubham Shinde'} description={description} socialImage={shareImage} socialImageAlt={shareAlt} structuredData={structuredData}>
+<Portfolio page={isBlog?'blog-article':section} route={`${section}/${slug}/`} title={pageTitle} description={description} socialImage={shareImage} socialImageAlt={shareAlt} structuredData={structuredData}>
   <article class="jr">
     <header class="jr-head">
       <a class="jr-back" href={`/${section}/`}><span aria-hidden="true">←</span> {section === 'experiments' ? 'Experiments' : isBlog ? 'Blog' : 'Journal'}</a>
@@ -34,7 +35,7 @@ const structuredData=providedStructuredData||articleSchema;
       <p class="jr-deck">{description}</p>
       <div class="jr-byline">
         <img class="jr-avatar" src="/assets/about-shubham-red.webp" alt="" width="44" height="44" />
-        <div><a href="/about/">Shubham Shinde</a><span><time datetime={published}>{new Date(published+'T12:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})}</time> · {readTime}</span></div>
+        <div><a href="/about/">{author}</a><span><time datetime={published}>{new Date(published+'T12:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})}</time> · {readTime}</span></div>
         <a class="case-index-primary jr-cta" href={projectUrl} target={projectUrl.startsWith('http')?'_blank':undefined} rel={projectUrl.startsWith('http')?'noopener noreferrer':undefined}>{ctaText} ↗</a>
       </div>
     </header>

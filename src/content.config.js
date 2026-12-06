@@ -17,8 +17,10 @@ const blog = defineCollection({
   loader: glob({ pattern: '*.md', base: './src/content/blog' }),
   schema: z.object({
     title: z.string().min(1),
+    seoTitle: z.string().min(1).optional(),
     description: z.string().min(1).max(170),
     slug: z.string().min(1),
+    author: z.string().min(1).default('Shubham Shinde'),
     category: z.string().min(1),
     keywords: z.array(z.string()).default([]),
     pubDate: z.coerce.date(),

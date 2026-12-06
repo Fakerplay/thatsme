@@ -10,7 +10,7 @@ export async function getStaticPaths() {
 
 const { article } = Astro.props;
 const { Content } = await render(article);
-const { title, description, slug, category, keywords, pubDate, updatedDate, readTime } = article.data;
+const { title, seoTitle, description, slug, author, category, keywords, pubDate, updatedDate, readTime } = article.data;
 const published = pubDate.toISOString().slice(0, 10);
 const updated = (updatedDate || pubDate).toISOString().slice(0, 10);
 const canonical = new URL(`blog/${slug}/`, origin).href;
@@ -22,7 +22,7 @@ const structuredData = {
   datePublished: published,
   dateModified: updated,
   image: [new URL('assets/og-g1-yellow.jpg', origin).href],
-  author: { '@id': new URL('#person', origin).href },
+  author: { '@type': 'Person', name: author, url: new URL('about/', origin).href },
   publisher: { '@id': new URL('#person', origin).href },
   mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
   isPartOf: { '@type': 'Blog', '@id': `${new URL('blog/', origin).href}#blog`, name: 'Notes on design and making' },
@@ -31,6 +31,6 @@ const structuredData = {
   inLanguage: 'en',
 };
 ---
-<JournalArticle slug={slug} title={title} description={description} published={published} keywords={keywords} readTime={readTime} section="blog" eyebrow={category} projectUrl="/contact/" projectLabel="Have a brand or website to build?" ctaText="Start a project" structuredData={structuredData}>
+<JournalArticle slug={slug} title={title} seoTitle={seoTitle} author={author} description={description} published={published} keywords={keywords} readTime={readTime} section="blog" eyebrow={category} projectUrl="/contact/" projectLabel="Have a brand or website to build?" ctaText="Start a project" structuredData={structuredData}>
   <Content />
 </JournalArticle>
