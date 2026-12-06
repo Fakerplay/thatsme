@@ -20,6 +20,14 @@ So I made a Pinterest video downloader. You create a board, paste the board link
 
 It's called PinDrop, and it's a small, free page at [pindrop-tan.vercel.app](https://pindrop-tan.vercel.app/).
 
+<figure class="journal-media journal-video">
+  <video controls playsinline preload="metadata" poster="/assets/pindrop-launch-poster.jpg" width="1080" height="810" aria-label="PinDrop launch video showing a collection of Pinterest video references">
+    <source src="/assets/pindrop-launch.mp4" type="video/mp4" />
+    Your browser does not support embedded video. <a href="/assets/pindrop-launch.mp4">Watch the PinDrop launch video.</a>
+  </video>
+  <figcaption>A 15-second look at PinDrop: collect Pinterest video references, preview the clips, and save a zip for a project.</figcaption>
+</figure>
+
 ## The workflow is the product
 
 The site says "Download Pinterest videos. One or a hundred." For us, the useful version is simpler: one board, one paste.
