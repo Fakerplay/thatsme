@@ -40,6 +40,6 @@ const structuredData = {
   inLanguage: 'en',
 };
 ---
-<JournalArticle slug={slug} title={title} seoTitle={seoTitle} author={author} description={description} published={published} keywords={keywords} readTime={readTime} section="blog" eyebrow={category} projectUrl="/contact/" projectLabel="Have a brand or website to build?" ctaText="Start a project" structuredData={structuredData}>
+<JournalArticle slug={slug} title={title} seoTitle={seoTitle} author={author} description={description} topCtaUrl={slug === 'pindrop-pinterest-references-for-ai-video' ? 'https://pindrop-tan.vercel.app/' : undefined} topCtaLabel="Try PinDrop" published={published} keywords={keywords} readTime={readTime} section="blog" eyebrow={category} projectUrl="/contact/" projectLabel="Have a brand or website to build?" ctaText="Start a project" structuredData={structuredData}>
   <Content />
 </JournalArticle>

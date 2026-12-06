@@ -1,7 +1,7 @@
 ---
 import Portfolio from '../layouts/Portfolio.astro';
 import {origin} from '../lib/seo.js';
-const {slug,title,seoTitle,author='Shubham Shinde',description,shareImage='/assets/og-g1-yellow.jpg',shareAlt='Shubham Shinde — design, art direction and hands-on work',published='2026-12-04',keywords=[],projectUrl='/contact/',projectLabel='Have a brand or website to build?',ctaText='Start a project',readTime='6 min read',section='journal',eyebrow,structuredData:providedStructuredData}=Astro.props;
+const {slug,title,seoTitle,author='Shubham Shinde',description,topCtaUrl,topCtaLabel='Try the tool',shareImage='/assets/og-g1-yellow.jpg',shareAlt='Shubham Shinde — design, art direction and hands-on work',published='2026-12-04',keywords=[],projectUrl='/contact/',projectLabel='Have a brand or website to build?',ctaText='Start a project',readTime='6 min read',section='journal',eyebrow,structuredData:providedStructuredData}=Astro.props;
 const isBlog=section==='blog';
 const pageTitle=seoTitle||title+' — Shubham Shinde';
 const canonical=new URL(`${section}/${slug}/`,origin).href;
@@ -33,10 +33,11 @@ const structuredData=providedStructuredData||articleSchema;
       <p class="jr-eyebrow">{eyebrow || (isBlog ? 'Notes on design and making' : 'Experiment · Diwali 2026')}</p>
       <h1>{title}</h1>
       <p class="jr-deck">{description}</p>
+      {topCtaUrl && <a class="case-index-primary jr-top-cta" href={topCtaUrl} target="_blank" rel="noopener noreferrer">{topCtaLabel} ↗</a>}
       <div class="jr-byline">
         <img class="jr-avatar" src="/assets/about-shubham-red.webp" alt="" width="44" height="44" />
         <div><a href="/about/">{author}</a><span><time datetime={published}>{new Date(published+'T12:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})}</time> · {readTime}</span></div>
-        <a class="case-index-primary jr-cta" href={projectUrl} target={projectUrl.startsWith('http')?'_blank':undefined} rel={projectUrl.startsWith('http')?'noopener noreferrer':undefined}>{ctaText} ↗</a>
+        {!topCtaUrl && <a class="case-index-primary jr-cta" href={projectUrl} target={projectUrl.startsWith('http')?'_blank':undefined} rel={projectUrl.startsWith('http')?'noopener noreferrer':undefined}>{ctaText} ↗</a>}
       </div>
     </header>
     <div class={`journal-body ${isBlog ? 'journal-body-blog' : ''}`}>
@@ -60,7 +61,7 @@ const structuredData=providedStructuredData||articleSchema;
 .jr-head{display:grid;gap:22px}
 .jr-head .jr-eyebrow{margin-top:clamp(28px,5vw,48px)}
 .jr-head h1{font-size:clamp(38px,5.6vw,64px);line-height:1.05;letter-spacing:-.045em;font-weight:400;margin:0;text-wrap:balance}
-.jr-deck{font-size:clamp(19px,2vw,22px);line-height:1.55;color:var(--muted);margin:0;text-wrap:pretty}
+.jr-deck{font-size:clamp(19px,2vw,22px);line-height:1.55;color:var(--muted);margin:0;text-wrap:pretty}.jr-top-cta{justify-self:start;margin-top:2px}
 .jr-byline{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:20px 0;margin-top:8px;border-block:1px solid var(--line)}
 .jr-avatar{width:44px;height:44px;border-radius:50%!important;object-fit:cover;object-position:50% 22%}
 .jr-byline>div{display:grid;gap:2px;font-size:15px;margin-right:auto}
