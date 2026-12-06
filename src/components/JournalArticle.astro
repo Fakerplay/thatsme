@@ -27,7 +27,7 @@ const articleSchema={
 const structuredData=providedStructuredData||articleSchema;
 ---
 <Portfolio page={isBlog?'blog-article':section} route={`${section}/${slug}/`} title={pageTitle} description={description} socialImage={shareImage} socialImageAlt={shareAlt} structuredData={structuredData}>
-  <article class="jr">
+  <article class={`jr ${isBlog ? 'jr-blog' : ''}`}>
     <header class="jr-head">
       <a class="jr-back" href={`/${section}/`}><span aria-hidden="true">←</span> {section === 'experiments' ? 'Experiments' : isBlog ? 'Blog' : 'Journal'}</a>
       <p class="jr-eyebrow">{eyebrow || (isBlog ? 'Notes on design and making' : 'Experiment · Diwali 2026')}</p>
@@ -39,8 +39,8 @@ const structuredData=providedStructuredData||articleSchema;
         <a class="case-index-primary jr-cta" href={projectUrl} target={projectUrl.startsWith('http')?'_blank':undefined} rel={projectUrl.startsWith('http')?'noopener noreferrer':undefined}>{ctaText} ↗</a>
       </div>
     </header>
-    <div class="journal-body">
-      <slot />
+    <div class={`journal-body ${isBlog ? 'journal-body-blog' : ''}`}>
+      {isBlog ? <div class="journal-copy journal-blog-copy"><slot /></div> : <slot />}
     </div>
     <div class="jr-foot">
       <div class="jr-try">
@@ -87,6 +87,21 @@ const structuredData=providedStructuredData||articleSchema;
 .journal-copy p{margin-bottom:0}
 .journal-copy a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}
 .journal-copy .journal-gallery{max-width:none}
+/* Blog posts follow a calm, centered reading column with steady paragraph rhythm. */
+.jr-blog{padding-inline:clamp(22px,5vw,72px)}
+.jr-blog .jr-head,.jr-blog .journal-copy,.jr-blog .jr-foot{max-width:740px}
+.jr-blog .journal-body-blog{display:block;width:100%;max-width:740px;margin:clamp(36px,5vw,56px) auto 0}
+.jr-blog .journal-blog-copy{width:100%;max-width:none;margin:0 auto}
+.jr-blog .journal-blog-copy>*+*{margin-top:24px}
+.jr-blog .journal-blog-copy h2{font-size:clamp(27px,3.2vw,36px);line-height:1.16;letter-spacing:-.035em;margin:clamp(46px,6vw,64px) 0 0}
+.jr-blog .journal-blog-copy h2:first-child{margin-top:0}
+.jr-blog .journal-blog-copy p,.jr-blog .journal-blog-copy li{font-size:clamp(17px,1.35vw,18px);line-height:1.75;color:#3d3f38}
+.jr-blog .journal-blog-copy p{margin-bottom:0}
+.jr-blog .journal-blog-copy .journal-video{max-width:100%;margin:clamp(28px,4vw,40px) auto}
+.jr-blog .journal-blog-copy ul,.jr-blog .journal-blog-copy ol{padding-left:1.35em}
+.jr-blog .journal-blog-copy li+li{margin-top:10px}
+.jr-blog .jr-foot{margin-top:clamp(48px,7vw,72px)}
+@media(max-width:760px){.jr-blog{padding-inline:22px}.jr-blog .journal-blog-copy>*+*{margin-top:20px}.jr-blog .journal-blog-copy h2{margin-top:42px}}
 /* at a glance */
 .journal-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px;margin-block:44px 0!important;padding:32px 0;border-block:1px solid var(--line)}
 .journal-facts div{display:grid;gap:8px}
