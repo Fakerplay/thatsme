@@ -51,3 +51,26 @@
  .launch-end{align-items:flex-start;flex-direction:column}.launch-contact{grid-template-columns:1fr;gap:44px;padding-block:45px 65px}.launch-contact-links{flex-direction:column;gap:18px;padding-bottom:50px}.launch-contact-links a{min-width:0;width:100%}
  .home-notes{grid-template-columns:1fr;gap:32px;margin-block:70px}.home-notes-list>a{grid-template-columns:28px minmax(0,1fr) 16px;gap:12px;padding:20px 0}.home-notes-list h3{font-size:21px}
 }
+/* Services page: a single centered reading column, in step with the blog layout. */
+.services-page{width:100%;padding-inline:clamp(22px,5vw,72px);box-sizing:border-box}
+.services-intro,.services-list,.services-process,.services-end{width:100%;max-width:740px;margin-inline:auto;box-sizing:border-box}
+.services-intro{padding-block:clamp(60px,8vw,96px) clamp(48px,7vw,68px);border-bottom:1px solid var(--line)}
+.services-intro .eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 24px}
+.services-intro h1{max-width:720px;font-size:clamp(42px,6vw,68px);line-height:1.02;letter-spacing:-.055em;font-weight:400;margin:0;text-wrap:balance}
+.services-deck{max-width:620px;margin:24px 0 0;color:var(--muted);font-size:clamp(18px,2vw,21px);line-height:1.6}
+.services-intro .btn{margin-top:28px}
+.services-list{padding-inline:0}
+.services-list .launch-service{display:block;padding:clamp(30px,5vw,42px) 0;border-bottom:1px solid var(--line)}
+.services-list .launch-index{display:block;margin-bottom:16px}
+.services-list .launch-service h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;letter-spacing:-.04em}
+.services-list .launch-service>div>p{max-width:620px;font-size:17px;line-height:1.7;margin-top:14px}
+.services-list .launch-service nav{display:grid;justify-items:start;gap:12px;margin-top:22px}
+.services-list .launch-service nav a{font-size:15px}
+.services-process{display:block;margin:clamp(56px,8vw,88px) auto 0;padding:0}
+.services-process .eyebrow{margin:0 0 20px}
+.services-process h2{max-width:620px;font-size:clamp(36px,5vw,52px);line-height:1.06;letter-spacing:-.05em;margin:0}
+.services-process>div{max-width:660px;margin-top:24px}
+.services-process>div p{font-size:17px;line-height:1.7;color:var(--muted)}
+.services-end{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;margin:clamp(56px,8vw,88px) auto clamp(64px,9vw,110px);padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.services-end p{font-size:clamp(24px,3.5vw,34px);letter-spacing:-.04em;margin:0}
+@media(max-width:700px){.services-page{padding-inline:22px}.services-intro{padding-block:48px 42px}.services-intro h1{font-size:clamp(40px,11vw,58px)}.services-list .launch-service{padding-block:30px}.services-process{margin-top:54px}.services-end{align-items:flex-start;flex-direction:column;margin-block:50px 64px;padding-block:24px}}
