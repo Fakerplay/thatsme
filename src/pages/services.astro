@@ -2,10 +2,15 @@
 import Portfolio from '../layouts/Portfolio.astro';
 import { origin } from '../lib/seo.js';
 
+const serviceIcons = {
+  brand: '<circle cx="18" cy="24" r="10"/><circle cx="30" cy="24" r="10"/><path d="M24 9v6M24 33v6"/>',
+  web: '<rect x="8" y="10" width="32" height="28" rx="3"/><path d="M8 17h32M14 13.5h.01M18 13.5h.01M14 23h11v9H14zM29 23h6M29 28h6M29 33h6"/>',
+  motion: '<path d="M9 13h18v22H9zM27 19h8M27 25h11M27 31h8"/><path d="m16 19 7 5-7 5z"/><path d="M5 18v12M43 18v12"/>',
+};
 const serviceTypes = [
-  { id: 'brand-identity', name: 'Brand identity', text: 'A visual identity that gives the business a clear point of view and helps the team use it consistently.', links: [{ href: '/project/vistara/', label: 'Studio Vistara — identity across touchpoints' }, { href: '/project/daulat/', label: 'Daulat — illustration and digital expression' }] },
-  { id: 'website-design', name: 'Website design', text: 'Page structure, visual direction and responsive design that make the offer easier to understand and act on.', links: [{ href: '/project/daulat/', label: 'Daulat — wealth-management website' }, { href: '/project/wizcrm/', label: 'WizCRM — product landing page' }] },
-  { id: 'art-direction-motion', name: 'Art direction and motion', text: 'A visual direction for a brand, campaign or film, with motion used to make the story and information clearer.', links: [{ href: '/project/ecolab/', label: 'Ecolab — campaign and event work' }, { href: '/project/indentured/', label: 'Indentured — film and visual storytelling' }] },
+  { id: 'brand-identity', icon: 'brand', name: 'Brand identity', text: 'A visual identity that gives the business a clear point of view and helps the team use it consistently.', links: [{ href: '/project/vistara/', label: 'Studio Vistara — identity across touchpoints' }, { href: '/project/daulat/', label: 'Daulat — illustration and digital expression' }] },
+  { id: 'website-design', icon: 'web', name: 'Website design', text: 'Page structure, visual direction and responsive design that make the offer easier to understand and act on.', links: [{ href: '/project/daulat/', label: 'Daulat — wealth-management website' }, { href: '/project/wizcrm/', label: 'WizCRM — product landing page' }] },
+  { id: 'art-direction-motion', icon: 'motion', name: 'Art direction and motion', text: 'A visual direction for a brand, campaign or film, with motion used to make the story and information clearer.', links: [{ href: '/project/ecolab/', label: 'Ecolab — campaign and event work' }, { href: '/project/indentured/', label: 'Indentured — film and visual storytelling' }] },
 ];
 const serviceSchema = serviceTypes.map((service) => ({
   '@type': 'Service',
@@ -26,10 +31,13 @@ const serviceSchema = serviceTypes.map((service) => ({
       <a class="btn fx-93" href="/contact/"><span class="btn-label">Start a project ↗</span></a>
     </header>
     <section class="launch-services services-list" aria-label="Services">
-      {serviceTypes.map((service, index) => (
+      {serviceTypes.map((service) => (
         <article class="launch-service" id={service.id}>
-          <span class="launch-index">{String(index + 1).padStart(2, '0')}</span>
-          <div><h2>{service.name}</h2><p>{service.text}</p><nav aria-label={`${service.name} projects`}>{service.links.map((link) => <a href={link.href}>{link.label} <span aria-hidden="true">↗</span></a>)}</nav></div>
+          <div class="service-title">
+            <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" set:html={serviceIcons[service.icon]} />
+            <h2>{service.name}</h2>
+          </div>
+          <div><p>{service.text}</p><nav aria-label={`${service.name} projects`}>{service.links.map((link) => <a href={link.href}>{link.label} <span aria-hidden="true">↗</span></a>)}</nav></div>
         </article>
       ))}
     </section>

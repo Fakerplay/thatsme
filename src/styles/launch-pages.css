@@ -61,7 +61,6 @@
 .services-intro .btn{margin-top:28px}
 .services-list{padding-inline:0}
 .services-list .launch-service{display:block;padding:clamp(30px,5vw,42px) 0;border-bottom:1px solid var(--line)}
-.services-list .launch-index{display:block;margin-bottom:16px}
 .services-list .launch-service h2{font-size:clamp(28px,3.4vw,38px);line-height:1.12;letter-spacing:-.04em}
 .services-list .launch-service>div>p{max-width:620px;font-size:17px;line-height:1.7;margin-top:14px}
 .services-list .launch-service nav{display:grid;justify-items:start;gap:12px;margin-top:22px}
@@ -74,3 +73,8 @@
 .services-end{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;margin:clamp(56px,8vw,88px) auto clamp(64px,9vw,110px);padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .services-end p{font-size:clamp(24px,3.5vw,34px);letter-spacing:-.04em;margin:0}
 @media(max-width:700px){.services-page{padding-inline:22px}.services-intro{padding-block:48px 42px}.services-intro h1{font-size:clamp(40px,11vw,58px)}.services-list .launch-service{padding-block:30px}.services-process{margin-top:54px}.services-end{align-items:flex-start;flex-direction:column;margin-block:50px 64px;padding-block:24px}}
+.services-list .service-title{display:flex;align-items:center;gap:16px}
+.services-list .service-icon{display:block;width:42px;height:42px;flex:0 0 42px;color:var(--ink)}
+.services-list .service-title h2{margin:0}
+.services-list .launch-service>div>p{margin-top:16px}
+@media(max-width:700px){.services-list .service-title{gap:13px}.services-list .service-icon{width:36px;height:36px;flex-basis:36px}}
