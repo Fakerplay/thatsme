@@ -1,6 +1,7 @@
 ---
 title: "A rebranding checklist for Indian startups"
-description: "Before changing a startup’s identity, get clear on the reason, the audience and the real touchpoints. This checklist helps you plan the work before design begins."
+seoTitle: "A Rebranding Checklist for Indian Startups"
+description: "Before changing a startup’s identity, get clear on the reason, audience and real touchpoints. A checklist for planning the work."
 slug: rebranding-checklist-indian-startups
 category: Brand strategy
 keywords:

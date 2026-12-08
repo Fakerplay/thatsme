@@ -1,0 +1,19 @@
+---
+import { blogFaq } from '../lib/blog-faq.js';
+const { slug } = Astro.props;
+const questions = blogFaq[slug] || [];
+---
+{questions.length > 0 && <section class="blog-faq" aria-labelledby="blog-faq-title">
+  <h2 id="blog-faq-title">Questions people ask</h2>
+  <div>{questions.map(({ question, answer }) => <details><summary>{question}</summary><p>{answer}</p></details>)}</div>
+</section>}
+<style>
+  .blog-faq{margin:clamp(52px,8vw,96px) 0 0;padding-top:32px;border-top:1px solid var(--line)}
+  .blog-faq h2{font-size:clamp(26px,4vw,40px);font-weight:400;letter-spacing:-.04em;margin:0 0 24px}
+  .blog-faq details{padding:18px 0;border-bottom:1px solid var(--line)}
+  .blog-faq summary{display:flex;justify-content:space-between;gap:20px;cursor:pointer;list-style:none;font-size:18px}
+  .blog-faq summary::-webkit-details-marker{display:none}
+  .blog-faq summary::after{content:'+';transition:transform .2s ease}
+  .blog-faq details[open] summary::after{transform:rotate(45deg)}
+  .blog-faq p{max-width:760px;color:var(--muted);font-size:16px;line-height:1.65;margin:14px 32px 0 0}
+</style>

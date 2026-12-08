@@ -4,20 +4,24 @@ import HomeIntro from '../components/HomeIntro.astro';
 import IllustrationArchive from '../components/IllustrationArchive.astro';
 import HomeContact from '../components/HomeContact.astro';
 import HomeNotes from '../components/HomeNotes.astro';
+import IdentityFaq from '../components/IdentityFaq.astro';
 import ProjectGallery from '../components/ProjectGallery.astro';
 import { PROJECTS } from '../lib/projects.js';
 import { films } from '../lib/render.js';
 import { companyLinks } from '../lib/links.js';
+import { identityFaqSchema } from '../lib/identity-faq.js';
+import { origin } from '../lib/seo.js';
 // Homepage shows a curated set; /work/ lists every project.
 const HOME_IDS=['benchmark-report','wizcrm','ecolab','solace','vistara','ikea','bhabha','phyllo','daulat','solaris'];
 const HOME=PROJECTS.filter(p=>HOME_IDS.includes(p.id));
 ---
-<Portfolio page="home" title="Shubham Shinde — Design Lead, Art Director & Designer" description="Shubham Shinde is a Bengaluru-based Design Lead, Art Director and hands-on designer with 7+ years in design. Explore selected brand identity, website, film and motion projects.">
+<Portfolio page="home" title="Shubham Shinde — Brand Designer in Bengaluru" description="Graphic Design Lead at WizCommerce, Bengaluru. Freelance brand identity, websites, film and motion, including Ecolab, Phyllo, Prachyam and Daulat." structuredData={identityFaqSchema(origin)}>
   <HomeIntro />
   {HOME.slice(0,4).map(project=><ProjectGallery project={project} homepage />)}
   <Fragment set:html={companyLinks(films())} />
   <section class="more-work"><div class="section-title"><h2>More of my work.</h2><a class="text-link" href="work/">Browse all projects ↗</a></div>{HOME.slice(4).map(project=><ProjectGallery project={project} homepage />)}</section>
   <IllustrationArchive />
   <HomeNotes />
+  <IdentityFaq />
   <HomeContact />
 </Portfolio>

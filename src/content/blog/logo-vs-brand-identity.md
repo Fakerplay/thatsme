@@ -1,6 +1,7 @@
 ---
 title: "Logo vs brand identity: what does a business actually need?"
-description: "A logo is one recognisable mark. A brand identity is the wider set of visual decisions that helps a business feel consistent wherever people meet it."
+seoTitle: "Logo vs Brand Identity — What a Business Needs"
+description: "A logo is one recognisable mark. A brand identity is the wider set of visual decisions that keeps a business consistent wherever people meet it."
 slug: logo-vs-brand-identity
 category: Brand identity
 keywords:
@@ -50,13 +51,5 @@ The final point is easy to overlook. A beautiful presentation is not yet a worki
 List the places where the brand appears today, then mark the ones that create confusion. Bring a few real examples: a site page, a sales deck, a package, a sign or a social template. A designer can then see whether the job is to refine a mark, build a broader system, or apply an existing identity more consistently.
 
 If you are not sure, begin with the touchpoints. The work in [Studio Vistara](/project/vistara/) and [Daulat](/project/daulat/) shows two different ways a visual idea can extend beyond a logo. You can also read the [rebranding checklist for Indian startups](/blog/rebranding-checklist-indian-startups/) before deciding how much needs to change.
-
-### Can I start with a logo and build the identity later?
-
-Yes. Ask the designer to make choices that leave room for a broader system: a mark that works in one colour, type that can be sourced and used consistently, and files your team can keep. You can extend the identity when the business has a clearer set of needs.
-
-### Is a brand identity just a logo guide?
-
-No. A guide is one way to explain the identity. The identity itself is the connected set of visual decisions and examples that helps the business show up consistently.
 
 If you are working out what your brand needs, [see the services I offer](/services/) or [send me a short project brief](/contact/).

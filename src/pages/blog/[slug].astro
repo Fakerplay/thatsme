@@ -2,6 +2,8 @@
 import { getCollection, render } from 'astro:content';
 import JournalArticle from '../../components/JournalArticle.astro';
 import { origin } from '../../lib/seo.js';
+import BlogFaq from '../../components/BlogFaq.astro';
+import { blogFaq, blogFaqSchema } from '../../lib/blog-faq.js';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog');
@@ -14,6 +16,14 @@ const { title, seoTitle, description, slug, author, category, keywords, pubDate,
 const published = pubDate.toISOString().slice(0, 10);
 const updated = (updatedDate || pubDate).toISOString().slice(0, 10);
 const canonical = new URL(`blog/${slug}/`, origin).href;
+const faq = blogFaq[slug] || [];
+const shareImage = {
+  'brand-designer-bengaluru-how-to-hire': '/assets/approach-studio.png',
+  'logo-vs-brand-identity': '/assets/hero-vistara-poster.jpg',
+  'rebranding-checklist-indian-startups': '/assets/ecolab1.webp',
+  'webflow-vs-wordpress-small-business-india': '/assets/portfolio-files/daulat-case-typography.webp',
+  'pindrop-pinterest-references-for-ai-video': '/assets/pindrop-launch-poster.jpg',
+}[slug] || '/assets/og-g1-yellow.jpg';
 const structuredData = {
   '@type': 'BlogPosting',
   '@id': `${canonical}#article`,
@@ -21,8 +31,8 @@ const structuredData = {
   description,
   datePublished: published,
   dateModified: updated,
-  image: [new URL('assets/og-g1-yellow.jpg', origin).href],
-  video: {
+  image: [new URL(shareImage, origin).href],
+  video: slug === 'pindrop-pinterest-references-for-ai-video' ? {
     '@type': 'VideoObject',
     name: 'PinDrop launch video',
     description: 'A 15-second look at PinDrop, a tool for collecting, previewing and downloading Pinterest video references for creative work.',
@@ -30,7 +40,7 @@ const structuredData = {
     contentUrl: new URL('assets/pindrop-launch.mp4', origin).href,
     uploadDate: published,
     duration: 'PT15S',
-  },
+  } : undefined,
   author: { '@type': 'Person', name: author, url: new URL('about/', origin).href },
   publisher: { '@id': new URL('#person', origin).href },
   mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
@@ -39,7 +49,18 @@ const structuredData = {
   keywords,
   inLanguage: 'en',
 };
+const howTo = slug === 'pindrop-pinterest-references-for-ai-video' ? {
+  '@type': 'HowTo',
+  '@id': `${canonical}#howto`,
+  name: 'Gather Pinterest video references with PinDrop',
+  description: 'Preview clips from a public Pinterest board and download selected references for creative work.',
+  step: [
+    { '@type': 'HowToStep', name: 'Paste a public board link', text: 'Copy a public Pinterest board URL and paste it into PinDrop.' },
+    { '@type': 'HowToStep', name: 'Preview the clips', text: 'Review the video previews and uncheck clips that are not useful.' },
+    { '@type': 'HowToStep', name: 'Download the references', text: 'Download selected clips individually or as one zip for reference use.' },
+  ],
+} : null;
 ---
-<JournalArticle slug={slug} title={title} seoTitle={seoTitle} author={author} description={description} topCtaUrl={slug === 'pindrop-pinterest-references-for-ai-video' ? 'https://pindrop-tan.vercel.app/' : undefined} topCtaLabel="Try PinDrop" published={published} keywords={keywords} readTime={readTime} section="blog" eyebrow={category} projectUrl="/contact/" projectLabel="Have a brand or website to build?" ctaText="Start a project" structuredData={structuredData}>
-  <Content />
+<JournalArticle slug={slug} title={title} seoTitle={seoTitle} author={author} description={description} shareImage={shareImage} topCtaUrl={slug === 'pindrop-pinterest-references-for-ai-video' ? 'https://pindrop-tan.vercel.app/' : undefined} topCtaLabel="Try PinDrop" published={published} keywords={keywords} readTime={readTime} section="blog" eyebrow={category} projectUrl="/contact/" projectLabel="Have a brand or website to build?" ctaText="Start a project" structuredData={faq.length ? [structuredData, blogFaqSchema(slug, canonical), ...(howTo ? [howTo] : [])] : structuredData}>
+  <Content /><BlogFaq slug={slug} />
 </JournalArticle>

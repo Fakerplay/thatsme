@@ -2,5 +2,8 @@
 import Portfolio from '../layouts/Portfolio.astro';
 import {about} from '../lib/render.js';
 import {companyLinks} from '../lib/links.js';
+import IdentityFaq from '../components/IdentityFaq.astro';
+import { identityFaqSchema } from '../lib/identity-faq.js';
+import { origin } from '../lib/seo.js';
 ---
-<Portfolio page="about" route="about/" title="About Shubham Shinde — Design Lead & Art Director" description="Shubham Shinde is a Bengaluru-based Design Lead and Art Director with 7+ years in design, including freelance work that began in 2019. His work spans brand identity, websites, film and motion."><Fragment set:html={companyLinks(about())} /></Portfolio>
+<Portfolio page="about" route="about/" title="About Shubham Shinde — Designer in Bengaluru" description="Design Lead at WizCommerce in Bengaluru, with 7+ years in design and freelance work since 2019. Brand identity, websites, film and motion." structuredData={identityFaqSchema(new URL('about/', origin).href)}><Fragment set:html={companyLinks(about())} /><IdentityFaq /></Portfolio>

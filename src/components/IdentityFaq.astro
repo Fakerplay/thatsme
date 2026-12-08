@@ -1,0 +1,23 @@
+---
+import { identityFaq } from '../lib/identity-faq.js';
+---
+<section class="identity-faq" aria-labelledby="identity-faq-title">
+  <h2 id="identity-faq-title">A few useful answers</h2>
+  <div class="identity-faq-list">
+    {identityFaq.map(({ question, answer }) => (
+      <details><summary>{question}</summary><p>{answer}</p></details>
+    ))}
+  </div>
+</section>
+<style>
+  .identity-faq{max-width:1120px;margin:clamp(80px,12vw,160px) auto;padding:0 var(--pad)}
+  .identity-faq h2{font-size:clamp(30px,5vw,56px);font-weight:400;letter-spacing:-.045em;margin:0 0 42px}
+  .identity-faq-list{border-top:1px solid var(--line)}
+  .identity-faq details{border-bottom:1px solid var(--line);padding:22px 0}
+  .identity-faq summary{font-size:clamp(17px,2vw,22px);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:24px}
+  .identity-faq summary::-webkit-details-marker{display:none}
+  .identity-faq summary::after{content:'+';font-size:1.2em;line-height:1;transition:transform .25s ease}
+  .identity-faq details[open] summary::after{transform:rotate(45deg)}
+  .identity-faq details p{max-width:760px;color:var(--muted);font-size:16px;line-height:1.65;margin:18px 44px 2px 0}
+  @media(prefers-reduced-motion:reduce){.identity-faq summary::after{transition:none}}
+</style>

@@ -2,5 +2,8 @@
 import Portfolio from '../layouts/Portfolio.astro';
 import {studies} from '../lib/render.js';
 import {companyLinks} from '../lib/links.js';
+import { PROJECTS } from '../lib/projects.js';
+import { origin } from '../lib/seo.js';
+const itemList = { '@type': 'ItemList', '@id': `${new URL('studies/', origin).href}#case-studies`, name: 'Design case studies by Shubham Shinde', itemListElement: PROJECTS.map((project, index) => ({ '@type': 'ListItem', position: index + 1, name: project.title, url: new URL(`project/${project.id}/`, origin).href })) };
 ---
-<Portfolio page="studies" route="studies/" title="Design Case Studies — Shubham Shinde" description="Read the briefs, contributions and design decisions behind Shubham Shinde’s selected brand, film and website projects."><Fragment set:html={companyLinks(studies())} /></Portfolio>
+<Portfolio page="studies" route="studies/" title="Design Case Studies — Shubham Shinde, Bengaluru" description="Briefs, contributions and design decisions behind selected brand, film and website projects by Shubham Shinde in Bengaluru." structuredData={itemList}><Fragment set:html={companyLinks(studies())} /></Portfolio>

@@ -1,5 +1,6 @@
 ---
 title: "Webflow vs WordPress for a small-business website"
+seoTitle: "Webflow vs WordPress for Small Businesses in India"
 description: "Choose Webflow when visual editing matters most; choose WordPress when you need a broad publishing ecosystem and are ready to manage its parts."
 slug: webflow-vs-wordpress-small-business-india
 category: Website design

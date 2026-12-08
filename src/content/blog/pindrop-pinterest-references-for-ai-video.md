@@ -1,7 +1,7 @@
 ---
 title: "We needed references for AI video, so I built PinDrop"
 seoTitle: "I Built PinDrop to Gather Pinterest References for AI Video"
-description: "We use Claude to generate videos, and we all need references. PinDrop previews Pinterest board clips and downloads a zip for reference use only."
+description: "PinDrop is a free tool for Pinterest video references in AI video work. Paste a public board, preview clips, and download a zip — reference use only."
 slug: pindrop-pinterest-references-for-ai-video
 author: Shubham Shinde
 category: Creative tools

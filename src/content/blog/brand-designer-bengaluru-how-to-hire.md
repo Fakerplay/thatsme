@@ -1,6 +1,7 @@
 ---
 title: "How to choose a brand designer in Bengaluru"
-description: "A good brand designer should be able to explain the thinking behind the work, show how it holds up across real touchpoints, and make the process clear."
+seoTitle: "How to Choose a Brand Designer in Bengaluru"
+description: "A good brand designer should explain the thinking behind the work, show how it holds up across real touchpoints, and make the process clear."
 slug: brand-designer-bengaluru-how-to-hire
 category: Working together
 keywords:

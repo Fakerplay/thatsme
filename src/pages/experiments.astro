@@ -1,5 +1,6 @@
 ---
 import Portfolio from '../layouts/Portfolio.astro';
+import { origin } from '../lib/seo.js';
 
 // Same building blocks as the Work page: page-intro, project-row, row-heading, project-tags and a moving natural rail.
 const icons = {
@@ -48,8 +49,9 @@ const tools = [
     ],
   },
 ];
+const itemList = { '@type': 'ItemList', '@id': `${new URL('experiments/', origin).href}#tools`, name: 'Interactive tools and experiments by Shubham Shinde', itemListElement: tools.map((tool, index) => ({ '@type': 'ListItem', position: index + 1, name: tool.title, url: new URL(tool.url.replace(/^\//, ''), origin).href })) };
 ---
-<Portfolio page="experiments" route="experiments/" title="Experiments — Interactive tools by Shubham Shinde" description="Interactive tools, creative coding and visual experiments by Shubham Shinde, design lead and art director in Bengaluru, India.">
+<Portfolio page="experiments" route="experiments/" title="Experiments — PinDrop and AI-built studio tools" description="PinDrop gathers Pinterest video references for AI video work. Also Dither Boil and interactive Diwali tools, designed by Shubham Shinde in Bengaluru." structuredData={itemList}>
   <section class="page-intro"><h1>Experiments</h1><p>Tools I’ve designed and built with AI, and what each one can make.</p></section>
   {tools.map((t) => (
     <section class="xp-row" aria-labelledby={`row-${t.id}`}>

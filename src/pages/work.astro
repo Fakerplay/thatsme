@@ -4,8 +4,10 @@ import ProjectGallery from '../components/ProjectGallery.astro';
 import { PROJECTS } from '../lib/projects.js';
 import { films } from '../lib/render.js';
 import { companyLinks } from '../lib/links.js';
+import { origin } from '../lib/seo.js';
+const itemList = { '@type': 'ItemList', '@id': `${new URL('work/', origin).href}#projects`, name: 'Selected design work by Shubham Shinde', itemListElement: PROJECTS.map((project, index) => ({ '@type': 'ListItem', position: index + 1, name: project.title, url: new URL(`project/${project.id}/`, origin).href })) };
 ---
-<Portfolio page="work" route="work/" title="Selected Design Work — Shubham Shinde" description="Explore Shubham Shinde’s brand identities, websites, films and campaigns, with details of his role in each project.">
+<Portfolio page="work" route="work/" title="Selected Brand, Web & Film Work — Shubham Shinde" description="Brand identities, websites, films and campaigns by Shubham Shinde, Graphic Design Lead in Bengaluru, with his role on each project." structuredData={itemList}>
 <section class="page-intro"><h1>My work</h1><p>A selection of brand identities, films, websites and campaigns I’ve worked on.</p></section>
 {PROJECTS.slice(0,4).map(project=><ProjectGallery project={project} />)}
 <Fragment set:html={companyLinks(films())} />
