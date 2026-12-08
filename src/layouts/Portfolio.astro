@@ -11,7 +11,17 @@ import { metadata, origin } from '../lib/seo.js';
 import launchStyles from '../styles/launch-pages.css?url';
 const { page, title, description, route='', project, preview=false, socialImage, socialImageAlt, structuredData } = Astro.props;
 const { canonical, hero, graph } = metadata({page,title,description,route,project});
-const shareImage = socialImage || hero;
+const pageShareImages = {
+  home: 'assets/og-g1-yellow.jpg',
+  about: 'assets/about-shubham-red.webp',
+  work: 'assets/og-share.jpg',
+  studies: 'assets/benchmark-report/cover.webp',
+  services: 'assets/hero-vistara-poster.jpg',
+  contact: 'assets/about-shubham-red.webp',
+  blog: 'assets/portfolio-files/daulat-case-typography.webp',
+  experiments: 'assets/experiments/diwali-3d-ui.jpg',
+};
+const shareImage = socialImage || pageShareImages[page] || hero;
 const shareAlt = socialImageAlt || (project?project.title+' — selected project visual':'Illustrated introduction to Shubham Shinde, designer and art director');
 const pageGraph = structuredData ? [...graph, ...(Array.isArray(structuredData) ? structuredData : [structuredData])] : graph;
 const base = route ? '../'.repeat(route.split('/').filter(Boolean).length) : './';
