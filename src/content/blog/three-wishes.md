@@ -1,26 +1,24 @@
 ---
 title: "What if three wishes were plenty?"
 slug: three-wishes
-description: "Building a game of kanche with AI got me thinking about what I’d do if I could build anything."
+description: "If a genie gave you the power to build anything, would you know what was worth building? A designer’s thoughts on AI, attention and ambition."
 category: "Design & AI"
 pubDate: 2026-12-13
 readTime: "6 min read"
 keywords: ["creativity", "AI", "attention"]
 ---
 
-I’ve been building a browser game with AI. It’s kanche, the game of marbles. And while I was working on it, I asked a question that, in hindsight, is quite funny.
+If a genie granted you every wish you’ve ever made, would you be happy with the life you’d put together?
 
-*Based on my profile, what should I build next?*
+I’d like a chance to go through the list first.
 
-One of the last things I’d reported about the game was that I couldn’t select some of the marbles on my phone.
+Some of my wishes are going to clash. I want the freedom to work on whatever I like. I’d also quite like to be the first person people call when they have an interesting project. I can see how, with a sufficiently efficient genie, I’d have a problem by Monday morning.
 
-I got a pretty good list back. A digital museum of Indian design, a publication about football and graphic design, even an entire collection of Indian childhood games. I could picture the homepage of that last one. I had a fair idea of what it should sound like too.
+There’s one wish in particular I’ve been thinking about lately.
 
-Somewhere in this imaginary neighbourhood, a pressure cooker was going off.
+*If only I could build all the things I come up with.*
 
-Meanwhile, my very real thumb was having trouble picking up a marble.
-
-I’ve been thinking about that question ever since. Why was I so keen to find out what else I could build when I was already building something I genuinely wanted to play?
+For the first time in my life, I have a fairly decent shot at finding out how that goes.
 
 ## The part I left out
 
@@ -34,19 +32,11 @@ Now I can describe how I want a game to work, get help writing the code and send
 
 Turns out I’m quite capable of getting distracted halfway through something I’ve wanted to do for years.
 
-## Where the marble stops
+A few days ago I asked AI, “Based on my profile, what should I build next?”
 
-There’s a rule in the version of kanche I know. Once you take a shot, your striker stays wherever it comes to rest. That’s where you’ll play your next shot from. And while you wait for your turn, somebody else can hit it.
+I got a pretty good list back. A digital museum of Indian design. A publication about football and graphic design. I could already picture an issue on the lettering on the backs of football shirts. I’d happily spend a Sunday afternoon looking through old photographs for that one.
 
-Imagine there’s an easy shot right in front of you. You can knock a marble out of the ring, but if you hit it too hard, your striker will roll straight into your friend’s reach.
-
-Do you still take the shot?
-
-That little moment of doubt is a big part of what I wanted to bring back. You could get the glass, the dust and the sound of two marbles hitting each other exactly right and still lose it. Just let the player choose a fresh starting position every turn.
-
-When I think about what I actually contributed to the game, I keep coming back to that rule. I knew how it ought to feel to leave a good shot on the table because I didn’t trust the fellow playing after me.
-
-I wonder how often we leave things like that out of a brief because they seem too obvious to mention.
+What struck me later was how quickly I’d gone from wishing someone could help me build my ideas to asking them which ideas I ought to have.
 
 ## What does a good eye see?
 
@@ -66,6 +56,22 @@ I’m wary of calling that difference talent. A good deal of what I can spot tod
 
 That last bit interests me. Even with the same experience and the same tools, I’m a very different designer depending on the state of mind I bring to the desk.
 
+Incidentally, if you’re curious about what I’ve been making after work, [here’s a little browser game I built with AI](https://fakerplay.github.io/marbles/). You can play a round with a friend.
+
+## The appeal of starting over
+
+The part of a project I find most dangerous is the point at which I can tell it’s going to work.
+
+By then I’ve usually solved the problem that made me curious in the first place. I’ve got something good enough to show a few friends. What’s left is to watch somebody use it, find out where they got stuck and spend a perfectly good Saturday fixing something I thought I’d finished on Thursday.
+
+And just then, the football magazine starts looking very attractive.
+
+It’s an unfair comparison. In my head the magazine has a stunning first issue and a loyal readership. Nobody’s turned down an interview. I haven’t had to chase a single photographer for permission to use a picture. I certainly haven’t had to come up with a second issue.
+
+I suspect this is where having an AI agent working away in another window can fool me a little. I can get it started on the magazine while I finish up here. What’s the harm?
+
+Well, in half an hour there’ll be two things waiting for my opinion. By the end of the weekend I could have five. And the bit of me that has to sit down and give each one a proper look is still available in fairly limited quantities.
+
 ## A little time away
 
 There’s an odd habit I’m beginning to notice in myself. The moment I’m unsure about something, I have somewhere to take the question. Often I’m halfway through typing it before I’ve had a go at answering it myself.
@@ -78,9 +84,11 @@ Fair enough.
 
 I’d like to leave a little more time between having a question and handing it over. Especially when the answer might involve getting away from the screen altogether.
 
-If I want to know whether kanche is fun, I’d love to put a phone between two people who grew up playing it and keep quiet. I want to hear the first argument about the rules. I want to see if one of them asks for another round after losing.
+Take the football idea. If I ask for ten stories about football typography now, I’ll probably spend the next hour picking the best one. If I call a friend and ask him which shirt he wanted as a kid, I have no idea where that conversation will go.
 
-I’d take that second round as a pretty good sign.
+Maybe he’ll remember the shop where he bought it. Maybe the interesting story is about the guy at the shop who used to put the names on the back.
+
+I’d like to give myself a chance to get to that guy.
 
 ## About those three wishes
 
