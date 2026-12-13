@@ -1,11 +1,49 @@
 ---
 import Portfolio from '../layouts/Portfolio.astro';
 ---
-<Portfolio page="contact" route="contact/" title="Start a Project — Shubham Shinde, Bengaluru" description="Email Shubham about a brand, website or art direction project. Based in Bengaluru and working with teams across India.">
-  <section class="page-intro launch-intro"><p class="eyebrow">Contact</p><h1>Tell me what<br />you’re working on.</h1><p>A few lines about the project are enough to start a useful conversation.</p></section>
-  <section class="launch-contact">
-    <div class="launch-contact-copy"><h2>What to include</h2><p>Share the context, the people you are trying to reach, what you need help with and any dates already in view. Links to the current site or a rough brief are useful too.</p><p>You do not need to have the whole answer before getting in touch.</p></div>
-    <div class="launch-contact-action"><p class="eyebrow">The simplest way to start</p><a class="launch-email" href="mailto:shubhamshinde52@gmail.com">shubhamshinde52@gmail.com <span aria-hidden="true">↗</span></a><p>Based in Bengaluru, India. Working with teams across India.</p></div>
+<Portfolio page="contact" route="contact/" title="Start a Project — Shubham Shinde" description="Email Shubham Shinde about a website, brand identity, film or freelance studio brief. Based in Bengaluru and available for remote work in India, the US and Australia.">
+  <section class="page-intro launch-intro">
+    <p class="eyebrow">Contact</p>
+    <h1>What are you making?</h1>
+    <div class="email-actions">
+      <a class="launch-email" href="mailto:shubhamshinde52@gmail.com?subject=Project%20enquiry">shubhamshinde52@gmail.com <span aria-hidden="true">↗</span></a>
+      <button type="button" data-copy aria-live="polite" hidden>Copy email</button>
+    </div>
   </section>
-  <section class="launch-contact-links"><a href="/services/">See services <span aria-hidden="true">↗</span></a><a href="/work/">Explore selected work <span aria-hidden="true">↗</span></a></section>
+  <section class="launch-contact">
+    <div class="launch-contact-copy">
+      <h2>A few lines will do.</h2>
+      <p>Tell me who it’s for, what you need and when you’d like to launch. A link to a demo, a current site or a rough brief helps too.</p>
+    </div>
+    <div class="launch-contact-copy">
+      <h2>Working across time zones.</h2>
+      <p>I’m in Bengaluru, India (UTC+5:30). I’m available for remote projects in India, the US and Australia. Include your time zone if you’d like to set up a call.</p>
+    </div>
+  </section>
+  <section class="launch-contact-links">
+    <a href="/services/">See services <span aria-hidden="true">↗</span></a>
+    <a href="/work/">Explore selected work <span aria-hidden="true">↗</span></a>
+  </section>
 </Portfolio>
+
+<style>
+  .page-intro.launch-intro { padding-block: clamp(44px, 7vw, 104px) clamp(38px, 6vw, 84px); }
+  .email-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 16px 28px; margin-top: 34px; }
+  .launch-email { gap: 8px; font-size: clamp(16px, 5.8vw, 36px); }
+  [data-copy] {
+    font: inherit;
+    font-size: 15px;
+    border-radius: 40px;
+    min-height: 46px;
+    padding: 10px 20px;
+    border: 1px solid currentColor;
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+  }
+  [data-copy]:hover { background: var(--surface); }
+  .launch-contact-copy h2 { text-wrap: balance; }
+  @media (max-width: 700px) {
+    .launch-contact { padding-block: 32px 48px; gap: 22px; }
+  }
+</style>

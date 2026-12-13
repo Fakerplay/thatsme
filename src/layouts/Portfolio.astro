@@ -16,13 +16,23 @@ const pageShareImages = {
   about: 'assets/about-shubham-red.webp',
   work: 'assets/og-share.jpg',
   studies: 'assets/benchmark-report/cover.webp',
-  services: 'assets/hero-vistara-poster.jpg',
+  services: 'assets/og-share.jpg',
   contact: 'assets/about-shubham-red.webp',
   blog: 'assets/portfolio-files/daulat-case-typography.webp',
   experiments: 'assets/experiments/diwali-3d-ui.jpg',
 };
 const shareImage = socialImage || pageShareImages[page] || hero;
-const shareAlt = socialImageAlt || (project?project.title+' — selected project visual':'Illustrated introduction to Shubham Shinde, designer and art director');
+const shareDescriptions = {
+  home: 'Illustrated introduction to Shubham Shinde, designer and art director',
+  about: 'Portrait of Shubham Shinde',
+  work: 'Shubham Shinde surrounded by selected design projects',
+  studies: 'Cover of the WizCommerce B2B Commerce Benchmark Report',
+  services: 'Shubham Shinde and a selection of his design work',
+  contact: 'Portrait of Shubham Shinde',
+  blog: 'Typography study for Daulat’s wealth management website',
+  experiments: 'Interactive Diwali card and its design controls',
+};
+const shareAlt = socialImageAlt || (project ? project.title + ' — ' + project.type : shareDescriptions[page] || title);
 const pageGraph = structuredData ? [...graph, ...(Array.isArray(structuredData) ? structuredData : [structuredData])] : graph;
 const base = route ? '../'.repeat(route.split('/').filter(Boolean).length) : './';
 const clientData = JSON.stringify({A:data.A,M:{v:mobileMedia.videos,a:mobileMedia.anim},PROJECTS:PROJECTS.map(({id,title,desc,role,body,ownership,category})=>({id,title,desc,role,body,ownership,category}))}).replace(/</g,'\\u003c');
@@ -32,8 +42,6 @@ const clientData = JSON.stringify({A:data.A,M:{v:mobileMedia.videos,a:mobileMedi
 <head>
   <base href={base} />
   <HeadAssets />
-  <style is:inline>html.reveal-pending #app{opacity:0}</style>
-  <script is:inline>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){document.documentElement.classList.add('reveal-pending');setTimeout(function(){document.documentElement.classList.remove('reveal-pending')},1500)}</script>
   {preview && <meta name="robots" content="noindex,nofollow" />}
   <meta name="generator" content={Astro.generator} />
   <title>{title}</title>
@@ -54,11 +62,9 @@ const clientData = JSON.stringify({A:data.A,M:{v:mobileMedia.videos,a:mobileMedi
   <meta name="twitter:image:alt" content={shareAlt} />
   <script is:inline type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@graph':pageGraph}).replace(/</g,'\\u003c')} />
   <noscript><style is:global>.option-enter{opacity:1!important;transform:none!important}.motion-toggle,.rail-prev,.rail-next,.filter-bar{display:none!important}.case-media-open{cursor:default}</style></noscript>
-  {page==='home' && <link rel="stylesheet" href="assets/home-intro.css?v=1" />}
   {['home','services','contact','blog','blog-article'].includes(page) && <link rel="stylesheet" href={launchStyles} />}
 </head>
 <body data-page={page}>
-  {page==='home' && <script is:inline src="assets/home-intro.js?v=1"></script>}
   <Navigation page={page} route={route} />
   <main id="app" tabindex="-1"><slot /><Footer /></main>
   <Dialogs />
@@ -68,3 +74,19 @@ const clientData = JSON.stringify({A:data.A,M:{v:mobileMedia.videos,a:mobileMedi
   {!preview && process.env.VERCEL === '1' && <Fragment><script is:inline>if(location.hostname==='studioshubham.vercel.app'){window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','G-NJW89NRRH6');var ga=document.createElement('script');ga.async=true;ga.src='https://www.googletagmanager.com/gtag/js?id=G-NJW89NRRH6';document.head.appendChild(ga);}</script><script is:inline>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script><script is:inline defer src="/_vercel/insights/script.js"></script><script is:inline>window.si=window.si||function(){(window.siq=window.siq||[]).push(arguments);};</script><script is:inline defer src="/_vercel/speed-insights/script.js"></script><script is:inline defer src="/assets/track.js?v=2"></script></Fragment>}
 </body>
 </html>
+
+<style is:global>
+  [data-gallery-toggle][hidden] { display: none !important; }
+  [data-gallery-toggle] {
+    min-height: 44px;
+    padding: 8px 16px;
+    letter-spacing: 0;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  .page-intro [data-gallery-toggle] { margin-top: 20px; }
+  #app[data-motion-paused] :is(.brand-logo-track,.story-character) { animation-play-state: paused !important; }
+  @media (prefers-reduced-motion: reduce) {
+    #app .story-character { animation: none !important; }
+  }
+</style>

@@ -9,14 +9,39 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 // its sizes slot is the native width, so the original is always the candidate a desktop picks.
 const MOBILE_SIZES='(max-width: 480px) 80vw, (max-width: 768px) 84vw';
 const responsive=(key,mobileSizes=MOBILE_SIZES)=>{const set=mobileMedia.images[key];if(!set)return '';const native=DIM[key][0];return ` srcset="${set.map(([src,w])=>`${esc(src)} ${w}w`).join(', ')}, ${esc(A[key])} ${native}w" sizes="${mobileSizes}, ${native}px"`};
-const picture=(key,alt='',cls='',eager=false,inRail=false)=>{
- if(A[key]?.endsWith('.mp4'))return `<video width="${DIM[key][0]}" height="${DIM[key][1]}" src="${esc(A[key])}" data-asset="${key}" aria-label="${esc(alt)}" class="${cls}" ${(key.startsWith('bhabha-motion-')||key.startsWith('original-')||A[key].startsWith('assets/optimized/'))?`poster="${A[key].replace(/\.mp4$/,'.jpg')}"`:""}  muted loop playsinline preload="none" draggable="false"></video>`;
- const img=`<img width="${DIM[key][0]}" height="${DIM[key][1]}" src="${esc(A[key])}"${responsive(key,inRail?MOBILE_SIZES:'(max-width: 768px) 100vw')} data-asset="${key}" alt="${esc(alt)}" class="${cls}" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async" draggable="false">`;
- // Heavy animated webps: phones get a still frame here, then interactions.js swaps in a small looping mp4.
- const anim=inRail&&mobileMedia.anim[key];
- return anim?`<picture class="mobile-anim" style="display:contents"><source media="(max-width: 768px)" srcset="${esc(anim.frame)}">${img}</picture>`:img;
-};
-const link=(p,cls='')=>`<a class="${cls}" href="project/${p.id}/">${picture(p.id,p.title+' — '+p.type)}<div class="index-caption"><h2>${p.title}</h2><span>${p.category} ↗</span></div>${projectTags(p)}</a>`;
+const motion = new Set(motionAssets);
+function videoPoster(key) {
+  return mobileMedia.videos[key]?.poster || A[key].replace(/\.mp4$/, '.jpg');
+}
+
+function picture(key, alt = '', cls = '', eager = false, inRail = false) {
+  const [width, height] = DIM[key];
+  const video = A[key].endsWith('.mp4');
+  const animation = mobileMedia.anim[key];
+  const poster = video ? videoPoster(key) : animation?.frame;
+  const dimensions = `width="${width}" height="${height}"`;
+  const loading = eager ? 'fetchpriority="high"' : 'loading="lazy"';
+
+  // A real, lazy image is the accessible fallback until a moving preview is visible.
+  if (inRail && poster) {
+    return `<img ${dimensions} src="${esc(poster)}" data-clip="${esc(key)}" alt="${esc(alt)}" class="${cls}" ${loading} decoding="async" draggable="false">`;
+  }
+  if (video) {
+    return `<video ${dimensions} src="${esc(A[key])}" poster="${esc(poster)}" aria-label="${esc(alt)}" class="${cls}" muted loop playsinline preload="none" draggable="false"></video>`;
+  }
+  const sources = responsive(key, inRail ? MOBILE_SIZES : '(max-width: 768px) 100vw');
+  const fallback = motion.has(key) && !animation ? ' data-animated-image' : '';
+  const img = `<img ${dimensions} src="${esc(A[key])}"${sources}${fallback} data-asset="${esc(key)}" alt="${esc(alt)}" class="${cls}" ${loading} decoding="async" draggable="false">`;
+  if (!animation) return img;
+  return `<picture style="display:contents"><source media="(prefers-reduced-motion: reduce)" srcset="${esc(animation.frame)}">${img}</picture>`;
+}
+export function projectCard(p) {
+  const label = /concept/i.test(p.context || '') ? 'Independent concept' : p.category;
+  return `<a class="index-card" href="project/${p.id}/">
+    ${picture(p.id, p.title + ' — ' + p.type)}
+    <div class="index-caption"><h2>${esc(p.title)}</h2><span>${esc(label)} ↗</span></div>
+  </a>`;
+}
 const tag=t=>`<span class="tag">${t}</span>`;
 const artStyle=key=>`--image-ratio:${DIM[key][0]/DIM[key][1]};--native-width:${DIM[key][0]}px`;
 function projectSummary(p){return p.summary||p.body||p.desc;}
@@ -42,25 +67,46 @@ function projectTagIcon(tag){
 
 function projectTags(p){const tags=PROJECT_TAGS[p.id]||(p.tags||[p.category].filter(Boolean));if(!tags||!tags.length)return '';return `<div class="project-tags">${tags.map(t=>`<span class="project-tag">${projectTagIcon(t)}<span>${esc(t)}</span></span>`).join('')}</div>`;}
 
-function artwork(p,key,i,coverLink=false){return coverLink?`<a class="art-slide" style="${artStyle(key)}" href="project/${p.id}/" aria-label="View ${esc(p.title)} project — ${esc(p.captions[i])}">${picture(key,p.captions[i],'',false,true)}</a>`:`<button class="art-slide" style="${artStyle(key)}" data-lightbox="${key}" data-caption="${esc(p.captions[i])}" aria-label="Enlarge ${esc(p.captions[i])}">${picture(key,p.captions[i],'',false,true)}</button>`}
+function artwork(p, key, i, coverLink = false) {
+  const visual = picture(key, p.captions[i], '', false, true);
+  const label = esc(p.captions[i]);
+  // The heading already links to this project. Keep one keyboard stop for the whole rail.
+  if (coverLink) {
+    return `<a class="art-slide" tabindex="-1" style="${artStyle(key)}" href="project/${p.id}/" aria-label="View ${esc(p.title)} project — ${label}">${visual}</a>`;
+  }
+  return `<button class="art-slide" style="${artStyle(key)}" data-lightbox="${key}" data-caption="${label}" aria-label="Enlarge ${label}">${visual}</button>`;
+}
 
 function railControls(p){return `<div class="rail-footer"><span class="rail-hint-desktop">Scroll to see more</span><span class="rail-hint-mobile">Drag to see more →</span><div><button class="motion-toggle" aria-label="Pause gallery motion" aria-pressed="false">Play motion</button><button class="rail-prev" aria-label="Previous ${p.title} artwork">←</button><button class="rail-next" aria-label="Next ${p.title} artwork">→</button></div></div>`}
 
-function gallery(p, caseStudyLabel = '') {
- const caseStudyLink = caseStudyLabel
-  ? `<a class="text-link" href="project/${esc(p.id)}/">${esc(caseStudyLabel)} <span aria-hidden="true">→</span></a>`
-  : '';
- return `<section class="project-row" aria-labelledby="row-${p.id}"><div class="row-heading"><h2 class="project-row-heading"><a href="project/${p.id}/" class="row-title" id="row-${p.id}">${p.title}</a></h2><p>${esc(projectSummary(p))}</p>${caseStudyLink}${projectTags(p)}</div><div class="rail natural-rail" data-moving tabindex="0" role="region" aria-label="${p.title} artwork gallery">${p.assets.map((key,i)=>artwork(p,key,i,true)).join('')}${p.assets.length===1?`<a class="rail-note" href="project/${p.id}/" style="--project-color:${p.color}"><span>${p.role}</span><p>${p.lead}</p><span>View project ↗</span></a>`:''}</div></section>`}
+function gallery(p) {
+ return `<section class="project-row" aria-labelledby="row-${p.id}"><div class="row-heading"><h2 class="project-row-heading"><a href="project/${p.id}/" class="row-title" id="row-${p.id}">${p.title}</a></h2><p>${esc(projectSummary(p))}</p>${projectTags(p)}</div><div class="rail natural-rail" data-moving tabindex="0" aria-keyshortcuts="ArrowLeft ArrowRight" role="region" aria-label="${p.title} artwork gallery">${p.assets.map((key,i)=>artwork(p,key,i,true)).join('')}${p.assets.length===1?`<a class="rail-note" href="project/${p.id}/" style="--project-color:${p.color}"><span>${p.role}</span><p>${p.lead}</p><span>View project ↗</span></a>`:''}</div></section>`}
 
 function films(){return `<section class="film-section"><div class="section-title"><div><h2>Films & <em>Indiclasses.</em></h2></div><p>At Prachyam, I worked on art direction and motion design for documentaries and educational series. Here are a few.</p></div><div class="film-grid">${FILMS.map((f,i)=>`<a class="film-card" href="${f.url}" target="_blank" rel="noopener noreferrer">${picture(f.asset,f.title)}<div class="film-meta"><span>${f.type}</span><span>↗</span></div><h3>${esc(f.title)}</h3></a>`).join('')}</div></section>`}
 
 function footer(){return `<footer class="portfolio-footer" aria-label="Portfolio footer"><div class="pf-main"><div class="pf-identity"><a class="pf-name" href="./">Shubham<br>Shinde<span aria-hidden="true">↗</span></a><p class="pf-statement">I’m a design lead who also does the making.</p><p class="pf-location">Bengaluru, India</p></div><div class="pf-navigation"><nav aria-label="Footer navigation"><a href="work/">Selected work <span aria-hidden="true">↗</span></a><a href="about/">About me <span aria-hidden="true">↗</span></a><a href="studies/">Case studies <span aria-hidden="true">↗</span></a><a href="services/">Services <span aria-hidden="true">↗</span></a><a href="blog/">Blog <span aria-hidden="true">↗</span></a><a href="contact/">Contact <span aria-hidden="true">↗</span></a><a href="Shubham-Shinde-Resume.html" target="_blank" rel="noopener">Résumé <span aria-hidden="true">↗</span></a><a href="https://www.behance.net/shubhamshinde" target="_blank" rel="noopener noreferrer">Behance <span aria-hidden="true">↗</span></a></nav><a class="pf-cta" href="contact/"><span>Say hello</span><span class="pf-arrow" aria-hidden="true">↗</span></a></div><div class="pf-contact"><span class="pf-label">Want to work together?</span><p>I work on brand identity, websites, art direction and motion. Tell me what you’re working on.</p><a href="mailto:shubhamshinde52@gmail.com">shubhamshinde52@gmail.com <span aria-hidden="true">↗</span></a></div></div><div class="pf-bottom"><span>© ${new Date().getFullYear()} Shubham Shinde</span><a href="./">Back to home <span aria-hidden="true">↑</span></a></div></footer>`;}
 
-function homeGallery(p){const excluded=HOME_MEDIA_EXCLUSIONS[p.id]||[];if(excluded.length){const indices=p.assets.map((key,i)=>i).filter(i=>!excluded.includes(p.assets[i]));p={...p,assets:indices.map(i=>p.assets[i]),captions:indices.map(i=>p.captions[i])};}if(p.id==='benchmark-report'){return gallery({...p,assets:["original-benchmark-insight", "original-benchmark-criteria", "benchmark-poster-orders", "benchmark-poster-images", "benchmark-poster-seats", "benchmark-data", "benchmark-contents"],captions:["Data to insight \u2014 animated report introduction", "Benchmark criteria \u2014 motion sequence", "Digital order capture \u2014 animated poster", "Product images \u2014 animated poster", "Rep seats \u2014 animated poster", "Benchmark charts and company overview", "Contents and introduction \u2014 editorial layout"]})}return gallery(p.id==='wizcrm'?{...p,assets:["original-crm-features", "original-crm-home-copilot", "crm-home-pipeline", "crm-home-dashboard", "crm-home-desktop", "crm-home-features"],captions:["WizCRM — feature animation", "AI copilot and deal pipeline — motion study", "Deals pipeline — product visual", "Accounts, activities and reporting — product visual", "WizCRM — desktop landing page", "WizCRM — core capability illustrations"]}:p)}
+// Let the first few frames show different parts of the assignment.
+const homeFrames = {
+  wizcrm: ['crm-home-desktop', 'original-crm-home-copilot', 'crm-home-pipeline', 'original-crm-features', 'crm-home-features'],
+  daulat: ['original-daulat-04', 'original-daulat-01', 'daulat-case-mobile', 'original-daulat-03', 'daulat-case-typography'],
+  'benchmark-report': ['original-benchmark-insight', 'benchmark-data', 'benchmark-landing', 'benchmark-poster-orders', 'benchmark-contents', 'original-benchmark-criteria'],
+  ecolab: ['ecolabextra1', 'ecolabgif0', 'ecolabextra3', 'ecolabgif2', 'ecolabextra2'],
+};
+const homeCaptions = {
+  'original-benchmark-insight': 'Data to insight — animated report introduction',
+  'original-benchmark-criteria': 'Benchmark criteria — motion sequence',
+};
+function homeGallery(p) {
+  const excluded = HOME_MEDIA_EXCLUSIONS[p.id] || [];
+  const assets = homeFrames[p.id] || p.assets.filter(key => !excluded.includes(key));
+  const captions = assets.map(key => homeCaptions[key] || p.captions[p.assets.indexOf(key)]);
+  return gallery({ ...p, assets, captions });
+}
 
 function about(){return `<article class="about-folio about-personal about-editorial about-short" aria-label="About Shubham Shinde">
 <section class="ae ae-intro"><h1>I’m Shubham. I like making things. And making them a little better.</h1><div class="ae-intro-grid"><div class="ae-intro-copy"><p>I’m a design lead in Bengaluru, currently at WizCommerce. I work on brands, films and websites.</p><p class="personal-intro">I started freelance design work in 2019, then moved from civil engineering into design full-time in 2020. Fewer bridges. More browser tabs.</p></div><figure class="ae-portrait"><img src="assets/about-shubham-red.webp" alt="Shubham Shinde seated in a studio" width="1122" height="1402" fetchpriority="high"><figcaption>Shubham Shinde <span>Still a work in progress.</span></figcaption></figure></div></section>
-<section class="ae about-stats" aria-label="Experience in numbers"><dl class="about-stat-grid"><div><dt>Years in design</dt><dd>7+</dd></div><div><dt>Brands worked with</dt><dd>50+</dd></div><div><dt>Views on content I’ve created</dt><dd>2M+</dd></div><div><dt>Combined funding raised by companies I’ve worked with</dt><dd>$25M+</dd></div></dl></section>
+<section class="ae about-stats" aria-label="Experience in numbers"><dl class="about-stat-grid"><div><dt>Years in design</dt><dd>7+</dd></div><div><dt>Brands worked with</dt><dd>50+</dd></div><div><dt>Views on content I’ve created</dt><dd>2M+</dd></div><div><dt>Videos I led across five Ecolab divisions</dt><dd>30+</dd></div></dl></section>
 <section class="ae ae-personality"><h2>A few things about me</h2><div class="personality-grid">
 <article><h3>One more tab.</h3><p>Design, history, filmmaking, a very specific typeface. I like a good rabbit hole. My browser knows.</p></article>
 <article><h3>“I could build that.”</h3><p>Usually how a side project starts. I use code and AI to try ideas out. Some become useful. All teach me something.</p></article>
@@ -86,9 +132,9 @@ function caseMedia(p,key,eager=false){
   const index=p.assets.indexOf(key);
   const caption=p.captions[index]||p.title+' — selected work';
   const video=A[key]?.endsWith('.mp4');
-  const poster=video&&(key.startsWith('original-')||key.startsWith('bhabha-motion-')||A[key].startsWith('assets/optimized/'))?A[key].replace(/\.mp4$/,'.jpg'):'';
+  const poster = video ? videoPoster(key) : '';
   return `<figure class="case-media" data-case-media="${esc(key)}">${video
-    ?`<video src="${esc(A[key])}" width="${DIM[key][0]}" height="${DIM[key][1]}" ${poster?`poster="${esc(poster)}"`:''} controls playsinline preload="none" aria-label="${esc(caption)}"></video>`
+    ?`<video src="${esc(A[key])}" width="${DIM[key][0]}" height="${DIM[key][1]}" poster="${esc(poster)}" ${eager ? '' : 'loading="lazy"'} controls playsinline preload="none" aria-label="${esc(caption)}"></video>`
     :`<button class="case-media-open" data-lightbox="${esc(key)}" data-caption="${esc(caption)}" aria-label="Enlarge ${esc(caption)}">${picture(key,caption,'',eager)}<span aria-hidden="true">View larger ↗</span></button>`}
     <figcaption><span>${esc(caption)}</span><span>${video?'Play film':'View artwork'}</span></figcaption></figure>`;
 }
@@ -97,9 +143,7 @@ function caseDecisionItems(p){
   return (p.story?.decisions||[]).map((text,i)=>({text,key:CASE_DECISION_MEDIA[p.id]?.[i]}));
 }
 
-function projectPage(p){
-  const next=PROJECTS[(PROJECTS.indexOf(p)+1)%PROJECTS.length];
-  const motion=new Set(motionAssets);
+export function localCase(p) {
   const ordered=[...p.assets.filter(k=>motion.has(k)),...p.assets.filter(k=>!motion.has(k))];
   const links=[...(p.watchLinks||[]),...(p.externalLinks?.length?p.externalLinks:(SOURCES[p.id]?[{label:'View on Behance',url:SOURCES[p.id]}]:[]))];
   const media=ordered.map((key,i)=>{
@@ -107,13 +151,13 @@ function projectPage(p){
     const ratio=DIM[key][0]/DIM[key][1];
     const full=!['crm-tablet','crm-laptop'].includes(key)&&(motion.has(key)||ratio>1.7||ratio<.65||/overview|typograph|guideline|brief|website|layout|editorial|report|direction|opportunit|capabilit|dashboard|pipeline|landing|presentation/i.test(caption));
     return `<div class="case-index-cell ${full?'is-wide':''}">${caseMedia(p,key,i===0)}</div>`;
-  }).join('');
-  return `<div class="case-index-layout"><aside class="case-index-info"><a class="case-index-back" href="work/">All work</a><h1>${esc(p.title)}</h1><p>${esc(projectSummary(p))}</p><dl><dt>My role</dt><dd>${esc(p.role)}</dd>${p.year?`<dt>Year</dt><dd>${esc(p.year)}</dd>`:''}</dl>${p.context?`<p class="case-index-context">${esc(p.context)}</p>`:''}<nav class="case-index-links" aria-label="Project links">${links.map(l=>`<a class="case-index-primary" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join('')}</nav></aside><section class="case-index-grid" aria-label="${esc(p.title)} selected work">${media}</section></div><nav class="case-index-end" aria-label="Continue exploring"><p>Have something in mind?</p><a href="mailto:shubhamshinde52@gmail.com">Let’s talk</a><a href="project/${next.id}/">Next: ${esc(next.title)}</a></nav>`;
+  });
+  return {links, media};
 }
 
 function storySections(p){
   return `<section class="case-decisions" id="case-process" tabindex="-1"><div class="case-section-heading"><div><h2>What shaped the design</h2></div></div>${caseDecisionItems(p).map((d,i)=>`<article class="case-decision"><div class="case-decision-copy"><span class="case-decision-number">${String(i+1).padStart(2,'0')}</span><p>${esc(d.text)}</p></div>${d.key?caseMedia(p,d.key):''}</article>`).join('')}</section>`;
 }
 
-function projectIndex(){return `<section class="studies-index"><div class="filter-bar" role="group" aria-label="Filter projects">${['All',...CATEGORIES].map((x,i)=>`<button class="pill ${i===0?'active':''}" data-filter="${x}" aria-pressed="${i===0}">${x}</button>`).join('')}</div><div class="index-grid studies-grid">${PROJECTS.map(p=>`<div data-category="${p.category}">${link(p,'index-card')}</div>`).join('')}</div></section>`}
-export {projectSummary,projectPage,gallery,homeGallery,films,footer,about,studies};
+function projectIndex(){return `<section class="studies-index"><div class="filter-bar" role="group" aria-label="Filter projects">${['All',...CATEGORIES].map((x,i)=>`<button class="pill ${i===0?'active':''}" data-filter="${x}" aria-pressed="${i===0}">${x}</button>`).join('')}</div><div class="index-grid studies-grid">${PROJECTS.map(p=>`<div data-category="${p.category}">${projectCard(p)}</div>`).join('')}</div></section>`}
+export {projectSummary,gallery,homeGallery,films,footer,about,studies};

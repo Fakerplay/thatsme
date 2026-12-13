@@ -7,6 +7,10 @@ const projects = defineCollection({
     id: z.string(), title: z.string().min(1), type: z.string(),
     category: z.string(), year: z.string(), role: z.string(),
     summary: z.string().min(1), order: z.number().int(),
+    designNote: z.object({
+      heading: z.string().min(1), description: z.string().min(1),
+      prompt: z.string().min(1), subject: z.string().min(1),
+    }).optional(),
     assets: z.array(z.string()).min(1), captions: z.array(z.string()),
   }).passthrough().refine(p => p.assets.length === p.captions.length, {
     message: 'Every project visual needs a matching caption.',

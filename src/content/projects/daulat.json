@@ -1,7 +1,7 @@
 {
   "id": "daulat",
   "title": "Daulat",
-  "type": "Digital experience",
+  "type": "Wealth management website",
   "year": "",
   "role": "Website design",
   "desc": "I designed a wealth-management website with engraved illustrations and clear paths to consultation.",
@@ -60,6 +60,12 @@
       "url": "https://daulat.co.in/"
     }
   ],
-  "order": 12,
-  "summary": "I designed Daulat’s website to introduce its wealth-management approach and guide visitors towards a consultation."
+  "order": 1,
+  "summary": "I designed Daulat’s website to take a prospective investor from the firm’s investment approach to a first conversation with an adviser.",
+  "designNote": {
+    "heading": "What does financial confidence look like?",
+    "description": "I paired engraved botanical forms and coins with a restrained green and gold palette. On smaller screens, I kept the investment approach easy to scan and the consultation link close to the copy.",
+    "prompt": "Rethinking your website?",
+    "subject": "Website design"
+  }
 }
