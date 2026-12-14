@@ -46,5 +46,9 @@ const additional = PROJECTS.filter(project => ['vistara','phyllo','bhabha','sola
   .other-projects :global(.index-caption) { flex-wrap: wrap; gap: 6px 10px; }
   .other-projects :global(.index-caption h2) { font-size: clamp(20px, 2vw, 30px) !important; }
   @media (max-width: 950px) { .other-projects { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-width: 600px) { .other-projects { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 600px) {
+    .more-work > .section-title { flex-direction: column; align-items: flex-start; }
+    .other-projects { grid-template-columns: minmax(0, 1fr); }
+    .other-projects :global(.index-caption span) { max-width: none; text-align: left; }
+  }
 </style>
