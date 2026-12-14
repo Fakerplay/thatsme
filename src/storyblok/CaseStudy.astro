@@ -1,19 +1,67 @@
 ---
-import {storyblokEditable} from '@storyblok/astro';
+import { storyblokEditable } from '@storyblok/astro';
 import StoryblokComponent from '@storyblok/astro/StoryblokComponent.astro';
-import {PROJECTS} from '../lib/projects.js';
-const {blok}=Astro.props;
-const current=PROJECTS.findIndex(p=>p.id===Astro.params.id);
-const next=PROJECTS[(current+1)%PROJECTS.length];
+import { PROJECTS } from '../lib/projects.js';
+import { localCase } from '../lib/render.js';
+import { companyLinks } from '../lib/links.js';
+
+const { blok, project } = Astro.props;
+const current = PROJECTS.findIndex(p => p.id === Astro.params.id);
+const next = PROJECTS[(current + 1) % PROJECTS.length];
+const p = blok || project;
+const note = PROJECTS[current]?.designNote;
+const local = blok ? null : localCase(project);
+const media = blok ? (blok.media || []) : local.media;
+const mailto = 'mailto:shubhamshinde52@gmail.com?subject=' + encodeURIComponent(note?.subject || 'Project enquiry about ' + p.title);
 ---
-<div class="case-index-layout" {...storyblokEditable(blok)}>
+<div class="case-index-layout" {...(blok ? storyblokEditable(blok) : {})}>
   <aside class="case-index-info">
     <a class="case-index-back" href="/work/">All work</a>
-    <h1>{blok.title}</h1><p>{blok.summary}</p>
-    <dl><dt>My role</dt><dd>{blok.role}</dd>{blok.year && <><dt>Year</dt><dd>{blok.year}</dd></>}</dl>
-    {blok.context && <p class="case-index-context">{blok.context}</p>}
-    <nav class="case-index-links" aria-label="Project links">{(blok.links || []).map(link=><StoryblokComponent blok={link}/>)}</nav>
+    <h1>{blok ? p.title : <Fragment set:html={companyLinks(p.title)} />}</h1>
+    <p>{blok ? p.summary : <Fragment set:html={companyLinks(p.summary)} />}</p>
+    <dl>
+      <dt>My role</dt><dd>{p.role}</dd>
+      {p.year && <><dt>Year</dt><dd>{p.year}</dd></>}
+    </dl>
+    {p.context && <p class="case-index-context">{blok ? p.context : <Fragment set:html={companyLinks(p.context)} />}</p>}
+    <nav class="case-index-links" aria-label="Project links">
+      {blok ? (blok.links || []).map(link => <StoryblokComponent blok={link} />)
+        : local.links.map(link => <a class="case-index-primary" href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>)}
+      {note && <a class="case-enquiry" href={mailto}>Discuss a similar project <span aria-hidden="true">↗</span></a>}
+    </nav>
   </aside>
-  <section class="case-index-grid" aria-label={blok.title+' selected work'}>{(blok.media || []).map(media=><StoryblokComponent blok={media}/>)}</section>
+  <section class="case-index-grid" aria-label={p.title + ' selected work'}>
+    {media.map((item, index) => (
+      <>
+        {blok ? <StoryblokComponent blok={item} eager={index === 0} /> : <Fragment set:html={item} />}
+        {index === 0 && note && (
+          <section class="case-index-cell is-wide design-note">
+            <h2>{note.heading}</h2>
+            <p>{note.description}</p>
+          </section>
+        )}
+      </>
+    ))}
+  </section>
 </div>
-<nav class="case-index-end" aria-label="Continue exploring"><p>Have something in mind?</p><a href="mailto:shubhamshinde52@gmail.com">Let’s talk</a><a href={next ? `/project/${next.id}/` : "/work/"}>{next ? `Next: ${next.title}` : "Explore all work"}</a></nav>
+<nav class="case-index-end" aria-label="Continue exploring">
+  <p>{note?.prompt || 'Have something in mind?'}</p>
+  <a href={mailto}>Let’s talk</a>
+  <a href={next ? '/project/' + next.id + '/' : '/work/'}>{next ? 'Next · ' + next.title : 'Explore all work'}</a>
+</nav>
+
+<style>
+  .case-enquiry {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 44px;
+    font-size: 15px;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+  }
+  .design-note { max-width: 640px; padding: clamp(18px, 3.4vw, 52px) 0; }
+  .design-note h2 { font-size: clamp(25px, 2.6vw, 36px) !important; text-wrap: balance; margin: 0; }
+  .design-note p { margin: 14px 0 0; line-height: 1.6; font-size: clamp(16px, 1.3vw, 19px); }
+  .case-index-end a { text-align: center; overflow-wrap: anywhere; }
+</style>

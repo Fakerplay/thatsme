@@ -1,7 +1,7 @@
 {
   "id": "ecolab",
   "title": "Ecolab",
-  "type": "Brand & motion",
+  "type": "Corporate films & event motion design",
   "year": "2025–26",
   "role": "Visual Design & Design Direction",
   "desc": "Event films, campaign visuals and internal showcases for Ecolab.",
@@ -56,6 +56,12 @@
       "url": "https://www.behance.net/gallery/254027613/Video-Work-for-Ecolab"
     }
   ],
-  "order": 2,
-  "summary": "I handled visual design for Ecolab’s films, event screens and internal showcases, including Spark Growth and RELIGHT."
+  "order": 3,
+  "summary": "At Ecolab, I led production on 30+ videos across five divisions, from exhibition screens to training films.",
+  "designNote": {
+    "heading": "Designing for a room and a screen.",
+    "description": "For an event like Spark Growth, the title had to read from across the room. For an internal year in review, I used motion to guide viewers from one message to the next. The selection includes refreshed portfolio frames alongside original work.",
+    "prompt": "Planning a film or event?",
+    "subject": "Film and motion design"
+  }
 }

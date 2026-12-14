@@ -1,7 +1,7 @@
 ---
 import Portfolio from '../layouts/Portfolio.astro';
 import {origin} from '../lib/seo.js';
-const {slug,title,seoTitle,author='Shubham Shinde',description,topCtaUrl,topCtaLabel='Try the tool',shareImage='/assets/og-g1-yellow.jpg',shareAlt='Shubham Shinde — design, art direction and hands-on work',published='2026-12-04',keywords=[],projectUrl='/contact/',projectLabel='Have a brand or website to build?',ctaText='Start a project',readTime='6 min read',section='journal',eyebrow,structuredData:providedStructuredData}=Astro.props;
+const {slug,title,seoTitle,author='Shubham Shinde',description,topCtaUrl,topCtaLabel='Try the tool',shareImage='/assets/og-g1-yellow.jpg',shareAlt=title,published='2026-12-04',keywords=[],projectUrl='/contact/',projectLabel='Have a brand or website to build?',ctaText='Start a project',readTime='6 min read',section='journal',eyebrow,structuredData:providedStructuredData}=Astro.props;
 const isBlog=section==='blog';
 const pageTitle=seoTitle||title+' — Shubham Shinde';
 const canonical=new URL(`${section}/${slug}/`,origin).href;

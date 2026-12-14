@@ -7,21 +7,48 @@ import HomeNotes from '../components/HomeNotes.astro';
 import IdentityFaq from '../components/IdentityFaq.astro';
 import ProjectGallery from '../components/ProjectGallery.astro';
 import { PROJECTS } from '../lib/projects.js';
-import { films } from '../lib/render.js';
+import { films, projectCard } from '../lib/render.js';
 import { companyLinks } from '../lib/links.js';
 import { identityFaqSchema } from '../lib/identity-faq.js';
 import { origin } from '../lib/seo.js';
-// Homepage shows a curated set; /work/ lists every project.
-const HOME_IDS=['benchmark-report','wizcrm','ecolab','solace','vistara','ikea','bhabha','phyllo','daulat','solaris'];
-const HOME=PROJECTS.filter(p=>HOME_IDS.includes(p.id));
+const featured = PROJECTS.slice(0, 4);
+const additional = PROJECTS.filter(project => ['vistara','phyllo','bhabha','solace','solaris','ikea'].includes(project.id));
 ---
-<Portfolio page="home" title="Shubham Shinde — Brand Designer in Bengaluru" description="Graphic Design Lead at WizCommerce, Bengaluru. Freelance brand identity, websites, film and motion, including Ecolab, Phyllo, Prachyam and Daulat." structuredData={identityFaqSchema(origin)}>
+<Portfolio page="home" title="Shubham Shinde — Freelance Brand, Web & Motion Designer" description="Product websites, brand identities and launch films by Shubham Shinde, design lead at WizCommerce. Based in Bengaluru, available for remote projects." structuredData={identityFaqSchema(origin)}>
   <HomeIntro />
-  {HOME.slice(0,4).map(project=><ProjectGallery project={project} homepage />)}
+  {featured.map(project => <ProjectGallery project={project} homepage />)}
   <Fragment set:html={companyLinks(films())} />
-  <section class="more-work"><div class="section-title"><h2>More of my work.</h2><a class="text-link" href="work/">Browse all projects ↗</a></div>{HOME.slice(4).map(project=><ProjectGallery project={project} homepage />)}</section>
+  <section class="more-work">
+    <div class="section-title">
+      <h2>More of my work.</h2>
+      <a class="text-link" href="work/">Browse all projects ↗</a>
+    </div>
+    <div class="index-grid other-projects">
+      {additional.map(project => <Fragment set:html={projectCard(project)} />)}
+    </div>
+  </section>
   <IllustrationArchive />
   <HomeNotes />
   <IdentityFaq />
   <HomeContact />
 </Portfolio>
+
+<style>
+  .other-projects {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(26px, 4vw, 54px) 24px;
+  }
+  .other-projects :global(.index-card img) {
+    height: auto;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+  }
+  .other-projects :global(.index-caption) { flex-wrap: wrap; gap: 6px 10px; }
+  .other-projects :global(.index-caption h2) { font-size: clamp(20px, 2vw, 30px) !important; }
+  @media (max-width: 950px) { .other-projects { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 600px) {
+    .more-work > .section-title { flex-direction: column; align-items: flex-start; }
+    .other-projects { grid-template-columns: minmax(0, 1fr); }
+    .other-projects :global(.index-caption span) { max-width: none; text-align: left; }
+  }
+</style>

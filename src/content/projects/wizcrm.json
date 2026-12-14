@@ -1,7 +1,7 @@
 {
   "id": "wizcrm",
   "title": "WizCRM",
-  "type": "Website & product visuals",
+  "type": "B2B SaaS website & motion",
   "category": "Web & digital",
   "year": "",
   "role": "Research, visual design & website design",
@@ -62,6 +62,12 @@
       "url": "https://wizcommerce.com/product/ai-crm-for-distributors-and-wholesalers/"
     }
   ],
-  "order": 1,
-  "summary": "I designed WizCRM’s landing page and product visuals, connecting its CRM and AI features to everyday sales tasks."
+  "order": 0,
+  "summary": "I had three days to design a landing page for a CRM that was still taking shape. I built the page around a sales rep’s day.",
+  "designNote": {
+    "heading": "Which deal needs attention first?",
+    "description": "That question gave me a way to explain the AI features. I used the pipeline to show how a rep spots an opportunity, then brought the follow-up task into focus. Each animation demonstrates one decision.",
+    "prompt": "Launching a product?",
+    "subject": "Product page and walkthrough"
+  }
 }
