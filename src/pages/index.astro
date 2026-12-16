@@ -15,7 +15,7 @@ import { origin } from '../lib/seo.js';
 const HOME_IDS=['benchmark-report','wizcrm','ecolab','solace','vistara','ikea','bhabha','phyllo','daulat','solaris'];
 const HOME=PROJECTS.filter(p=>HOME_IDS.includes(p.id));
 ---
-<Portfolio page="home" title="Shubham Shinde — Brand Designer in Bengaluru" description="Graphic Design Lead at WizCommerce, Bengaluru. Freelance brand identity, websites, film and motion, including Ecolab, Phyllo, Prachyam and Daulat." structuredData={identityFaqSchema(origin)}>
+<Portfolio page="home" title="Shubham Shinde — Brand, Web & Motion Design for B2B SaaS" description="Brand identity, websites and launch films for B2B SaaS teams, founders and agencies. I take a few freelance projects with teams in the US and Australia." structuredData={identityFaqSchema(origin)}>
   <HomeIntro />
   {HOME.slice(0,4).map(project=><ProjectGallery project={project} homepage />)}
   <Fragment set:html={companyLinks(films())} />

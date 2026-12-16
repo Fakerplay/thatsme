@@ -31,7 +31,7 @@ for f in files:
  check(any(t=='link' and d.get('rel')=='canonical' and d.get('href')==expected for t,d in p.tags),'incorrect primary canonical')
  check(any(t=='meta' and d.get('property')=='og:url' and d.get('content')==expected for t,d in p.tags),'incorrect social URL')
  graph=p.json[0]['@graph'] if p.json else []
- check(any(n.get('@type')=='Person' and 'https://www.linkedin.com/in/shubhamshinde' in n.get('sameAs',[]) for n in graph),'missing LinkedIn identity')
+ check(any(n.get('@type')=='Person' and 'https://www.linkedin.com/in/shubham-shinde-design/' in n.get('sameAs',[]) for n in graph),'missing LinkedIn identity')
  if label.startswith('project/'):
   check(any(n.get('@type')=='BreadcrumbList' for n in graph),'missing project breadcrumbs')
   check(not any(t=='meta' and d.get('property')=='og:image' and 'about-shubham' in d.get('content','') for t,d in p.tags),'project social preview uses portrait')
