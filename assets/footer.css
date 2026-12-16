@@ -26,3 +26,8 @@ html:not(#footer-a#footer-b#footer-c#footer-d#footer-e) .portfolio-footer a:focu
 @media(min-width:760px){.portfolio-footer .pf-main{grid-template-columns:1fr 1fr;gap:40px}.portfolio-footer .pf-contact{grid-column:1/-1;flex-direction:row;align-items:center}.portfolio-footer .pf-contact p{flex:1}.portfolio-footer .pf-bottom{margin-top:64px}}
 @media(min-width:1200px){.portfolio-footer .pf-main{grid-template-columns:1fr 1.15fr 1fr;gap:clamp(32px,4vw,72px)}.portfolio-footer .pf-contact{grid-column:auto;flex-direction:column;align-items:stretch}.portfolio-footer .pf-contact p{flex:0}.portfolio-footer .pf-bottom{margin-top:96px}.portfolio-footer .pf-statement{margin-top:64px!important}}
 @media(max-width:380px){html:not(#footer-a#footer-b#footer-c#footer-d#footer-e) .portfolio-footer{padding:24px 20px}.portfolio-footer nav{grid-template-columns:1fr}}
+
+/* The portfolio guide opens from the footer; it shares the link-tile look. */
+html:not(#footer-a#footer-b#footer-c#footer-d#footer-e) .portfolio-footer nav button.pf-guide{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:60px;margin:0;padding:16px;background:#1d1f19!important;border:0!important;border-radius:4px;box-shadow:none!important;color:inherit!important;font:inherit;font-size:15px;line-height:1.4;letter-spacing:inherit;text-align:left;text-transform:none;cursor:pointer;transform:none!important}
+html:not(#footer-a#footer-b#footer-c#footer-d#footer-e) .portfolio-footer nav button.pf-guide>span{display:inline!important;color:#8c9580;font-size:16px}
+html:not(#footer-a#footer-b#footer-c#footer-d#footer-e) .portfolio-footer nav button.pf-guide:hover{opacity:.6}
