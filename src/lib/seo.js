@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import data from '../data/portfolio.json';
 import {companies} from './links.js';
-export const origin='https://studioshubham.vercel.app/';
+export const origin='https://studioshubham.com/';
 const root=process.cwd();
 const absolute=relative=>new URL(relative,origin).href;
 const person={'@type':'Person','@id':absolute('#person'),name:'Shubham Shinde',url:origin,description:'Design Lead, Art Director and hands-on designer based in Bengaluru, with 7+ years in design including freelance work that began in 2019.',jobTitle:'Graphic Design Lead',email:'mailto:shubhamshinde52@gmail.com',worksFor:{'@type':'Organization','@id':'https://wizcommerce.com/#organization',name:'WizCommerce',url:companies.WizCommerce},homeLocation:{'@type':'Place',name:'Bengaluru, India'},sameAs:['https://www.behance.net/shubhamshinde','https://www.linkedin.com/in/shubham-shinde-design/'],knowsAbout:['Brand identity','Art direction','Motion design','Website design','AI-assisted design','Creative coding','Interactive web experiences'],image:absolute('assets/about-shubham-red.webp')};

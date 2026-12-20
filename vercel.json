@@ -73,7 +73,18 @@
           "value": "thatsme-nine.vercel.app"
         }
       ],
-      "destination": "https://studioshubham.vercel.app/:path*",
+      "destination": "https://studioshubham.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "studioshubham.vercel.app"
+        }
+      ],
+      "destination": "https://studioshubham.com/:path*",
       "permanent": true
     }
   ],
