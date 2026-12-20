@@ -102,13 +102,16 @@ function caseDecisionItems(p){
 }
 
 // The written case study under the gallery. Content comes from the optional `page` object in
-// src/content/projects/<id>.json: {brief, did:[paragraphs], outcome, qa:[{q,a}]}.
+// src/content/projects/<id>.json: {brief, did:[paragraphs], outcome, qa:[{q,a}], related:[{href,label,note}], reading:[{href,label,source}]}.
+// Text may hold links as [words](/path/) for pages on this site or [words](https://…) for outside pages.
+const inline=t=>esc(t).replace(/\[([^\]]+)\]\(((?:\/|https:\/\/)[^)\s]+)\)/g,(_,w,u)=>u.startsWith('/')?`<a href="${u.slice(1)}">${w}</a>`:`<a href="${u}" target="_blank" rel="noopener">${w}</a>`);
 function projectNotes(p){
   const n=p.page;if(!n)return '';
-  const paras=v=>[].concat(v||[]).map(t=>`<p>${esc(t)}</p>`).join('');
+  const paras=v=>[].concat(v||[]).map(t=>`<p>${inline(t)}</p>`).join('');
+  const list=(items,meta)=>`<ul class="sr-case-links">${items.map(x=>{const ext=/^https:/.test(x.href);return `<li><a href="${esc(ext?x.href:x.href.replace(/^\//,''))}"${ext?' target="_blank" rel="noopener"':''}>${esc(x.label)}</a>${meta(x)?`<span>${esc(meta(x))}</span>`:''}</li>`}).join('')}</ul>`;
   const block=(title,body)=>body?`<div class="sr-case-block"><h2>${title}</h2><div class="sr-case-text">${body}</div></div>`:'';
-  const qa=(n.qa||[]).length?`<div class="sr-case-block sr-case-qa"><h2>Questions people ask</h2><div class="sr-case-text">${n.qa.map(x=>`<h3>${esc(x.q)}</h3><p>${esc(x.a)}</p>`).join('')}</div></div>`:'';
-  return `<section class="sr-case" aria-label="${esc(p.title)} case study">${block('The brief',paras(n.brief))}${block('What I did',paras(n.did))}${block('The outcome',paras(n.outcome))}${qa}</section>`;
+  const qa=(n.qa||[]).length?`<div class="sr-case-block sr-case-qa"><h2>Questions people ask</h2><div class="sr-case-text">${n.qa.map(x=>`<h3>${esc(x.q)}</h3><p>${inline(x.a)}</p>`).join('')}</div></div>`:'';
+  return `<section class="sr-case" aria-label="${esc(p.title)} case study">${block('The brief',paras(n.brief))}${block('What I did',paras(n.did))}${block('The outcome',paras(n.outcome))}${qa}${(n.related||[]).length?block('Related work',list(n.related,x=>x.note)):''}${(n.reading||[]).length?block('Further reading',list(n.reading,x=>x.source)):''}</section>`;
 }
 
 function projectPage(p){
