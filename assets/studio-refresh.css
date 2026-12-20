@@ -87,7 +87,10 @@ html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-coin:nth-child(4) span{-webkit-mask
 @media(max-width:640px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-coins{--k:.66;height:140px;margin-bottom:22px}}
 
 /* Notes lists without the number column */
-html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .home-notes-list>a{grid-template-columns:minmax(0,1fr) 20px}
+/* each note on the homepage leads with a 16:9 thumbnail */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .home-notes-list>a{grid-template-columns:clamp(132px,17vw,232px) minmax(0,1fr) 20px;align-items:start;gap:clamp(16px,2.2vw,32px)}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .home-notes-list .sr-note-thumb{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:#e6e6e0}
+@media(max-width:560px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .home-notes-list>a{grid-template-columns:104px minmax(0,1fr);gap:14px}html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .home-notes-list>a>span{display:none}}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .launch-list>.launch-list-item{grid-template-columns:minmax(0,1fr) auto}
 @media(max-width:700px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .launch-list>.launch-list-item{grid-template-columns:minmax(0,1fr)}html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .launch-list>.launch-list-item .launch-read{grid-column:1}}
 
