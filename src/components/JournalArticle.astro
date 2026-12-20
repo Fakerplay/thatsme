@@ -43,12 +43,12 @@ const structuredData=providedStructuredData||articleSchema;
     <div class={`journal-body ${isBlog ? 'journal-body-blog' : ''}`}>
       {isBlog ? <div class="journal-copy journal-blog-copy"><slot /></div> : <slot />}
     </div>
-    <div class="jr-foot">
+    {!(isBlog && projectUrl==='/contact/') && <div class="jr-foot">
       <div class="jr-try">
         <div><p class="jr-eyebrow">{isBlog ? 'Work with me' : 'Made with AI · Directed by me'}</p><h2>{projectLabel}</h2></div>
         <a class="case-index-primary" href={projectUrl} target={projectUrl.startsWith('http')?'_blank':undefined} rel={projectUrl.startsWith('http')?'noopener noreferrer':undefined}>{ctaText}</a>
       </div>
-    </div>
+    </div>}
   </article>
 </Portfolio>
 <style is:global>
