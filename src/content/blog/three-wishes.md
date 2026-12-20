@@ -1,14 +1,14 @@
 ---
 title: "What if three wishes were plenty?"
 slug: three-wishes
-description: "If a genie gave you the power to build anything, would you know what was worth building? A designer’s thoughts on AI, attention and ambition."
+description: "An essay by designer Shubham Shinde on AI, attention and ambition: what happens when the wish to build every idea you have starts to come true."
 category: "Design & AI"
 pubDate: 2026-12-13
 readTime: "6 min read"
-keywords: ["creativity", "AI", "attention"]
+keywords: ["creativity", "AI", "attention", "building with AI", "designer essay"]
 ---
 
-If a genie granted you every wish you’ve ever made, would you be happy with the life you’d put together?
+Suppose a genie granted every wish I’ve ever made. I’m not sure I’d be happy with the life they added up to.
 
 I’d like a chance to go through the list first.
 
@@ -22,7 +22,7 @@ For the first time in my life, I have a fairly decent shot at finding out how th
 
 ## The part I left out
 
-For years, if you’d asked me what I’d do if I knew how to code, I’d have had a fairly long answer. I’m a visual designer. There are plenty of things I’ve imagined that I could draw, animate or put together in Figma, but couldn’t quite get to work on someone else’s phone.
+For years, if you’d asked me what I’d do if I knew how to code, I’d have had a fairly long answer. I’m a [visual designer](/about/). There are plenty of things I’ve imagined that I could draw, animate or put together in Figma, but couldn’t quite get to work on someone else’s phone.
 
 It’s easy to be generous with yourself in a hypothetical situation. In my head, the version of me who knew how to code also happened to be remarkably disciplined. He finished his side projects. He knew which ideas were worth pursuing. Somehow, he had his weekends free.
 
@@ -56,7 +56,9 @@ I’m wary of calling that difference talent. A good deal of what I can spot tod
 
 That last bit interests me. Even with the same experience and the same tools, I’m a very different designer depending on the state of mind I bring to the desk.
 
-Incidentally, if you’re curious about what I’ve been making after work, [here’s a little browser game I built with AI](https://fakerplay.github.io/marbles/). You can play a round with a friend.
+Incidentally, if you’re curious about what I’ve been making after work, [here’s Marbles, a little browser game I built with AI](https://fakerplay.github.io/marbles/). You can play a round with a friend.
+
+The game isn’t the only one. [PinDrop](/blog/pindrop-pinterest-references-for-ai-video/) came from my team needing a faster way to gather video references, and the [experiments page](/experiments/) has a dither tool and two Diwali pieces that each started from a concept prompt I wrote.
 
 ## The appeal of starting over
 
@@ -66,7 +68,7 @@ By then I’ve usually solved the problem that made me curious in the first plac
 
 And just then, the football magazine starts looking very attractive.
 
-It’s an unfair comparison. In my head the magazine has a stunning first issue and a loyal readership. Nobody’s turned down an interview. I haven’t had to chase a single photographer for permission to use a picture. I certainly haven’t had to come up with a second issue.
+It’s an unfair comparison. In my head the magazine has a beautiful first issue and a loyal readership. Nobody’s turned down an interview. I haven’t had to chase a single photographer for permission to use a picture. I certainly haven’t had to come up with a second issue.
 
 I suspect this is where having an AI agent working away in another window can fool me a little. I can get it started on the magazine while I finish up here. What’s the harm?
 

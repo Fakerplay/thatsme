@@ -1,15 +1,15 @@
 ---
 import JournalArticle from '../../components/JournalArticle.astro';
-const title='A Diwali effects tool, with a little festival in it';
-const description='A custom AI-built Diwali motion experience, directed by Shubham Shinde and shown through a 14-second isometric showcase of diya, anar, chakri, kandil and kamal.';
+const title='Diwali effects: five festival lights on an isometric grid';
+const description='Diya, anar, chakri, kandil and kamal, each with its own light effect on an isometric island: a Diwali motion piece I directed and built with AI.';
 const poster='assets/journal/diwali/kandil-poster.jpg';
 ---
-<JournalArticle section="experiments" readTime="1 min read" slug="diwali-isometric-motion" title={title} seoTitle="A Diwali effects tool built with AI — Shubham Shinde" description={description} shareImage={poster} shareAlt="Five glowing Diwali objects arranged across a dark isometric grid" projectUrl="/assets/journal/diwali/kandil-motion.mp4" projectLabel="Watch the Diwali effects showcase" ctaText="Watch the showcase" keywords={['AI-built creative tool','Diwali effects','Diwali motion design','isometric animation','creative technology','designer in India']}>
-  <figure class="journal-media"><video controls playsinline preload="none" poster={poster} aria-label="14-second showcase of the Diwali effects experience"><source src="/assets/journal/diwali/kandil-motion.mp4" type="video/mp4"></video><figcaption>The 14-second showcase of the Diwali effects experience.</figcaption></figure>
+<JournalArticle section="experiments" readTime="2 min read" slug="diwali-isometric-motion" title={title} seoTitle="Diwali effects in isometric motion — Shubham Shinde" description={description} shareImage={poster} shareAlt="Five glowing Diwali objects arranged across a dark isometric grid" projectUrl="/assets/journal/diwali/kandil-motion.mp4" projectLabel="Watch the Diwali effects showcase" ctaText="Watch the showcase" keywords={['Diwali motion design','isometric animation','Diwali effects','AI-built creative tool','creative technology']}>
+  <figure class="journal-media"><video controls playsinline preload="none" poster={poster} aria-label="14-second showcase of the Diwali effects experience"><source src="/assets/journal/diwali/kandil-motion.mp4" type="video/mp4"></video><figcaption>The 14-second showcase: the camera visits each of the five islands, then pulls back to show the whole set.</figcaption></figure>
   <section class="journal-copy">
     <h2>What it is</h2>
-    <p>A Diwali effects experience built around five familiar forms: <strong>diya, anar, chakri, kandil and kamal</strong>. Each sits on its own island on an isometric grid, with its own colour and moment of light.</p>
-    <p>I wrote the concept prompt and AI built the experience; I directed which objects belong and how each one should feel.</p>
+    <p><strong>Diwali effects</strong>, also called Five Lights, is a small motion piece built around five familiar Diwali forms: the <strong>diya</strong> (clay lamp), the <strong>anar</strong> (fountain firework), the <strong>chakri</strong> (spinning firework), the <strong>kandil</strong> (hanging lantern) and the <strong>kamal</strong> (lotus). Each sits on its own island on an isometric grid, with its own colour and its own moment of light.</p>
+    <p>I wrote the concept prompt and AI wrote the code. My part was the direction: which objects belong in the set and how each effect should feel.</p>
     <h2>How it works</h2>
     <ol class="journal-steps">
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><div><b>Five islands</b><span>Diya, anar, chakri, kandil and kamal, one per plinth.</span></div></li>
@@ -17,8 +17,11 @@ const poster='assets/journal/diwali/kandil-poster.jpg';
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="12" height="10" rx="1.5"/><path d="M15 10l6-3v10l-6-3"/></svg><div><b>The camera tours</b><span>It moves through the set, one effect at a time.</span></div></li>
       <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><div><b>Then pulls back</b><span>The whole arrangement clicks into view.</span></div></li>
     </ol>
-    <p><a href="https://github.com/Fakerplay/diwali-five-lights" target="_blank" rel="noopener noreferrer">Browse the Five Lights source on GitHub</a></p>
-    <h2>See it in client work</h2>
-    <p>The same motion thinking shaped the <a href="/project/benchmark-report/">B2B Commerce Benchmark Report</a> for WizCommerce: art direction, editorial design and data visualisation. <a href="/project/benchmark-report/">Read the case study →</a></p>
+    <p>An isometric view has no vanishing point, so every island sits at the same scale on the grid until the camera moves in. The code is public: <a href="https://github.com/Fakerplay/diwali-five-lights" target="_blank" rel="noopener noreferrer">browse the Five Lights source on GitHub</a>.</p>
+    <h2>Where this shows up in client work</h2>
+    <p>I use short motion loops in client work too. For the <a href="/project/benchmark-report/">B2B Commerce Benchmark Report</a> I designed for WizCommerce, I made animated posters and an animated page fold for the report’s campaign, alongside its landing page.</p>
+    <p>Light as a cultural symbol also ran through the <a href="/project/indiclass/">Indiclass opening identity</a> I developed for Prachyam, where the styleframes use light as a symbol of knowledge.</p>
+    <h2>More experiments</h2>
+    <p>The <a href="/experiments/happy-diwali-3d-card/">3D Diwali greeting</a> is the interactive companion to this piece: drag the diyas and kandils, switch to night, then flip the scene into a card. For something that isn’t about Diwali at all, <a href="/experiments/dither-tool/">Dither Boil</a> turns any image into moving 1-bit grain.</p>
   </section>
 </JournalArticle>
