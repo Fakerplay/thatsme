@@ -1,22 +1,29 @@
 ---
 import JournalArticle from '../../components/JournalArticle.astro';
-const title='An AI-built 3D Diwali greeting you can make your own';
-const description='A 3D Diwali greeting tool built with AI from Shubham Shinde’s concept, with draggable objects, day and night scenes, fireworks and a flip card.';
+const title='A 3D Diwali greeting you can make your own';
+const description='An interactive 3D Diwali greeting built with AI: Tripo models in Three.js, draggable diyas and kandils, day and night scenes, fireworks and a card to write in.';
 const poster='assets/journal/diwali/greeting-night.jpg';
 ---
-<JournalArticle section="experiments" readTime="1 min read" slug="happy-diwali-3d-card" title={title} seoTitle="An AI-built 3D Diwali greeting card — Shubham Shinde" description={description} shareImage={poster} shareAlt="Happy Diwali in an interactive 3D scene filled with diyas, kandils, marigolds and lotuses" projectUrl="/experiments/happy-diwali-3d/" projectLabel="Make your own Happy Diwali card" keywords={['AI-assisted design','AI-generated 3D models','interactive Diwali greeting card','creative technology','Three.js project']}>
-  <figure class="journal-window"><a href="/experiments/happy-diwali-3d/" aria-label="Open the tool"><img src="/assets/experiments/diwali-3d-ui.jpg" alt="The live Happy Diwali 3D greeting with diyas, kandils, marigolds and lotuses around large greeting type" width="1440" height="900" fetchpriority="high" decoding="async"></a><figcaption>The Happy Diwali greeting running in the browser.</figcaption></figure>
+<JournalArticle section="experiments" readTime="2 min read" slug="happy-diwali-3d-card" title={title} seoTitle="How I made a 3D Diwali greeting with AI — Shubham Shinde" ctaText="Make your card" description={description} shareImage={poster} shareAlt="Happy Diwali in an interactive 3D scene filled with diyas, kandils, marigolds and lotuses" projectUrl="/experiments/happy-diwali-3d/" projectLabel="Make your own Happy Diwali card" keywords={['interactive Diwali greeting card','3D Diwali card','AI-generated 3D models','Tripo','Three.js project']}>
+  <figure class="journal-window"><a href="/experiments/happy-diwali-3d/" aria-label="Open the Happy Diwali 3D greeting"><img src="/assets/experiments/diwali-3d-ui.jpg" alt="The live Happy Diwali 3D greeting with diyas, kandils, marigolds and lotuses around large greeting type" width="1440" height="900" fetchpriority="high" decoding="async"></a><figcaption>The Happy Diwali greeting in the browser: diyas, kandils, marigolds and lotuses standing around large greeting type.</figcaption></figure>
   <section class="journal-copy">
     <h2>What it is</h2>
-    <p>An interactive 3D Diwali greeting that runs in the browser. Explore a scene of diyas, kandils, marigolds and lotuses, then flip it over and turn it into a card for someone.</p>
-    <p>I wrote the concept prompt and AI built the experience; the 3D models were generated with Tripo and optimised by me.</p>
+    <p><strong>Happy Diwali, in 3D</strong> is an interactive greeting that runs in the browser. Clay diyas, akash kandils, marigolds and lotuses stand around giant “Happy Diwali” type, and everything reacts when you touch it. When you are done exploring, the scene flips into a card you can write in and send.</p>
+    <p>I wrote the concept prompt and directed the experience, and AI wrote the code. The 3D models were generated with <a href="https://www.tripo3d.ai" target="_blank" rel="noopener noreferrer">Tripo</a>, an AI 3D model generator: the diya from a reference image, the kandil, marigold and lotus from text prompts. Each raw model was around 40 MB, so I simplified them to between 1.8 and 3 MB each with a custom Python script.</p>
     <h2>How it works</h2>
     <ol class="journal-steps">
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18M9 6l3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3M18 9l3 3-3 3"/></svg><div><b>Explore the scene</b><span>Drag the diyas and flowers, and turn the whole scene.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><div><b>Switch day and night</b><span>At night, tap the sky for fireworks.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 10h8M8 14h5"/></svg><div><b>Flip the card</b><span>Write the names and your own message.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 9l5-5 5 5M5 14v6h14v-6"/></svg><div><b>Share it</b><span>Your message and layout are saved in your browser.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18M9 6l3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3M18 9l3 3-3 3"/></svg><div><b>Explore the scene</b><span>Drag any object, click one to spin it, or drag empty space to turn the whole scene.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><div><b>Switch day and night</b><span>At night the diyas come out and the kandils glow. Tap the sky for fireworks.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 10h8M8 14h5"/></svg><div><b>Flip the card</b><span>The scene shrinks into a card over “Shubh Deepavali” type. Write the names and your own message.</span></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M7 9l5-5 5 5M5 14v6h14v-6"/></svg><div><b>Share it</b><span>Your message and the positions you dragged things to are saved in your browser.</span></div></li>
     </ol>
-    <p><a href="https://github.com/Fakerplay/diwali-cards" target="_blank" rel="noopener noreferrer">Browse the Diwali Cards source on GitHub</a></p>
+    <h2>How it is made</h2>
+    <p>The scene is rendered with <a href="https://threejs.org/" target="_blank" rel="noopener noreferrer">Three.js</a>, the JavaScript 3D library. Each object has its own spring physics, so kandils and garlands swing like pendulums, stems bend and spring back, and flames lean away when the scene turns.</p>
+    <p>The display type is <a href="https://fonts.google.com/specimen/Instrument+Serif" target="_blank" rel="noopener noreferrer">Instrument Serif</a>, a condensed display face, with Inter for the controls. The models are embedded in the page itself, so the greeting works from any static host.</p>
+    <h2>Related work</h2>
+    <p>3D also has a place in my identity work. For <a href="/project/vistara/">Studio Vistara</a>, an architecture studio, I extended the logo into a 3D animation that gives the mark depth and movement.</p>
+    <p>The <a href="/experiments/diwali-isometric-motion/">Diwali effects showcase</a> uses some of the same festival forms, the diya, the kandil and the lotus, as light effects on an isometric grid.</p>
+    <p>A separate experiment, a carousel of four Diwali cards with live effects, has its <a href="https://github.com/Fakerplay/diwali-cards" target="_blank" rel="noopener noreferrer">source on GitHub</a>.</p>
+    <p>For something that isn’t about Diwali, <a href="/experiments/dither-tool/">Dither Boil</a> turns any image into moving 1-bit grain.</p>
   </section>
 </JournalArticle>
