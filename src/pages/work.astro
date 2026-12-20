@@ -7,8 +7,8 @@ import { companyLinks } from '../lib/links.js';
 import { origin } from '../lib/seo.js';
 const itemList = { '@type': 'ItemList', '@id': `${new URL('work/', origin).href}#projects`, name: 'Selected design work by Shubham Shinde', itemListElement: PROJECTS.map((project, index) => ({ '@type': 'ListItem', position: index + 1, name: project.title, url: new URL(`project/${project.id}/`, origin).href })) };
 ---
-<Portfolio page="work" route="work/" title="Work: SaaS, Brand, Web and Film Design — Shubham Shinde" description="Brand, website, report and film work for WizCommerce, Ecolab, Phyllo, Daulat and others, with my role on each project." structuredData={itemList}>
-<section class="page-intro"><h1>My work</h1><p>A selection of brand identities, films, websites and campaigns I’ve worked on.</p></section>
+<Portfolio page="work" route="work/" title="Work: SaaS, Brand, Web and Film Design — Shubham Shinde" description="Websites, reports, brand identities and documentary motion by Shubham Shinde for WizCommerce, Daulat, Ecolab, Phyllo and Prachyam, with his role on each." structuredData={itemList}>
+<section class="page-intro"><h1>Selected work</h1><p>Websites, reports, brand identities and films I designed, in-house at WizCommerce, Ecolab, Phyllo and Prachyam, and as freelance and self-initiated projects. Self-initiated concepts are labelled as concepts. For the brief and decisions behind each one, see the <a href="/studies/">case studies</a>.</p></section>
 {PROJECTS.slice(0,4).map(project=><ProjectGallery project={project} />)}
 <Fragment set:html={companyLinks(films())} />
 <section class="more-work">{PROJECTS.slice(4).map(project=><ProjectGallery project={project} />)}</section>
