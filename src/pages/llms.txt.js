@@ -29,7 +29,7 @@ Location: Bengaluru, India (UTC+5:30). Takes on freelance projects remotely with
 - [Website design](${origin}services/#website-design)
 - [Art direction](${origin}services/#art-direction)
 - [Motion](${origin}services/#motion)
-- Projects start at USD 1,000. A free brand or website audit is available as a first step.
+- Fees follow the scope and are agreed in writing before work begins. A free brand or website audit is available as a first step.
 - Scope, timeline and fee are agreed in writing from the brief before work begins.
 
 ## Writing

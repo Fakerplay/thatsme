@@ -1,6 +1,8 @@
 ---
 import Portfolio from '../layouts/Portfolio.astro';
 import { origin } from '../lib/seo.js';
+import IdentityFaq from '../components/IdentityFaq.astro';
+import { servicesFaq, faqSchema } from '../lib/identity-faq.js';
 
 const serviceTypes = [
   { id: 'brand-identity', icon: 'shapes-line', name: 'Brand identity', text: 'A visual identity that gives the business a clear point of view and helps the team use it consistently.', links: [{ href: '/project/vistara/', label: 'Studio Vistara — identity across touchpoints' }, { href: '/project/daulat/', label: 'Daulat — illustration and digital expression' }] },
@@ -18,7 +20,7 @@ const serviceSchema = serviceTypes.map((service) => ({
   url: new URL(`services/#${service.id}`, origin).href,
 }));
 ---
-<Portfolio page="services" route="services/" title="Design Services and Pricing — Shubham Shinde" description="Brand identity, website design, art direction and motion for B2B SaaS teams, founders and agencies. Projects from USD 1,000, or start with a free audit." structuredData={serviceSchema}>
+<Portfolio page="services" route="services/" title="Design Services for B2B SaaS and Fintech — Shubham Shinde" description="Brand identity, website design, art direction and motion for founder-led teams in B2B SaaS, fintech and wealth management. Start with a free audit." structuredData={[...serviceSchema, faqSchema(new URL('services/', origin).href, servicesFaq)]}>
   <div class="services-page">
     <header class="services-intro">
       <p class="eyebrow">Ways to work together</p>
@@ -40,7 +42,8 @@ const serviceSchema = serviceTypes.map((service) => ({
     <section class="launch-process services-process">
       <p class="eyebrow">A clear start</p>
       <h2>First, the brief.<br />Then the right scope.</h2>
-      <div><p>Share what you are building, who it is for, what is not working yet and where the work needs to show up. We can use that to agree the deliverables, timeline and fee before the project begins.</p><p>No package is assumed in advance; the scope follows the actual job. Projects start at USD 1,000. Not ready for that? Ask for a free brand or website audit first.</p></div>
+      <div><p>Share what you are building, who it is for, what is not working yet and where the work needs to show up. We can use that to agree the deliverables, timeline and fee before the project begins.</p><p>No package is assumed in advance; the scope follows the actual job. Not ready for a full project? Ask for a free brand or website audit first.</p></div>
     </section>
+    <IdentityFaq items={servicesFaq} title="Questions before we start" />
   </div>
 </Portfolio>

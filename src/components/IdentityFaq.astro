@@ -1,10 +1,12 @@
 ---
 import { identityFaq } from '../lib/identity-faq.js';
+// Defaults to the Home and About questions; pass items and title for another page's set.
+const { items = identityFaq, title = 'A few useful answers' } = Astro.props;
 ---
 <section class="identity-faq" aria-labelledby="identity-faq-title">
-  <h2 id="identity-faq-title">A few useful answers</h2>
+  <h2 id="identity-faq-title">{title}</h2>
   <div class="identity-faq-list">
-    {identityFaq.map(({ question, answer }) => (
+    {items.map(({ question, answer }) => (
       <details><summary>{question}</summary><p>{answer}</p></details>
     ))}
   </div>
