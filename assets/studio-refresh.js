@@ -25,7 +25,7 @@
     if(I<=.02||I<(B[(i&3)+((j&3)<<2)]+.5)/16*.34)continue;if(I>1)I=1;
     const z=(big?.9:.8)+I*(big?2.1:1.7);g.globalAlpha=(.1+I*.72)*(big?1:.8);g.fillRect(x-z/2,y-z/2,z,z);}}
   g.globalAlpha=1;S.done=true;}
- function frame(now){requestAnimationFrame(frame);if(now-lastT<33)return;lastT=now;document.querySelectorAll('.sr-testi,.sr-foot').forEach(s=>paint(s,now,true));document.querySelectorAll('[data-sr-dots]').forEach(b=>paint(b,now,false));}
+ function frame(now){requestAnimationFrame(frame);if(now-lastT<33)return;lastT=now;document.querySelectorAll('.sr-testi,.sr-foot,.main-nav.mobile-open').forEach(s=>paint(s,now,true));document.querySelectorAll('[data-sr-dots]').forEach(b=>paint(b,now,false));}
  requestAnimationFrame(frame);})();
 
 /* Closing call to action: six coins revolve on a tight tilted orbit, each tumbling slightly. Still under reduced motion. */
@@ -45,3 +45,9 @@
  band.addEventListener('click',e=>{const b=e.target.closest('[data-sr-step]');if(!b)return;step(+b.dataset.srStep);last=0;});
  lay(false);let w=car.clientWidth;
  setInterval(()=>{if(car.clientWidth!==w){w=car.clientWidth;lay(false);}if(still.matches||band.matches(':hover')||document.hidden)return;if(++last%14===0)step(1);},250);})();
+
+/* Phone menu: the site's own script toggles .mobile-open on the nav. Here the button is relabelled, page scrolling is locked while the panel is open, and a tap on a link closes it. */
+(function(){const nav=document.querySelector('.main-nav'),btn=document.getElementById('menu-toggle');if(!nav||!btn)return;
+ const sync=()=>{const open=nav.classList.contains('mobile-open');btn.textContent=open?'Close':'Menu';document.documentElement.style.overflow=open?'hidden':'';};
+ new MutationObserver(sync).observe(nav,{attributes:true,attributeFilter:['class']});
+ addEventListener('resize',()=>{if(innerWidth>1000&&nav.classList.contains('mobile-open')){nav.classList.remove('mobile-open');btn.setAttribute('aria-expanded','false');}});})();
