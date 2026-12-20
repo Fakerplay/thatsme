@@ -4,10 +4,10 @@
   "type": "Social & campaigns",
   "year": "2024",
   "role": "Visual Designer · Phyllo",
-  "desc": "Social graphics for API milestones, creator discovery and brand safety.",
-  "lead": "I designed Phyllo Wrapped 2024, creator-search promotions and brand-safety graphics for Phyllo and insightIQ.",
-  "body": "At Phyllo, I turned product messages into social graphics for Phyllo and insightIQ. The work included a Wrapped 2024 recap, API milestones, LinkedIn creator-search promotion and brand-safety communication.",
-  "detail": "I used illustrated scenes, feature callouts and prominent numbers to explain what the products did. Phyllo’s dark blue and insightIQ’s lime-and-purple treatments gave each set of posts a distinct identity.",
+  "desc": "Social graphics for Phyllo and insightIQ: a Wrapped 2024 recap, API milestones, LinkedIn creator search and brand-safety posts.",
+  "lead": "I designed social graphics for Phyllo and insightIQ, from Phyllo Wrapped 2024 and API milestones to creator-search and brand-safety posts.",
+  "body": "At Phyllo, I turned product messages into social posts for Phyllo and insightIQ. Each post leads with one big number or one clear headline, then an illustration or a short list of features that explains it.",
+  "detail": "Phyllo’s posts sit on dark navy with yellow headlines and mint and coral number cards. insightIQ’s use a lime gradient with purple headlines, so the two brands never look alike in a feed.",
   "assets": [
     "phyllo2",
     "phyllo3",
@@ -27,8 +27,8 @@
   "color": "#8b4929",
   "category": "Advertising & social",
   "contribution": [
-    "Designed the Wrapped recap, product-feature posts and creator-marketing graphics.",
-    "Used illustration, feature callouts and distinct colour treatments for Phyllo and insightIQ."
+    "Designed the Wrapped 2024 recap, API milestone and product-feature posts, and creator-marketing graphics.",
+    "Used illustration, feature callouts and a separate colour treatment for Phyllo and for insightIQ."
   ],
   "context": "In-house work · Visual Designer at Phyllo",
   "ownership": "Sole contributor",
@@ -43,5 +43,50 @@
     }
   ],
   "order": 9,
-  "summary": "I designed Phyllo Wrapped 2024, creator-search promotions and brand-safety graphics for Phyllo and insightIQ."
+  "summary": "I designed Phyllo Wrapped 2024, API milestone posts, and creator-search and brand-safety graphics for Phyllo and insightIQ, in-house in 2024.",
+  "metaDescription": "Social graphics Shubham Shinde designed in-house at Phyllo in 2024: Phyllo Wrapped, API milestones, insightIQ creator search and brand safety.",
+  "page": {
+    "brief": [
+      "I worked in-house at Phyllo as a Visual Designer in 2024 and was the only designer on the posts shown here.",
+      "The job was to turn product messages into social graphics for the company and for insightIQ: a year-end recap, API milestones, the launch of a LinkedIn creator-search dashboard, and posts on brand safety in influencer marketing.",
+      "These are technical products, and a post has a second or two in a feed. Each graphic needed one idea a marketer could take in at a glance."
+    ],
+    "did": [
+      "I built each post around one thing to read first. Phyllo Wrapped 2024 opens with “Big Numbers. Bigger Impact” and arranges the year’s figures around an illustration of two hands lifting the company’s mark. The API milestone post does even less: two large number cards, one mint and one coral, and a line that adds them up.",
+      "For insightIQ’s LinkedIn creator-search launch I switched to a lime-and-purple treatment: an illustrated figure among creator avatars, with three short benefits down the side, find creators by niche, evaluate their influence, build authentic partnerships.",
+      "The brand-safety posts are darker and calmer. A mint shield sits at the centre of a black field, with four features placed around it: AI-powered vetting, real-time risk alerts, cross-platform monitoring and compliance automation. The picture explains the product before the caption does.",
+      "The colour stays separate by brand: dark navy with yellow headlines for the company’s own posts, lime with purple for insightIQ, so the two never blur together in a feed."
+    ],
+    "outcome": [
+      "The [2024 social media portfolio on Behance](https://www.behance.net/gallery/216414569/Social-Media-Portfolio-2024) shows more of the posts in their original format.",
+      "The same habit, one number or one headline first and the evidence after, shaped the charts in the [B2B Commerce Benchmark Report](/project/benchmark-report/)."
+    ],
+    "qa": [
+      {
+        "q": "What did Shubham Shinde design at Phyllo?",
+        "a": "In 2024 I was a Visual Designer at Phyllo, designing social graphics for the company and for insightIQ: a Wrapped 2024 recap, API milestone posts, a LinkedIn creator-search launch and a series on brand safety."
+      },
+      {
+        "q": "How do you design social posts for a technical B2B product?",
+        "a": "Give each post one thing to read first, a number or a short headline, and let an illustration or a short feature list explain it. When two brands share a feed, give each its own colour treatment so readers can tell them apart at a glance."
+      }
+    ],
+    "related": [
+      {
+        "href": "/project/benchmark-report/",
+        "label": "B2B Commerce Benchmark Report",
+        "note": "Charts that lead with the finding"
+      },
+      {
+        "href": "/project/wizcrm/",
+        "label": "WizCRM",
+        "note": "Product features explained through everyday tasks"
+      },
+      {
+        "href": "/project/ikea/",
+        "label": "Invisible Hand — IKEA",
+        "note": "A poster and social campaign concept"
+      }
+    ]
+  }
 }

@@ -4,10 +4,10 @@
   "type": "Website & branding",
   "year": "2026",
   "role": "Owner & Design Direction",
-  "desc": "Product concept, visual identity and website for an imagined AI wellness companion.",
-  "lead": "I created Solace as a self-initiated AI wellness concept, shaping its product direction, identity and website.",
-  "body": "I wanted to explore how an AI companion could feel quieter and more approachable. For Solace, I developed the product concept alongside a visual identity built from a simple three-part symbol, cyan accents and soft, atmospheric imagery.",
-  "detail": "I carried that direction into desktop and mobile website presentations, typographic posters and social applications. Dark landscape imagery and warm neutral backgrounds give the bright cyan elements room to stand out.",
+  "desc": "Self-initiated concept for Solace, an AI wellness companion: a three-part symbol, cyan on dark and warm neutrals, and a website.",
+  "lead": "I created Solace, a self-initiated concept for a calmer AI wellness companion, and designed its product direction, identity and website.",
+  "body": "I wanted to explore how an AI companion could feel quieter and more approachable. Solace’s identity is built from a three-part symbol, one bright cyan accent and soft imagery of landscapes at night.",
+  "detail": "I carried that direction into desktop and mobile website screens, a waitlist page, typographic posters, stationery and social posts. Dark landscapes and warm neutral paper give the cyan room to stand out.",
   "assets": [
     "solace",
     "solacegif0",
@@ -34,8 +34,8 @@
   "category": "Web & digital",
   "contribution": [
     "Owned the concept and set the product and visual direction.",
-    "Designed the identity, colour palette and brand applications.",
-    "Designed website presentations for desktop and mobile."
+    "Designed the symbol, the identity, the colour palette and the brand applications.",
+    "Designed the website for desktop and mobile, and a waitlist page."
   ],
   "context": "Self-initiated concept · product, brand & web",
   "ownership": "Sole contributor",
@@ -46,5 +46,48 @@
     }
   ],
   "order": 3,
-  "summary": "I created Solace as a self-initiated AI wellness concept, shaping its product direction, identity and website."
+  "summary": "Solace is my self-initiated concept for an AI wellness companion. I designed its product direction, a three-part symbol, the identity and the website.",
+  "metaDescription": "Solace AI, a self-initiated wellness-app concept by Shubham Shinde: a three-part symbol, cyan accents, calm typography, a website and a waitlist page.",
+  "page": {
+    "brief": [
+      "Solace is my own concept, not a client project. I wanted to explore how an AI companion for mental wellbeing could feel quieter and more approachable. The presentation describes it as bridging the gap between silence and support: a case study in proactive, ambient AI for mental health.",
+      "With no client, I set the brief as well as the design: the product direction, the identity and the website."
+    ],
+    "did": [
+      "The symbol is three soft blades meeting around an open centre. I show it two ways: as a tactile, almost stone-like object above a strip of grass, and as a clean drawing on a geometric construction grid. Beside the wordmark it shrinks to a small line mark for cards and posts.",
+      "Colour does the emotional work. A bright cyan is the only loud colour, set against black, greys and a warm cream paper. Most of the imagery is night: a full moon over a field, a lone figure in a valley. The brand feels like an evening, not an alert.",
+      "The typography is plain and gentle. The posters read “A calmer way to think.” and “When your mind can finally rest.”, the second set in a monospaced face. The website hero says “A softer state of mind.” over the moonlit field, with a single cyan button, and the mobile screen comes down to a glowing cyan circle and the words “Take a moment.”",
+      "I also designed a waitlist page, with a sound-wave graphic above a single email field, and social posts that reuse the cyan cards and the moon."
+    ],
+    "outcome": [
+      "Solace shows how I take an AI product from idea to identity to website when the brief is open. For a real AI product, designed against a deadline, see the [WizCRM landing page](/project/wizcrm/)."
+    ],
+    "qa": [
+      {
+        "q": "What is Solace AI?",
+        "a": "Solace is a self-initiated concept by Shubham Shinde for an AI wellness companion. It is not a client project. I designed its product direction, a three-part symbol, the visual identity, the website and a waitlist page."
+      },
+      {
+        "q": "How do you design a brand for an AI product that should feel calm?",
+        "a": "Keep one bright accent and let everything else be quiet. For Solace that meant a single cyan against black and warm paper, night imagery, short sentences in plain type, and screens with one action each."
+      }
+    ],
+    "related": [
+      {
+        "href": "/project/solaris/",
+        "label": "Solaris",
+        "note": "Another self-initiated identity, for fintech"
+      },
+      {
+        "href": "/project/wizcrm/",
+        "label": "WizCRM",
+        "note": "Landing page for a live AI product"
+      },
+      {
+        "href": "/project/vibe/",
+        "label": "The Vibe Collective",
+        "note": "A personal identity concept"
+      }
+    ]
+  }
 }

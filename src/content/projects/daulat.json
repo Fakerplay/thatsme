@@ -4,10 +4,10 @@
   "type": "Digital experience",
   "year": "",
   "role": "Website design",
-  "desc": "I designed a wealth-management website with engraved illustrations and clear paths to consultation.",
-  "lead": "I designed Daulat’s website to introduce its wealth-management approach and guide visitors towards a consultation.",
-  "body": "I translated Daulat’s brief into website layouts, typography and imagery. Green and gold illustrations and an editorial type treatment carry the design across desktop and mobile.",
-  "detail": "The design pairs Playfair Display with botanical and financial illustrations. I used a clear page hierarchy to introduce the firm’s approach, explain its services and lead visitors to a conversation.",
+  "desc": "Website for Daulat, a wealth-management firm: green and gold engravings, Playfair Display headings and a clear route to a consultation.",
+  "lead": "I designed the website for Daulat, a wealth-management firm, around one route: from the firm’s approach to a consultation.",
+  "body": "Daulat’s founder wanted a website that showed wealth as trust, aspiration and freedom. I turned that brief into page layouts, an engraved illustration style in green and gold, and Playfair Display headings across desktop, tablet and mobile.",
+  "detail": "The illustrations are drawn like banknote engravings: a lotus, a stack of coins, a key, an anchor, a handshake. A strict hierarchy of headings and short text takes each page from the approach to the services and then to a consultation.",
   "assets": [
     "original-daulat-01",
     "original-daulat-02",
@@ -33,19 +33,19 @@
   "color": "#66885d",
   "category": "Web & digital",
   "contribution": [
-    "Designed the website layouts and responsive presentation.",
-    "Developed the typography, imagery and page hierarchy around Daulat’s positioning and consultation journey."
+    "Designed the website layouts for desktop, tablet and mobile.",
+    "Set the typography, the engraved illustration style and the page hierarchy around Daulat’s positioning and its consultation journey."
   ],
   "story": {
     "context": "Wealth-management website",
-    "challenge": "I needed to express the founder’s vision of wealth as confidence and freedom while making the firm’s offering easy to understand.",
-    "ownership": "My work focused on website design: translating the positioning into page structure, typography, imagery and the consultation journey.",
+    "challenge": "Show the founder’s idea of wealth as trust, aspiration and freedom, and still make the firm’s services easy to understand.",
+    "ownership": "I was the only designer, working freelance. I turned the positioning into page structure, typography, illustration and the route to a consultation.",
     "decisions": [
-      "I used green and gold engravings, botanical forms and financial imagery to give the website a consistent visual language.",
-      "I paired Playfair Display with a clear hierarchy of headings and supporting text to organise the story.",
-      "I adapted the design for mobile and kept the consultation action prominent."
+      "Use green and gold engravings of botanical and financial objects, instead of stock photography, as the site’s visual language.",
+      "Set headings in Playfair Display and keep the supporting text short, so each page reads as one thought.",
+      "Keep the consultation button on the first screen on mobile."
     ],
-    "result": "I produced a website design with a consistent visual language across desktop and mobile, from the opening message to the consultation prompt.",
+    "result": "The site launched in June. In the three months after launch, compared with the three months before, Daulat had 15% more site visits and form submissions.",
     "evidence": "original-daulat-04"
   },
   "context": "Daulat Wealth Management · Website design",
@@ -61,27 +61,55 @@
     }
   ],
   "order": 12,
-  "summary": "I designed Daulat’s website to introduce its wealth-management approach and guide visitors towards a consultation.",
+  "summary": "I designed the website for Daulat, a wealth-management firm. It had 15% more site visits and form submissions in the three months after its June launch.",
+  "metaDescription": "Shubham Shinde designed Daulat’s wealth-management website: engraved green and gold illustrations, Playfair Display and a clear route to a consultation.",
   "page": {
     "brief": [
-      "Daulat is a wealth-management firm, and its founder thinks about wealth as confidence and freedom rather than a number. The website had to carry that idea and still do a practical job: tell a visitor what the firm does, in plain terms, and bring them to a consultation."
+      "Daulat is a private wealth-management firm. Its founder, Varun Fatehpuria, set the brief in one line: a website that reflected what wealth truly represents, “trust, aspiration, freedom, and the confidence to live life on your own terms.”",
+      "The site also had a practical job: explain the firm’s services plainly and lead a visitor to a consultation. I was the only designer, working freelance."
     ],
     "did": [
-      "I designed the website. I started with the look, because a wealth firm is trusted or dismissed in the first few seconds. The pages are built on green and gold engravings: botanical forms sitting beside financial imagery, drawn in the fine-line style you’d find on a banknote or an old share certificate.",
-      "The headings are set in Playfair Display, a serif with a bit of ceremony to it. Under them, the supporting text stays short and the hierarchy stays strict, so each page reads top to bottom as one thought: the approach, then the services, then the next step.",
-      "On mobile the design keeps the consultation action prominent, so the path to a conversation is always close."
+      "I started with the look, because a wealth firm is trusted or dismissed in seconds. Instead of stock photos of handshakes and charts, the pages use engravings in green and gold, drawn in the fine-line style of a banknote: a lotus, a stack of coins, a key, an anchor, a jewellery box, on cream paper.",
+      "Headings are set in [Playfair Display](https://fonts.google.com/specimen/Playfair+Display), a high-contrast serif with a sense of occasion, with the second line of a headline in green italic. Under them the supporting text stays short and the hierarchy stays strict, so each page reads as one thought: the approach, the services, then the next step.",
+      "On mobile the hero keeps its photograph of a sailing boat at dusk, and the “Schedule a conversation” button sits right under the opening paragraph, so the route to a consultation starts on the first screen. Most of the brand lives in these choices rather than in the logo, which is the point of my note on [logo vs brand identity](/blog/logo-vs-brand-identity/)."
     ],
     "outcome": [
-      "The site launched in June. Over the three months after launch, compared with the three months before, Daulat saw 15% more site visits and form submissions."
+      "The site launched in June. Comparing the three months after launch with the three months before, the firm had 15% more site visits and form submissions. You can see [the live Daulat website](https://daulat.co.in/).",
+      "Varun Fatehpuria, the founder, said: “We were impressed by his attention to detail and willingness to go above and beyond. You would be in a safe pair of hands.”",
+      "Choosing a platform for a site like this is a separate decision; my note on [Webflow vs WordPress for a small-business website](/blog/webflow-vs-wordpress-small-business-india/) explains why."
     ],
     "qa": [
       {
         "q": "What did Shubham Shinde do for Daulat?",
-        "a": "I designed Daulat’s website: the page layouts, the typography, the green and gold illustration style, and the route that takes a visitor from the opening message to a consultation request. I was the only designer on it."
+        "a": "I designed Daulat’s website: the page layouts, the typography, the green and gold illustration style, and the route that takes a visitor from the opening message to a consultation request. I was the only designer, working freelance."
       },
       {
-        "q": "What makes the Daulat website different from a typical finance site?",
-        "a": "It uses engraved illustration and editorial typography instead of stock photos and dashboards. The aim was a site that feels established and personal, while keeping the firm’s services easy to understand."
+        "q": "How do you design a website for a wealth-management firm?",
+        "a": "I start with trust, which a visitor judges in seconds. For Daulat that meant one illustration style instead of stock photos, a serif with character, short text in a strict hierarchy, and a consultation button that is easy to find on a phone."
+      }
+    ],
+    "related": [
+      {
+        "href": "/project/solaris/",
+        "label": "Solaris",
+        "note": "A fintech identity concept built around light"
+      },
+      {
+        "href": "/project/wizcrm/",
+        "label": "WizCRM",
+        "note": "A landing page designed to bring in leads"
+      },
+      {
+        "href": "/project/vistara/",
+        "label": "Studio Vistara",
+        "note": "Identity and website for an architecture studio"
+      }
+    ],
+    "reading": [
+      {
+        "href": "https://fonts.google.com/specimen/Playfair+Display",
+        "label": "Playfair Display",
+        "source": "Google Fonts"
       }
     ]
   }
