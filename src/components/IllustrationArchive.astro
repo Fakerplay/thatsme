@@ -13,14 +13,14 @@ const art = [
     <h2 id="illustration-heading">5 years ago.<br />Before AI could draw, I did.</h2>
     <p>A few illustrations from the days of late nights, questionable playlists, and drawing just for the fun of it.</p>
   </div>
-  <div class="illustration-window" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Six original illustrations. Drag or use the left and right arrow keys to explore.">
+  <div class="illustration-window" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Six original illustrations. Use the arrow buttons or the left and right arrow keys to explore.">
     <div class="illustration-track">
       <div class="illustration-group">
-        {art.map(([width,height,alt],i)=><div class="illustration-slot" style={`aspect-ratio:${width}/${height}`}><div class="illustration-scale"><div class="illustration-card"><img src={`/assets/illustration-archive/art-0${i+1}.webp`} width={width} height={height} alt={alt} loading="lazy" decoding="async" draggable="false" /></div></div></div>)}
+        {art.map(([width,height,alt],i)=><div class="illustration-slot" style={`aspect-ratio:${width}/${height}`}><div class="illustration-scale"><div class="illustration-card"><img src={`/assets/illustration-archive/art-0${i+1}.webp`} width={width} height={height} alt={alt} loading="eager" decoding="async" draggable="false" /></div></div></div>)}
       </div>
     </div>
   </div>
-  <div class="illustration-bottom"><span>Hand-drawn by me. No prompts involved.</span><div class="illustration-controls" hidden><span>Drag to explore</span><button type="button" aria-label="Previous illustration" data-art-prev>←</button><button type="button" aria-label="Next illustration" data-art-next>→</button><button type="button" data-art-pause aria-pressed="false">Pause motion</button></div></div>
+  <div class="illustration-bottom"><span>Hand-drawn by me. No prompts involved.</span><div class="illustration-controls" hidden><button type="button" aria-label="Previous illustration" data-art-prev><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M7.82843 10.9999H20V12.9999H7.82843L13.1924 18.3638L11.7782 19.778L4 11.9999L11.7782 4.22168L13.1924 5.63589L7.82843 10.9999Z"/></svg></button><button type="button" aria-label="Next illustration" data-art-next><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16.1716 10.9999L10.8076 5.63589L12.2218 4.22168L20 11.9999L12.2218 19.778L10.8076 18.3638L16.1716 12.9999H4V10.9999H16.1716Z"/></svg></button></div></div>
 </section>
 <style>
   :global(#app)>.illustration-archive{width:100%;max-width:none;margin:0;padding:clamp(64px,7vw,104px) 0 56px;background:#fafaf7;color:var(--ink);overflow:hidden;isolation:isolate}

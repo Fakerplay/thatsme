@@ -57,6 +57,7 @@ if (section) {
   }
   function wake() { if (!frame && active()) { last = 0; frame = requestAnimationFrame(tick); } }
   function label() {
+    if (!pause) return; // the pause button is optional
     pause.textContent = paused ? 'Play motion' : 'Pause motion';
     pause.setAttribute('aria-pressed', String(paused));
     pause.hidden = preference.matches;
@@ -105,7 +106,7 @@ if (section) {
   viewport.addEventListener('wheel', e => {
     if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) { e.preventDefault(); offset -= e.deltaX; velocity = 0; render(); }
   },{passive:false});
-  pause.addEventListener('click',()=>{paused = !paused;velocity=0;label();wake();});
+  pause?.addEventListener('click',()=>{paused = !paused;velocity=0;label();wake();});
   section.addEventListener('focusout',()=>requestAnimationFrame(wake));
   window.addEventListener('blur',release);
   document.addEventListener('visibilitychange',wake);

@@ -21,7 +21,6 @@ html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) #app>.about-folio.about-personal.about-
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) #app>.about-folio.about-personal.about-editorial h1{font-size:clamp(38px,3.9vw,56px)}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) #app>.about-folio.about-personal.about-editorial h2{font-size:clamp(24px,2.1vw,30px)}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(.main-nav a,.header-contact){font-family:var(--sr-sans)!important;font-size:14px;font-weight:500;line-height:1.5;letter-spacing:-.005em}
-html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(.btn,.btn-label,.text-link,.back-link,.career-resume){font-family:var(--sr-sans)!important;font-size:16px;font-weight:500}
 
 
 /* Logo: one shared animated mask (#lg-mask, placed once per page) cuts the letters out of a rect filled with the
@@ -86,6 +85,30 @@ html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-coin:nth-child(6){--e:#C93D12}
 /* the colour wheel is a ring: its centre is cut out */
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-coin:nth-child(4) span{-webkit-mask:radial-gradient(circle closest-side,transparent 33.5%,#000 35%);mask:radial-gradient(circle closest-side,transparent 33.5%,#000 35%)}
 @media(max-width:640px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-coins{--k:.66;height:140px;margin-bottom:22px}}
+
+/* Notes lists without the number column */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .home-notes-list>a{grid-template-columns:minmax(0,1fr) 20px}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .launch-list>.launch-list-item{grid-template-columns:minmax(0,1fr) auto}
+@media(max-width:700px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .launch-list>.launch-list-item{grid-template-columns:minmax(0,1fr)}html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .launch-list>.launch-list-item .launch-read{grid-column:1}}
+
+/* Buttons, one system for the whole site.
+   Primary: filled accent, square corners, with the dot field (added by script). Secondary: ink outline.
+   Both are 52px tall with 16px medium text. Round arrow buttons step carousels. */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) :is(.btn,.career-resume,.case-index-primary,.jr-cta,.text-link,.case-index-secondary,.back-link,.story-second-cta,.launch-read,.case-index-end a){position:relative;isolation:isolate;overflow:hidden;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:10px!important;box-sizing:border-box!important;width:auto;min-height:52px!important;height:auto!important;margin-inline:0;padding:0 26px!important;border-radius:0!important;box-shadow:none!important;transform:none!important;font-family:var(--sr-sans)!important;font-size:16px!important;font-weight:500!important;line-height:1!important;letter-spacing:0!important;text-transform:none!important;text-decoration:none!important;white-space:nowrap;opacity:1!important;transition:background .2s,color .2s,border-color .2s!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) :is(.btn,.career-resume,.case-index-primary,.jr-cta){background:var(--sr-blue)!important;border:1px solid var(--sr-blue)!important;color:#fff!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) :is(.btn,.career-resume,.case-index-primary,.jr-cta):hover{background:#1A31B8!important;border-color:#1A31B8!important;color:#fff!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) :is(.btn,.career-resume,.case-index-primary,.jr-cta) :is(.btn-label,span){color:inherit!important;font:inherit!important;transform:none!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) :is(.text-link,.case-index-secondary,.back-link,.story-second-cta,.launch-read,.case-index-end a){background:transparent!important;border:1px solid var(--sr-ink)!important;color:var(--sr-ink)!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) :is(.text-link,.case-index-secondary,.back-link,.story-second-cta,.launch-read,.case-index-end a):hover{background:var(--sr-ink)!important;border-color:var(--sr-ink)!important;color:#fff!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) :is(.btn,.career-resume,.case-index-primary,.jr-cta,.text-link,.case-index-secondary,.back-link,.story-second-cta,.launch-read,.case-index-end a):focus-visible{outline:2px solid var(--sr-ink)!important;outline-offset:3px!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) #app :is(.btn,.career-resume,.case-index-primary,.jr-cta,.text-link,.case-index-secondary,.back-link,.story-second-cta,.launch-read,.case-index-end a){border-radius:0!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) [data-sr-dots]>canvas.pxb{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-btn:hover{background:#1A31B8!important;border-color:#1A31B8!important}
+/* arrow buttons on the illustrations carousel, matching the testimonials */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .illustration-controls button{all:unset!important;box-sizing:border-box!important;cursor:pointer!important;width:44px!important;height:44px!important;border-radius:50%!important;display:grid!important;place-items:center!important;color:var(--sr-ink)!important;border:1px solid rgba(20,20,18,.4)!important;transition:background .2s,border-color .2s,color .2s!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .illustration-controls button:hover{background:var(--sr-ink)!important;border-color:var(--sr-ink)!important;color:#fff!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .illustration-controls button:focus-visible{outline:2px solid var(--sr-ink)!important;outline-offset:3px!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .illustration-controls{gap:12px}
 
 /* Phone and tablet menu: opens as a full-screen panel on the accent colour with centred serif links and the dot field.
    The site's own script toggles .mobile-open on the nav; assets/studio-refresh.js relabels the button and locks scrolling. */
