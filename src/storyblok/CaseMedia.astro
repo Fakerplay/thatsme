@@ -5,7 +5,7 @@ const { blok } = Astro.props;
 const source=blok.asset?.filename || '';
 const safe=/^https:\/\//.test(source);
 const video=/\.mp4(?:\?|$)/i.test(source);
-const localKey=Object.keys(data.A).find(k=>new URL(data.A[k],'https://studioshubham.vercel.app/').href===source);
+const localKey=Object.keys(data.A).find(k=>new URL(data.A[k],'https://studioshubham.com/').href===source);
 const dimensions=localKey ? data.DIM[localKey] : source.match(/\/(\d+)x(\d+)\//)?.slice(1).map(Number);
 const full=blok.layout!=='paired';
 ---

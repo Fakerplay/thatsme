@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://studioshubham.vercel.app/sitemap.xml
+Sitemap: https://studioshubham.com/sitemap.xml

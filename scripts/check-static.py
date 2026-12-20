@@ -18,6 +18,11 @@ class Page(HTMLParser):
   if self.ld:self.buf+=d
 urls=ET.parse(root/'sitemap.xml').getroot();files=[root/urlparse(url[0].text).path.lstrip('/')/'index.html' for url in urls]
 errors=[]
+origin='https://studioshubham.com/'
+for url in urls:
+ if not url[0].text.startswith(origin):errors.append('unexpected sitemap URL '+url[0].text)
+if 'Sitemap: '+origin+'sitemap.xml' not in (root/'robots.txt').read_text():errors.append('incorrect sitemap in robots.txt')
+if 'Portfolio: '+origin not in (root/'llms.txt').read_text():errors.append('incorrect portfolio in llms.txt')
 for f in files:
  p=Page();p.feed(f.read_text());label=str(f.relative_to(root))
  def check(ok,msg):
@@ -26,10 +31,11 @@ for f in files:
  check(len(' '.join(p.text))>100,'main content missing')
  check(len(p.json)==1,'missing structured data')
  check(not any(t=='meta' and d.get('name')=='robots' and 'noindex' in d.get('content','') for t,d in p.tags),'public page marked noindex')
- expected='https://studioshubham.vercel.app/'+str(f.parent.relative_to(root)).replace('\\','/').strip('.')
+ expected=origin+str(f.parent.relative_to(root)).replace('\\','/').strip('.')
  if not expected.endswith('/'):expected+='/'
  check(any(t=='link' and d.get('rel')=='canonical' and d.get('href')==expected for t,d in p.tags),'incorrect primary canonical')
  check(any(t=='meta' and d.get('property')=='og:url' and d.get('content')==expected for t,d in p.tags),'incorrect social URL')
+ if 'studioshubham.vercel.app' in json.dumps(p.json):errors.append(label+': stale URL in JSON-LD')
  graph=p.json[0]['@graph'] if p.json else []
  check(any(n.get('@type')=='Person' and 'https://www.linkedin.com/in/shubham-shinde-design/' in n.get('sameAs',[]) for n in graph),'missing LinkedIn identity')
  if label.startswith('project/'):

@@ -123,14 +123,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-angre-01.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-angre-01.mp4",
               "alt": "Angre — closing character sequence"
             },
             "description": "Angre — closing character sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-angre-01.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-angre-01.jpg"
             }
           },
           {
@@ -138,14 +138,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-angre-02.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-angre-02.mp4",
               "alt": "British ship — motion sequence"
             },
             "description": "British ship — motion sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-angre-02.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-angre-02.jpg"
             }
           },
           {
@@ -153,14 +153,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-angre-03.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-angre-03.mp4",
               "alt": "Coastal geography — animated map"
             },
             "description": "Coastal geography — animated map",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-angre-03.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-angre-03.jpg"
             }
           },
           {
@@ -168,14 +168,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-angre-04.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-angre-04.mp4",
               "alt": "Maratha sailor — cinematic sequence"
             },
             "description": "Maratha sailor — cinematic sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-angre-04.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-angre-04.jpg"
             }
           },
           {
@@ -183,14 +183,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-angre-05.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-angre-05.mp4",
               "alt": "Naval scene — motion sequence"
             },
             "description": "Naval scene — motion sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-angre-05.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-angre-05.jpg"
             }
           }
         ]
@@ -227,14 +227,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/optimized/benchmark-film.mp4",
+              "filename": "https://studioshubham.com/assets/optimized/benchmark-film.mp4",
               "alt": "Benchmark report animation"
             },
             "description": "Benchmark report animation",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/optimized/benchmark-film.jpg"
+              "filename": "https://studioshubham.com/assets/optimized/benchmark-film.jpg"
             }
           },
           {
@@ -242,14 +242,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/optimized/benchmark-framefold.mp4",
+              "filename": "https://studioshubham.com/assets/optimized/benchmark-framefold.mp4",
               "alt": "Digital order capture — animated page fold"
             },
             "description": "Digital order capture — animated page fold",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/optimized/benchmark-framefold.jpg"
+              "filename": "https://studioshubham.com/assets/optimized/benchmark-framefold.jpg"
             }
           },
           {
@@ -257,14 +257,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/optimized/benchmark-orders.mp4",
+              "filename": "https://studioshubham.com/assets/optimized/benchmark-orders.mp4",
               "alt": "Digital order capture — animated poster"
             },
             "description": "Digital order capture — animated poster",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/optimized/benchmark-orders.jpg"
+              "filename": "https://studioshubham.com/assets/optimized/benchmark-orders.jpg"
             }
           },
           {
@@ -272,14 +272,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/optimized/benchmark-images.mp4",
+              "filename": "https://studioshubham.com/assets/optimized/benchmark-images.mp4",
               "alt": "Product images — animated poster"
             },
             "description": "Product images — animated poster",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/optimized/benchmark-images.jpg"
+              "filename": "https://studioshubham.com/assets/optimized/benchmark-images.jpg"
             }
           },
           {
@@ -287,14 +287,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/optimized/benchmark-seats.mp4",
+              "filename": "https://studioshubham.com/assets/optimized/benchmark-seats.mp4",
               "alt": "Rep seats — animated poster"
             },
             "description": "Rep seats — animated poster",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/optimized/benchmark-seats.jpg"
+              "filename": "https://studioshubham.com/assets/optimized/benchmark-seats.jpg"
             }
           },
           {
@@ -302,7 +302,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/benchmark-report/cover.webp",
+              "filename": "https://studioshubham.com/assets/benchmark-report/cover.webp",
               "alt": "Benchmark report — cover"
             },
             "description": "Benchmark report — cover",
@@ -313,7 +313,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/benchmark-report/contents.webp",
+              "filename": "https://studioshubham.com/assets/benchmark-report/contents.webp",
               "alt": "Contents and introduction — editorial layout"
             },
             "description": "Contents and introduction — editorial layout",
@@ -324,7 +324,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/benchmark-report/chapters.webp",
+              "filename": "https://studioshubham.com/assets/benchmark-report/chapters.webp",
               "alt": "Chapter openers — data, trends and wholesaler insights"
             },
             "description": "Chapter openers — data, trends and wholesaler insights",
@@ -335,7 +335,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/benchmark-report/data.webp",
+              "filename": "https://studioshubham.com/assets/benchmark-report/data.webp",
               "alt": "Benchmark charts and company overview"
             },
             "description": "Benchmark charts and company overview",
@@ -346,7 +346,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/benchmark-report/takeaway.webp",
+              "filename": "https://studioshubham.com/assets/benchmark-report/takeaway.webp",
               "alt": "Benchmark analysis and takeaway spread"
             },
             "description": "Benchmark analysis and takeaway spread",
@@ -357,7 +357,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/benchmark-report/merchandising.webp",
+              "filename": "https://studioshubham.com/assets/benchmark-report/merchandising.webp",
               "alt": "Product merchandising — report spread"
             },
             "description": "Product merchandising — report spread",
@@ -368,7 +368,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/benchmark-report/charts.webp",
+              "filename": "https://studioshubham.com/assets/benchmark-report/charts.webp",
               "alt": "Data visualisation — comparative bar charts"
             },
             "description": "Data visualisation — comparative bar charts",
@@ -379,7 +379,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/benchmark-report/interview.webp",
+              "filename": "https://studioshubham.com/assets/benchmark-report/interview.webp",
               "alt": "Industry perspective — interview spread"
             },
             "description": "Industry perspective — interview spread",
@@ -390,7 +390,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/benchmark-report/summary.webp",
+              "filename": "https://studioshubham.com/assets/benchmark-report/summary.webp",
               "alt": "Summary and closing spread"
             },
             "description": "Summary and closing spread",
@@ -401,7 +401,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/benchmark-report/landing.webp",
+              "filename": "https://studioshubham.com/assets/benchmark-report/landing.webp",
               "alt": "Report download — landing page"
             },
             "description": "Report download — landing page",
@@ -412,7 +412,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/benchmark-report/cta.webp",
+              "filename": "https://studioshubham.com/assets/benchmark-report/cta.webp",
               "alt": "Report campaign — call to action"
             },
             "description": "Report campaign — call to action",
@@ -482,14 +482,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-bhabha-01.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-bhabha-01.mp4",
               "alt": "Tata Institute of Fundamental Research — motion sequence"
             },
             "description": "Tata Institute of Fundamental Research — motion sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-bhabha-01.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-bhabha-01.jpg"
             }
           },
           {
@@ -497,14 +497,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-01.mp4",
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-01.mp4",
               "alt": "Homi Bhabha — main title sequence"
             },
             "description": "Homi Bhabha — main title sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-01.jpg"
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-01.jpg"
             }
           },
           {
@@ -512,14 +512,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-02.mp4",
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-02.mp4",
               "alt": "Air India 101"
             },
             "description": "Air India 101",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-02.jpg"
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-02.jpg"
             }
           },
           {
@@ -527,14 +527,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-03.mp4",
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-03.mp4",
               "alt": "Airport — documentary motion sequence"
             },
             "description": "Airport — documentary motion sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-03.jpg"
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-03.jpg"
             }
           },
           {
@@ -542,14 +542,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-04.mp4",
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-04.mp4",
               "alt": "Aircraft sequence"
             },
             "description": "Aircraft sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-04.jpg"
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-04.jpg"
             }
           },
           {
@@ -557,14 +557,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-05.mp4",
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-05.mp4",
               "alt": "Bhabha — childhood sequence"
             },
             "description": "Bhabha — childhood sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-05.jpg"
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-05.jpg"
             }
           },
           {
@@ -572,14 +572,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-06.mp4",
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-06.mp4",
               "alt": "Bhabha and C. V. Raman"
             },
             "description": "Bhabha and C. V. Raman",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-06.jpg"
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-06.jpg"
             }
           },
           {
@@ -587,14 +587,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-09.mp4",
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-09.mp4",
               "alt": "CIA archival photographs — documentary sequence"
             },
             "description": "CIA archival photographs — documentary sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-09.jpg"
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-09.jpg"
             }
           },
           {
@@ -602,14 +602,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-10.mp4",
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-10.mp4",
               "alt": "Crow Book"
             },
             "description": "Crow Book",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-10.jpg"
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-10.jpg"
             }
           },
           {
@@ -617,14 +617,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-11.mp4",
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-11.mp4",
               "alt": "Crowley sequence"
             },
             "description": "Crowley sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-11.jpg"
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-11.jpg"
             }
           },
           {
@@ -632,14 +632,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-12.mp4",
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-12.mp4",
               "alt": "French report"
             },
             "description": "French report",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-12.jpg"
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-12.jpg"
             }
           },
           {
@@ -647,14 +647,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-13.mp4",
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-13.mp4",
               "alt": "Aircraft fuselage and burning engine over snowy mountains — motion sequence"
             },
             "description": "Aircraft fuselage and burning engine over snowy mountains — motion sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-13.jpg"
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-13.jpg"
             }
           },
           {
@@ -662,14 +662,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-14.mp4",
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-14.mp4",
               "alt": "Air India aircraft approaching snowy mountains — overhead motion sequence"
             },
             "description": "Air India aircraft approaching snowy mountains — overhead motion sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-14.jpg"
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-14.jpg"
             }
           },
           {
@@ -677,14 +677,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-15.mp4",
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-15.mp4",
               "alt": "Aircraft and burning wings above a mountain landscape — motion sequence"
             },
             "description": "Aircraft and burning wings above a mountain landscape — motion sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-15.jpg"
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-15.jpg"
             }
           },
           {
@@ -692,14 +692,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-16.mp4",
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-16.mp4",
               "alt": "Adams Prize and honours — animated typography and trophy graphics"
             },
             "description": "Adams Prize and honours — animated typography and trophy graphics",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-16.jpg"
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-16.jpg"
             }
           },
           {
@@ -707,14 +707,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-17.mp4",
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-17.mp4",
               "alt": "International connections — animated map with the United States highlighted"
             },
             "description": "International connections — animated map with the United States highlighted",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-17.jpg"
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-17.jpg"
             }
           },
           {
@@ -722,14 +722,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-18.mp4",
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-18.mp4",
               "alt": "Dark grid texture — documentary motion study"
             },
             "description": "Dark grid texture — documentary motion study",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha-motion/clip-18.jpg"
+              "filename": "https://studioshubham.com/assets/bhabha-motion/clip-18.jpg"
             }
           },
           {
@@ -737,7 +737,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabha.webp",
+              "filename": "https://studioshubham.com/assets/bhabha.webp",
               "alt": "Homi Bhabha documentary cover"
             },
             "description": "Homi Bhabha documentary cover",
@@ -748,7 +748,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/frame0.webp",
+              "filename": "https://studioshubham.com/assets/frame0.webp",
               "alt": "From the documentary: Air India"
             },
             "description": "From the documentary: Air India",
@@ -759,7 +759,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/frame1.webp",
+              "filename": "https://studioshubham.com/assets/frame1.webp",
               "alt": "From the documentary: Tata Institute of Fundamental Research"
             },
             "description": "From the documentary: Tata Institute of Fundamental Research",
@@ -770,7 +770,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/frame2.webp",
+              "filename": "https://studioshubham.com/assets/frame2.webp",
               "alt": "From the documentary: archival records"
             },
             "description": "From the documentary: archival records",
@@ -781,7 +781,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabhaextra0.webp",
+              "filename": "https://studioshubham.com/assets/bhabhaextra0.webp",
               "alt": "Awards and honours — documentary frame"
             },
             "description": "Awards and honours — documentary frame",
@@ -792,7 +792,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabhaextra1.webp",
+              "filename": "https://studioshubham.com/assets/bhabhaextra1.webp",
               "alt": "Homi Bhabha — portrait and archival graphics"
             },
             "description": "Homi Bhabha — portrait and archival graphics",
@@ -803,7 +803,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabhaextra2.webp",
+              "filename": "https://studioshubham.com/assets/bhabhaextra2.webp",
               "alt": "International connections — motion design frame"
             },
             "description": "International connections — motion design frame",
@@ -814,7 +814,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabhaextra4.webp",
+              "filename": "https://studioshubham.com/assets/bhabhaextra4.webp",
               "alt": "Cambridge — biographical sequence"
             },
             "description": "Cambridge — biographical sequence",
@@ -825,7 +825,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/bhabhaextra5.webp",
+              "filename": "https://studioshubham.com/assets/bhabhaextra5.webp",
               "alt": "CIA headquarters — archival sequence"
             },
             "description": "CIA headquarters — archival sequence",
@@ -859,7 +859,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-brochure-01.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-brochure-01.jpg",
               "alt": "Brand story — opening spread"
             },
             "description": "Brand story — opening spread",
@@ -870,7 +870,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-brochure-02.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-brochure-02.jpg",
               "alt": "Why Prachyam — editorial spread"
             },
             "description": "Why Prachyam — editorial spread",
@@ -881,7 +881,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-brochure-03.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-brochure-03.jpg",
               "alt": "Our inspiration — illustrated timeline"
             },
             "description": "Our inspiration — illustrated timeline",
@@ -892,7 +892,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-brochure-04.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-brochure-04.jpg",
               "alt": "Creative direction — cultural narrative"
             },
             "description": "Creative direction — cultural narrative",
@@ -903,7 +903,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-brochure-05.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-brochure-05.jpg",
               "alt": "Kashi Vishwanath — feature spread"
             },
             "description": "Kashi Vishwanath — feature spread",
@@ -914,7 +914,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-brochure-06.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-brochure-06.jpg",
               "alt": "Indic films — editorial spread"
             },
             "description": "Indic films — editorial spread",
@@ -925,7 +925,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-brochure-07.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-brochure-07.jpg",
               "alt": "Community — information layout"
             },
             "description": "Community — information layout",
@@ -936,7 +936,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-brochure-08.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-brochure-08.jpg",
               "alt": "Closing spread"
             },
             "description": "Closing spread",
@@ -947,7 +947,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-brochure-09.webp",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-brochure-09.webp",
               "alt": "Cultural illustration — original artwork"
             },
             "description": "Cultural illustration — original artwork",
@@ -958,7 +958,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-brochure-10.webp",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-brochure-10.webp",
               "alt": "India — original collage"
             },
             "description": "India — original collage",
@@ -969,7 +969,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-brochure-11.png",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-brochure-11.png",
               "alt": "Prachyam — wordmark artwork"
             },
             "description": "Prachyam — wordmark artwork",
@@ -996,14 +996,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-cultural-motion-01.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-cultural-motion-01.mp4",
               "alt": "Cave — meditation sequence"
             },
             "description": "Cave — meditation sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-cultural-motion-01.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-cultural-motion-01.jpg"
             }
           },
           {
@@ -1011,14 +1011,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-cultural-motion-02.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-cultural-motion-02.mp4",
               "alt": "Guru — illustrated portrait"
             },
             "description": "Guru — illustrated portrait",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-cultural-motion-02.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-cultural-motion-02.jpg"
             }
           },
           {
@@ -1026,14 +1026,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-cultural-motion-03.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-cultural-motion-03.mp4",
               "alt": "Kirtan — cultural sequence"
             },
             "description": "Kirtan — cultural sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-cultural-motion-03.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-cultural-motion-03.jpg"
             }
           },
           {
@@ -1041,14 +1041,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-cultural-motion-04.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-cultural-motion-04.mp4",
               "alt": "Krishna and Rukmini — illustrated sequence"
             },
             "description": "Krishna and Rukmini — illustrated sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-cultural-motion-04.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-cultural-motion-04.jpg"
             }
           },
           {
@@ -1056,14 +1056,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-cultural-motion-05.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-cultural-motion-05.mp4",
               "alt": "Upanayan — cinematic sequence"
             },
             "description": "Upanayan — cinematic sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-cultural-motion-05.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-cultural-motion-05.jpg"
             }
           }
         ]
@@ -1100,7 +1100,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-daulat-01.webp",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-daulat-01.webp",
               "alt": "Brand message — print composition"
             },
             "description": "Brand message — print composition",
@@ -1111,7 +1111,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-daulat-02.webp",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-daulat-02.webp",
               "alt": "Brand identity — botanical composition"
             },
             "description": "Brand identity — botanical composition",
@@ -1122,7 +1122,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-daulat-03.webp",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-daulat-03.webp",
               "alt": "Website — tablet presentation"
             },
             "description": "Website — tablet presentation",
@@ -1133,7 +1133,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-daulat-04.webp",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-daulat-04.webp",
               "alt": "Website — responsive device presentation"
             },
             "description": "Website — responsive device presentation",
@@ -1144,7 +1144,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-daulat-05.webp",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-daulat-05.webp",
               "alt": "Brand illustrations — engraved artwork"
             },
             "description": "Brand illustrations — engraved artwork",
@@ -1155,7 +1155,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/daulat-case-brief.webp",
+              "filename": "https://studioshubham.com/assets/portfolio-files/daulat-case-brief.webp",
               "alt": "The brief — founder’s vision"
             },
             "description": "The brief — founder’s vision",
@@ -1166,7 +1166,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/daulat-case-illustrations.webp",
+              "filename": "https://studioshubham.com/assets/portfolio-files/daulat-case-illustrations.webp",
               "alt": "Illustration system — green and gold engravings"
             },
             "description": "Illustration system — green and gold engravings",
@@ -1177,7 +1177,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/daulat-case-typography.webp",
+              "filename": "https://studioshubham.com/assets/portfolio-files/daulat-case-typography.webp",
               "alt": "Typography — Playfair Display"
             },
             "description": "Typography — Playfair Display",
@@ -1188,7 +1188,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/daulat-case-mobile.webp",
+              "filename": "https://studioshubham.com/assets/portfolio-files/daulat-case-mobile.webp",
               "alt": "Website — mobile screens"
             },
             "description": "Website — mobile screens",
@@ -1222,7 +1222,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/ecolabgif0.webp",
+              "filename": "https://studioshubham.com/assets/ecolabgif0.webp",
               "alt": "Brand motion study"
             },
             "description": "Brand motion study",
@@ -1233,7 +1233,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/ecolabgif1.webp",
+              "filename": "https://studioshubham.com/assets/ecolabgif1.webp",
               "alt": "Campaign motion study"
             },
             "description": "Campaign motion study",
@@ -1244,7 +1244,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/ecolabgif2.webp",
+              "filename": "https://studioshubham.com/assets/ecolabgif2.webp",
               "alt": "Water motion study"
             },
             "description": "Water motion study",
@@ -1255,7 +1255,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/ecolab1.webp",
+              "filename": "https://studioshubham.com/assets/ecolab1.webp",
               "alt": "Ecolab — original Behance project overview"
             },
             "description": "Ecolab — original Behance project overview",
@@ -1266,7 +1266,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/redesign-v2/ecolabextra1.webp",
+              "filename": "https://studioshubham.com/assets/redesign-v2/ecolabextra1.webp",
               "alt": "Spark Growth — refreshed title styleframe"
             },
             "description": "Spark Growth — refreshed title styleframe",
@@ -1277,7 +1277,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/redesign-v2/ecolabextra2.webp",
+              "filename": "https://studioshubham.com/assets/redesign-v2/ecolabextra2.webp",
               "alt": "GBS+ Year in Review — refreshed title styleframe"
             },
             "description": "GBS+ Year in Review — refreshed title styleframe",
@@ -1288,7 +1288,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/redesign-v2/ecolabextra3.webp",
+              "filename": "https://studioshubham.com/assets/redesign-v2/ecolabextra3.webp",
               "alt": "RELIGHT — refreshed motion styleframe"
             },
             "description": "RELIGHT — refreshed motion styleframe",
@@ -1299,7 +1299,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/redesign-v2/ecolabextra4.webp",
+              "filename": "https://studioshubham.com/assets/redesign-v2/ecolabextra4.webp",
               "alt": "Light Business Meetup — refreshed visual treatment"
             },
             "description": "Light Business Meetup — refreshed visual treatment",
@@ -1310,7 +1310,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/redesign-v2/ecolabextra5.webp",
+              "filename": "https://studioshubham.com/assets/redesign-v2/ecolabextra5.webp",
               "alt": "Ecolab Water Summit — refreshed water study"
             },
             "description": "Ecolab Water Summit — refreshed water study",
@@ -1344,7 +1344,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/redesign-v2/ikea.webp",
+              "filename": "https://studioshubham.com/assets/redesign-v2/ikea.webp",
               "alt": "Invisible Hand — landscape campaign mockup"
             },
             "description": "Invisible Hand — landscape campaign mockup",
@@ -1355,7 +1355,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/ikeaextra0.webp",
+              "filename": "https://studioshubham.com/assets/ikeaextra0.webp",
               "alt": "Independent concept brief — not commissioned by IKEA"
             },
             "description": "Independent concept brief — not commissioned by IKEA",
@@ -1366,7 +1366,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/ikeaextra1.webp",
+              "filename": "https://studioshubham.com/assets/ikeaextra1.webp",
               "alt": "Campaign story and visual system"
             },
             "description": "Campaign story and visual system",
@@ -1377,7 +1377,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/ikeaextra2.webp",
+              "filename": "https://studioshubham.com/assets/ikeaextra2.webp",
               "alt": "Campaign poster series"
             },
             "description": "Campaign poster series",
@@ -1388,7 +1388,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/ikeaextra3.webp",
+              "filename": "https://studioshubham.com/assets/ikeaextra3.webp",
               "alt": "Illustration system"
             },
             "description": "Illustration system",
@@ -1399,7 +1399,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/ikeaextra6.webp",
+              "filename": "https://studioshubham.com/assets/ikeaextra6.webp",
               "alt": "Social campaign application"
             },
             "description": "Social campaign application",
@@ -1439,14 +1439,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-indentured-01.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-indentured-01.mp4",
               "alt": "Field labour — cinematic sequence"
             },
             "description": "Field labour — cinematic sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-indentured-01.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-indentured-01.jpg"
             }
           },
           {
@@ -1454,14 +1454,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-indentured-02.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-indentured-02.mp4",
               "alt": "Mauritius and India — animated map"
             },
             "description": "Mauritius and India — animated map",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-indentured-02.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-indentured-02.jpg"
             }
           },
           {
@@ -1469,14 +1469,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-indentured-03.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-indentured-03.mp4",
               "alt": "Workers — monochrome sequence"
             },
             "description": "Workers — monochrome sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-indentured-03.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-indentured-03.jpg"
             }
           },
           {
@@ -1484,14 +1484,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-indentured-04.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-indentured-04.mp4",
               "alt": "Historical act — archive sequence"
             },
             "description": "Historical act — archive sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-indentured-04.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-indentured-04.jpg"
             }
           },
           {
@@ -1499,14 +1499,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-indentured-05.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-indentured-05.mp4",
               "alt": "Language — typographic sequence"
             },
             "description": "Language — typographic sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-indentured-05.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-indentured-05.jpg"
             }
           }
         ]
@@ -1543,7 +1543,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/indiclassframe3.webp",
+              "filename": "https://studioshubham.com/assets/indiclassframe3.webp",
               "alt": "Styleframe — Indian art and culture"
             },
             "description": "Styleframe — Indian art and culture",
@@ -1554,7 +1554,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/indiclassframe4.webp",
+              "filename": "https://studioshubham.com/assets/indiclassframe4.webp",
               "alt": "Styleframe — teaching and knowledge"
             },
             "description": "Styleframe — teaching and knowledge",
@@ -1565,7 +1565,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/indiclassframe5.webp",
+              "filename": "https://studioshubham.com/assets/indiclassframe5.webp",
               "alt": "Styleframe — illuminated Prachyam mark"
             },
             "description": "Styleframe — illuminated Prachyam mark",
@@ -1623,14 +1623,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-lachit-01.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-lachit-01.mp4",
               "alt": "Opening sequence"
             },
             "description": "Opening sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-lachit-01.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-lachit-01.jpg"
             }
           },
           {
@@ -1638,14 +1638,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-lachit-02.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-lachit-02.mp4",
               "alt": "Ahom fleet — cinematic sequence"
             },
             "description": "Ahom fleet — cinematic sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-lachit-02.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-lachit-02.jpg"
             }
           },
           {
@@ -1653,14 +1653,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-lachit-03.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-lachit-03.mp4",
               "alt": "Itakhuli — animated map"
             },
             "description": "Itakhuli — animated map",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-lachit-03.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-lachit-03.jpg"
             }
           },
           {
@@ -1668,14 +1668,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-lachit-04.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-lachit-04.mp4",
               "alt": "Council — cinematic sequence"
             },
             "description": "Council — cinematic sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-lachit-04.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-lachit-04.jpg"
             }
           },
           {
@@ -1683,14 +1683,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-lachit-05.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-lachit-05.mp4",
               "alt": "Lachit — character sequence"
             },
             "description": "Lachit — character sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-lachit-05.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-lachit-05.jpg"
             }
           },
           {
@@ -1698,14 +1698,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-lachit-06.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-lachit-06.mp4",
               "alt": "Leadership — motion artwork"
             },
             "description": "Leadership — motion artwork",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-lachit-06.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-lachit-06.jpg"
             }
           },
           {
@@ -1713,7 +1713,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/lachit0.webp",
+              "filename": "https://studioshubham.com/assets/lachit0.webp",
               "alt": "Court scene"
             },
             "description": "Court scene",
@@ -1724,7 +1724,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/lachit3.webp",
+              "filename": "https://studioshubham.com/assets/lachit3.webp",
               "alt": "Character frame"
             },
             "description": "Character frame",
@@ -1735,7 +1735,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/lachit4.webp",
+              "filename": "https://studioshubham.com/assets/lachit4.webp",
               "alt": "Council scene"
             },
             "description": "Council scene",
@@ -1746,7 +1746,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/lachit5.webp",
+              "filename": "https://studioshubham.com/assets/lachit5.webp",
               "alt": "Battlefield at sunset"
             },
             "description": "Battlefield at sunset",
@@ -1757,7 +1757,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/lachit6.webp",
+              "filename": "https://studioshubham.com/assets/lachit6.webp",
               "alt": "Palace interior"
             },
             "description": "Palace interior",
@@ -1797,7 +1797,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/phyllo2.webp",
+              "filename": "https://studioshubham.com/assets/phyllo2.webp",
               "alt": "Phyllo Wrapped 2024"
             },
             "description": "Phyllo Wrapped 2024",
@@ -1808,7 +1808,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/phyllo3.webp",
+              "filename": "https://studioshubham.com/assets/phyllo3.webp",
               "alt": "API milestones"
             },
             "description": "API milestones",
@@ -1819,7 +1819,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/phyllo4.webp",
+              "filename": "https://studioshubham.com/assets/phyllo4.webp",
               "alt": "insightIQ creator campaign"
             },
             "description": "insightIQ creator campaign",
@@ -1830,7 +1830,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/phyllo5.webp",
+              "filename": "https://studioshubham.com/assets/phyllo5.webp",
               "alt": "Influencer marketing"
             },
             "description": "Influencer marketing",
@@ -1841,7 +1841,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/phyllo6.webp",
+              "filename": "https://studioshubham.com/assets/phyllo6.webp",
               "alt": "Brand safety communication"
             },
             "description": "Brand safety communication",
@@ -1852,7 +1852,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/phyllo7.webp",
+              "filename": "https://studioshubham.com/assets/phyllo7.webp",
               "alt": "Brand safety features"
             },
             "description": "Brand safety features",
@@ -1904,14 +1904,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-sahebs-07.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-sahebs-07.mp4",
               "alt": "Sahebs — trailer"
             },
             "description": "Sahebs — trailer",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-sahebs-07.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-sahebs-07.jpg"
             }
           },
           {
@@ -1919,7 +1919,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-sahebs-01.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-sahebs-01.jpg",
               "alt": "Sahebs — film poster"
             },
             "description": "Sahebs — film poster",
@@ -1930,7 +1930,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-sahebs-02.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-sahebs-02.jpg",
               "alt": "Divide and rule — campaign artwork"
             },
             "description": "Divide and rule — campaign artwork",
@@ -1941,7 +1941,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-sahebs-03.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-sahebs-03.jpg",
               "alt": "Partition of India — editorial collage"
             },
             "description": "Partition of India — editorial collage",
@@ -1952,7 +1952,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-sahebs-04.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-sahebs-04.jpg",
               "alt": "Psychological warfare — campaign artwork"
             },
             "description": "Psychological warfare — campaign artwork",
@@ -1963,7 +1963,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-sahebs-05.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-sahebs-05.jpg",
               "alt": "Churchill — campaign artwork"
             },
             "description": "Churchill — campaign artwork",
@@ -1974,7 +1974,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-sahebs-06.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-sahebs-06.jpg",
               "alt": "Nehru — campaign artwork"
             },
             "description": "Nehru — campaign artwork",
@@ -2026,14 +2026,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-sanskrit-01.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-sanskrit-01.mp4",
               "alt": "Brahmi — script detail"
             },
             "description": "Brahmi — script detail",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-sanskrit-01.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-sanskrit-01.jpg"
             }
           },
           {
@@ -2041,14 +2041,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-sanskrit-02.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-sanskrit-02.mp4",
               "alt": "Shruti and Smruti — typographic explanation"
             },
             "description": "Shruti and Smruti — typographic explanation",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-sanskrit-02.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-sanskrit-02.jpg"
             }
           },
           {
@@ -2056,14 +2056,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-sanskrit-03.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-sanskrit-03.mp4",
               "alt": "Language families — animated map"
             },
             "description": "Language families — animated map",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-sanskrit-03.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-sanskrit-03.jpg"
             }
           },
           {
@@ -2071,14 +2071,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-sanskrit-04.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-sanskrit-04.mp4",
               "alt": "Shiv and Shakti — illustrated sequence"
             },
             "description": "Shiv and Shakti — illustrated sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-sanskrit-04.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-sanskrit-04.jpg"
             }
           }
         ]
@@ -2109,7 +2109,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/solacegif0.webp",
+              "filename": "https://studioshubham.com/assets/solacegif0.webp",
               "alt": "Solace — motion study 1 (animated)"
             },
             "description": "Solace — motion study 1 (animated)",
@@ -2120,7 +2120,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/solacegif1.webp",
+              "filename": "https://studioshubham.com/assets/solacegif1.webp",
               "alt": "Solace — motion study 2 (animated)"
             },
             "description": "Solace — motion study 2 (animated)",
@@ -2131,7 +2131,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/solace0.webp",
+              "filename": "https://studioshubham.com/assets/solace0.webp",
               "alt": "Solace — project overview"
             },
             "description": "Solace — project overview",
@@ -2142,7 +2142,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/redesign-v2/solace1.webp",
+              "filename": "https://studioshubham.com/assets/redesign-v2/solace1.webp",
               "alt": "Solace — tactile symbol study"
             },
             "description": "Solace — tactile symbol study",
@@ -2153,7 +2153,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/redesign-v2/solace4.webp",
+              "filename": "https://studioshubham.com/assets/redesign-v2/solace4.webp",
               "alt": "Solace — physical colour palette"
             },
             "description": "Solace — physical colour palette",
@@ -2164,7 +2164,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/redesign-v2/solace5.webp",
+              "filename": "https://studioshubham.com/assets/redesign-v2/solace5.webp",
               "alt": "Solace — typographic poster applications"
             },
             "description": "Solace — typographic poster applications",
@@ -2175,7 +2175,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/redesign-v2/solace6.webp",
+              "filename": "https://studioshubham.com/assets/redesign-v2/solace6.webp",
               "alt": "Solace — responsive website presentation"
             },
             "description": "Solace — responsive website presentation",
@@ -2186,7 +2186,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/redesign-v2/solaceextra3.webp",
+              "filename": "https://studioshubham.com/assets/redesign-v2/solaceextra3.webp",
               "alt": "Solace — identity colour applications"
             },
             "description": "Solace — identity colour applications",
@@ -2197,7 +2197,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/solaceextra4.webp",
+              "filename": "https://studioshubham.com/assets/solaceextra4.webp",
               "alt": "Solace — social applications"
             },
             "description": "Solace — social applications",
@@ -2231,7 +2231,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/solaris0.webp",
+              "filename": "https://studioshubham.com/assets/solaris0.webp",
               "alt": "Solaris brand mark"
             },
             "description": "Solaris brand mark",
@@ -2242,7 +2242,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/solaris1.webp",
+              "filename": "https://studioshubham.com/assets/solaris1.webp",
               "alt": "Solaris — environmental application"
             },
             "description": "Solaris — environmental application",
@@ -2253,7 +2253,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/solaris3.webp",
+              "filename": "https://studioshubham.com/assets/solaris3.webp",
               "alt": "Solaris — digital identity"
             },
             "description": "Solaris — digital identity",
@@ -2264,7 +2264,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/solarisextra3.webp",
+              "filename": "https://studioshubham.com/assets/solarisextra3.webp",
               "alt": "Solaris — brand applications"
             },
             "description": "Solaris — brand applications",
@@ -2275,7 +2275,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/solarisextra4.webp",
+              "filename": "https://studioshubham.com/assets/solarisextra4.webp",
               "alt": "Solaris — colour system"
             },
             "description": "Solaris — colour system",
@@ -2286,7 +2286,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/solarisextra5.webp",
+              "filename": "https://studioshubham.com/assets/solarisextra5.webp",
               "alt": "Solaris — typography system"
             },
             "description": "Solaris — typography system",
@@ -2297,7 +2297,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/solaris-supplied-01.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/solaris-supplied-01.jpg",
               "alt": "Staff identity cards"
             },
             "description": "Staff identity cards",
@@ -2308,7 +2308,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/solaris-supplied-02.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/solaris-supplied-02.jpg",
               "alt": "Branded keycaps"
             },
             "description": "Branded keycaps",
@@ -2319,7 +2319,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/solaris-supplied-03.webp",
+              "filename": "https://studioshubham.com/assets/portfolio-files/solaris-supplied-03.webp",
               "alt": "Identity and campaign overview"
             },
             "description": "Identity and campaign overview",
@@ -2330,7 +2330,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/solaris-supplied-04.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/solaris-supplied-04.jpg",
               "alt": "Brand cards — Connected by Light"
             },
             "description": "Brand cards — Connected by Light",
@@ -2341,7 +2341,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/solaris-supplied-05.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/solaris-supplied-05.jpg",
               "alt": "Social campaign applications"
             },
             "description": "Social campaign applications",
@@ -2352,7 +2352,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/solaris-supplied-06.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/solaris-supplied-06.jpg",
               "alt": "Brand world and mobile app icon"
             },
             "description": "Brand world and mobile app icon",
@@ -2363,7 +2363,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/solaris-supplied-07.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/solaris-supplied-07.jpg",
               "alt": "Financial communication system"
             },
             "description": "Financial communication system",
@@ -2374,7 +2374,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/solaris-supplied-08.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/solaris-supplied-08.jpg",
               "alt": "Solaris Has Arrived — billboard"
             },
             "description": "Solaris Has Arrived — billboard",
@@ -2408,7 +2408,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/vibelogos.mp4",
+              "filename": "https://studioshubham.com/assets/vibelogos.mp4",
               "alt": "Animated logo collection"
             },
             "description": "Animated logo collection",
@@ -2419,7 +2419,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/vibemotion0.webp",
+              "filename": "https://studioshubham.com/assets/vibemotion0.webp",
               "alt": "Logo animation — globe"
             },
             "description": "Logo animation — globe",
@@ -2430,7 +2430,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/vibemotion1.webp",
+              "filename": "https://studioshubham.com/assets/vibemotion1.webp",
               "alt": "Logo animation — variation two"
             },
             "description": "Logo animation — variation two",
@@ -2441,7 +2441,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/vibe0.webp",
+              "filename": "https://studioshubham.com/assets/vibe0.webp",
               "alt": "Campaign visual"
             },
             "description": "Campaign visual",
@@ -2452,7 +2452,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/redesign-v2/vibemotion2.webp",
+              "filename": "https://studioshubham.com/assets/redesign-v2/vibemotion2.webp",
               "alt": "Vibe Collective — fabric identity study"
             },
             "description": "Vibe Collective — fabric identity study",
@@ -2463,7 +2463,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/vibe1.webp",
+              "filename": "https://studioshubham.com/assets/vibe1.webp",
               "alt": "Tote bag"
             },
             "description": "Tote bag",
@@ -2474,7 +2474,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/vibe2.webp",
+              "filename": "https://studioshubham.com/assets/vibe2.webp",
               "alt": "Brand flag"
             },
             "description": "Brand flag",
@@ -2485,7 +2485,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/vibe3.webp",
+              "filename": "https://studioshubham.com/assets/vibe3.webp",
               "alt": "Lifestyle application"
             },
             "description": "Lifestyle application",
@@ -2496,7 +2496,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/vibe5.webp",
+              "filename": "https://studioshubham.com/assets/vibe5.webp",
               "alt": "Merchandise collection"
             },
             "description": "Merchandise collection",
@@ -2507,7 +2507,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/vibe6.webp",
+              "filename": "https://studioshubham.com/assets/vibe6.webp",
               "alt": "Garment detail"
             },
             "description": "Garment detail",
@@ -2541,7 +2541,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/vistaralogo.mp4",
+              "filename": "https://studioshubham.com/assets/vistaralogo.mp4",
               "alt": "Animated 3D logo"
             },
             "description": "Animated 3D logo",
@@ -2552,7 +2552,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-vistara-01.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-vistara-01.jpg",
               "alt": "Website — desktop presentation"
             },
             "description": "Website — desktop presentation",
@@ -2563,7 +2563,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-vistara-02.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-vistara-02.jpg",
               "alt": "Website — tablet experience"
             },
             "description": "Website — tablet experience",
@@ -2574,7 +2574,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-vistara-03.jpg",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-vistara-03.jpg",
               "alt": "Website — mobile experience"
             },
             "description": "Website — mobile experience",
@@ -2585,7 +2585,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-vistara-04.webp",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-vistara-04.webp",
               "alt": "Homepage — architectural visual direction"
             },
             "description": "Homepage — architectural visual direction",
@@ -2596,7 +2596,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-vistara-05.webp",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-vistara-05.webp",
               "alt": "Website — design process section"
             },
             "description": "Website — design process section",
@@ -2607,7 +2607,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-vistara-06.webp",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-vistara-06.webp",
               "alt": "Identity system — presentation"
             },
             "description": "Identity system — presentation",
@@ -2618,7 +2618,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-vistara-07.webp",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-vistara-07.webp",
               "alt": "Studio Vistara — identity moodboard"
             },
             "description": "Studio Vistara — identity moodboard",
@@ -2629,7 +2629,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/vistara0.webp",
+              "filename": "https://studioshubham.com/assets/vistara0.webp",
               "alt": "Poster application"
             },
             "description": "Poster application",
@@ -2640,7 +2640,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/vistaranew0.webp",
+              "filename": "https://studioshubham.com/assets/vistaranew0.webp",
               "alt": "Primary brand mark"
             },
             "description": "Primary brand mark",
@@ -2674,14 +2674,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/wizcrm-showcase/original-crm-features.mp4",
+              "filename": "https://studioshubham.com/assets/wizcrm-showcase/original-crm-features.mp4",
               "alt": "Feature animation"
             },
             "description": "Feature animation",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/wizcrm-showcase/original-crm-features.jpg"
+              "filename": "https://studioshubham.com/assets/wizcrm-showcase/original-crm-features.jpg"
             }
           },
           {
@@ -2689,14 +2689,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/wizcrm-showcase/original-crm-home-copilot.mp4",
+              "filename": "https://studioshubham.com/assets/wizcrm-showcase/original-crm-home-copilot.mp4",
               "alt": "AI copilot animation"
             },
             "description": "AI copilot animation",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/wizcrm-showcase/original-crm-home-copilot.jpg"
+              "filename": "https://studioshubham.com/assets/wizcrm-showcase/original-crm-home-copilot.jpg"
             }
           },
           {
@@ -2704,14 +2704,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/wizcrm-showcase/original-crm-tabs.mp4",
+              "filename": "https://studioshubham.com/assets/wizcrm-showcase/original-crm-tabs.mp4",
               "alt": "Interactive feature walkthrough"
             },
             "description": "Interactive feature walkthrough",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/wizcrm-showcase/original-crm-tabs.jpg"
+              "filename": "https://studioshubham.com/assets/wizcrm-showcase/original-crm-tabs.jpg"
             }
           },
           {
@@ -2719,7 +2719,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/wizcrm-showcase/crm-home-desktop.webp",
+              "filename": "https://studioshubham.com/assets/wizcrm-showcase/crm-home-desktop.webp",
               "alt": "Desktop website mockup"
             },
             "description": "Desktop website mockup",
@@ -2730,7 +2730,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/wizcrm-showcase/crm-home-pipeline.webp",
+              "filename": "https://studioshubham.com/assets/wizcrm-showcase/crm-home-pipeline.webp",
               "alt": "Deals pipeline product visual"
             },
             "description": "Deals pipeline product visual",
@@ -2741,7 +2741,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/wizcrm-showcase/crm-home-dashboard.webp",
+              "filename": "https://studioshubham.com/assets/wizcrm-showcase/crm-home-dashboard.webp",
               "alt": "Accounts and reporting product visual"
             },
             "description": "Accounts and reporting product visual",
@@ -2752,7 +2752,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/wizcrm-showcase/crm-home-features.webp",
+              "filename": "https://studioshubham.com/assets/wizcrm-showcase/crm-home-features.webp",
               "alt": "Core capabilities product visual"
             },
             "description": "Core capabilities product visual",
@@ -2763,7 +2763,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/wizcrm-showcase/crm-tablet.webp",
+              "filename": "https://studioshubham.com/assets/wizcrm-showcase/crm-tablet.webp",
               "alt": "Tablet website mockup"
             },
             "description": "Tablet website mockup",
@@ -2774,7 +2774,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/wizcrm-showcase/crm-laptop.webp",
+              "filename": "https://studioshubham.com/assets/wizcrm-showcase/crm-laptop.webp",
               "alt": "Laptop website mockup"
             },
             "description": "Laptop website mockup",
@@ -2785,7 +2785,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/wizcrm-showcase/crm-direction.webp",
+              "filename": "https://studioshubham.com/assets/wizcrm-showcase/crm-direction.webp",
               "alt": "Visual direction"
             },
             "description": "Visual direction",
@@ -2796,7 +2796,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/wizcrm-showcase/crm-opportunities.webp",
+              "filename": "https://studioshubham.com/assets/wizcrm-showcase/crm-opportunities.webp",
               "alt": "Opportunity prioritisation"
             },
             "description": "Opportunity prioritisation",
@@ -2807,7 +2807,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/wizcrm-showcase/crm-landing-5.webp",
+              "filename": "https://studioshubham.com/assets/wizcrm-showcase/crm-landing-5.webp",
               "alt": "Full landing page — part 1"
             },
             "description": "Full landing page — part 1",
@@ -2818,7 +2818,7 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/wizcrm-showcase/crm-landing-6.webp",
+              "filename": "https://studioshubham.com/assets/wizcrm-showcase/crm-landing-6.webp",
               "alt": "Full landing page — part 2"
             },
             "description": "Full landing page — part 2",
@@ -2870,14 +2870,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-wootz-01.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-wootz-01.mp4",
               "alt": "Wootz Steel — title sequence"
             },
             "description": "Wootz Steel — title sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-wootz-01.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-wootz-01.jpg"
             }
           },
           {
@@ -2885,14 +2885,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-wootz-02.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-wootz-02.mp4",
               "alt": "Geography — animated map"
             },
             "description": "Geography — animated map",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-wootz-02.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-wootz-02.jpg"
             }
           },
           {
@@ -2900,14 +2900,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-wootz-03.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-wootz-03.mp4",
               "alt": "Crusades — historical sequence"
             },
             "description": "Crusades — historical sequence",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-wootz-03.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-wootz-03.jpg"
             }
           },
           {
@@ -2915,14 +2915,14 @@
             "component": "case_media",
             "asset": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-wootz-04.mp4",
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-wootz-04.mp4",
               "alt": "Gurukul — illustrated environment"
             },
             "description": "Gurukul — illustrated environment",
             "layout": "full",
             "poster": {
               "fieldtype": "asset",
-              "filename": "https://studioshubham.vercel.app/assets/portfolio-files/original-wootz-04.jpg"
+              "filename": "https://studioshubham.com/assets/portfolio-files/original-wootz-04.jpg"
             }
           }
         ]

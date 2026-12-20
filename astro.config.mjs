@@ -5,7 +5,7 @@ import vercel from '@astrojs/vercel';
 import {defineConfig} from 'astro/config';
 export default defineConfig({
  integrations:[storyblok({accessToken:env.STORYBLOK_DELIVERY_API_TOKEN,apiOptions:{region:env.STORYBLOK_REGION||'eu'},bridge:false,livePreview:false,components:{case_study:'storyblok/CaseStudy',case_media:'storyblok/CaseMedia',case_link:'storyblok/CaseLink'}})],
- site:'https://studioshubham.vercel.app',
+ site:'https://studioshubham.com',
  adapter:vercel(),
  output:'static', trailingSlash:'always',
  redirects:{

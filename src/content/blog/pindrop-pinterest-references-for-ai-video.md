@@ -84,4 +84,4 @@ There's no account history, no cloud folder and no browser extension. If any of 
 
 Create a public board, paste the link, preview, and download a zip. Treat the files as references, because the work on the board is still someone else's.
 
-PinDrop is here: [pindrop-tan.vercel.app](https://pindrop-tan.vercel.app/). If you have feedback, you can find me at [studioshubham.vercel.app](https://studioshubham.vercel.app/).
+PinDrop is here: [pindrop-tan.vercel.app](https://pindrop-tan.vercel.app/). If you have feedback, you can find me at [studioshubham.com](https://studioshubham.com/).

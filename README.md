@@ -1,6 +1,6 @@
 # Shubham Shinde — Portfolio
 
-Astro 7 static portfolio. Production: https://studioshubham.vercel.app/
+Astro 7 static portfolio. Production: https://studioshubham.com/
 
 ## Develop
 
