@@ -101,6 +101,16 @@ function caseDecisionItems(p){
   return (p.story?.decisions||[]).map((text,i)=>({text,key:CASE_DECISION_MEDIA[p.id]?.[i]}));
 }
 
+// The written case study under the gallery. Content comes from the optional `page` object in
+// src/content/projects/<id>.json: {brief, did:[paragraphs], outcome, qa:[{q,a}]}.
+function projectNotes(p){
+  const n=p.page;if(!n)return '';
+  const paras=v=>[].concat(v||[]).map(t=>`<p>${esc(t)}</p>`).join('');
+  const block=(title,body)=>body?`<div class="sr-case-block"><h2>${title}</h2><div class="sr-case-text">${body}</div></div>`:'';
+  const qa=(n.qa||[]).length?`<div class="sr-case-block sr-case-qa"><h2>Questions people ask</h2><div class="sr-case-text">${n.qa.map(x=>`<h3>${esc(x.q)}</h3><p>${esc(x.a)}</p>`).join('')}</div></div>`:'';
+  return `<section class="sr-case" aria-label="${esc(p.title)} case study">${block('The brief',paras(n.brief))}${block('What I did',paras(n.did))}${block('The outcome',paras(n.outcome))}${qa}</section>`;
+}
+
 function projectPage(p){
   const next=PROJECTS[(PROJECTS.indexOf(p)+1)%PROJECTS.length];
   const motion=new Set(motionAssets);
@@ -112,7 +122,7 @@ function projectPage(p){
     const full=!['crm-tablet','crm-laptop'].includes(key)&&(motion.has(key)||ratio>1.7||ratio<.65||/overview|typograph|guideline|brief|website|layout|editorial|report|direction|opportunit|capabilit|dashboard|pipeline|landing|presentation/i.test(caption));
     return `<div class="case-index-cell ${full?'is-wide':''}">${caseMedia(p,key,i===0)}</div>`;
   }).join('');
-  return `<div class="case-index-layout"><aside class="case-index-info"><a class="case-index-back" href="work/">All work</a><h1>${esc(p.title)}</h1><p>${esc(projectSummary(p))}</p><dl><dt>My role</dt><dd>${esc(p.role)}</dd>${p.year?`<dt>Year</dt><dd>${esc(p.year)}</dd>`:''}</dl>${p.context?`<p class="case-index-context">${esc(p.context)}</p>`:''}<nav class="case-index-links" aria-label="Project links">${links.map(l=>`<a class="case-index-primary" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join('')}</nav></aside><section class="case-index-grid" aria-label="${esc(p.title)} selected work">${media}</section></div><nav class="case-index-end" aria-label="Continue exploring"><a href="project/${next.id}/">Next: ${esc(next.title)}</a></nav>`;
+  return `<div class="case-index-layout"><aside class="case-index-info"><a class="case-index-back" href="work/">All work</a><h1>${esc(p.title)}</h1><p>${esc(projectSummary(p))}</p><dl><dt>My role</dt><dd>${esc(p.role)}</dd>${p.year?`<dt>Year</dt><dd>${esc(p.year)}</dd>`:''}</dl>${p.context?`<p class="case-index-context">${esc(p.context)}</p>`:''}<nav class="case-index-links" aria-label="Project links">${links.map(l=>`<a class="case-index-primary" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join('')}</nav></aside><section class="case-index-grid" aria-label="${esc(p.title)} selected work">${media}</section></div>${projectNotes(p)}<nav class="case-index-end" aria-label="Continue exploring"><a href="project/${next.id}/">Next: ${esc(next.title)}</a></nav>`;
 }
 
 function storySections(p){

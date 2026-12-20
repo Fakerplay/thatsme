@@ -61,5 +61,28 @@
     }
   ],
   "order": 12,
-  "summary": "I designed Daulat’s website to introduce its wealth-management approach and guide visitors towards a consultation."
+  "summary": "I designed Daulat’s website to introduce its wealth-management approach and guide visitors towards a consultation.",
+  "page": {
+    "brief": [
+      "Daulat is a wealth-management firm, and its founder thinks about wealth as confidence and freedom rather than a number. The website had to carry that idea and still do a practical job: tell a visitor what the firm does, in plain terms, and bring them to a consultation."
+    ],
+    "did": [
+      "I designed the website. I started with the look, because a wealth firm is trusted or dismissed in the first few seconds. The pages are built on green and gold engravings: botanical forms sitting beside financial imagery, drawn in the fine-line style you’d find on a banknote or an old share certificate.",
+      "The headings are set in Playfair Display, a serif with a bit of ceremony to it. Under them, the supporting text stays short and the hierarchy stays strict, so each page reads top to bottom as one thought: the approach, then the services, then the next step.",
+      "On mobile the design keeps the consultation action prominent, so the path to a conversation is always close."
+    ],
+    "outcome": [
+      "The site launched in June. Over the three months after launch, compared with the three months before, Daulat saw 15% more site visits and form submissions."
+    ],
+    "qa": [
+      {
+        "q": "What did Shubham Shinde do for Daulat?",
+        "a": "I designed Daulat’s website: the page layouts, the typography, the green and gold illustration style, and the route that takes a visitor from the opening message to a consultation request. I was the only designer on it."
+      },
+      {
+        "q": "What makes the Daulat website different from a typical finance site?",
+        "a": "It uses engraved illustration and editorial typography instead of stock photos and dashboards. The aim was a site that feels established and personal, while keeping the firm’s services easy to understand."
+      }
+    ]
+  }
 }
