@@ -7,13 +7,13 @@
   "role": "Creative Lead & Art Direction",
   "ownership": "Sole contributor",
   "context": "Prachyam · Chained Souls: Girmitiya · Documentary",
-  "desc": "I used maps, archive and motion to tell a history of indentured labour.",
-  "lead": "I created motion sequences for Prachyam’s Chained Souls: Girmitiya, using maps, archival material and typography.",
-  "body": "For Chained Souls: Girmitiya, I developed the visual direction and motion treatment for the sequences shown here. The work moves between scenes of workers, a map connecting India and Mauritius, historical material and typography.",
-  "detail": "I brought together geographic movement, archival documents and scenes of working life through composition, typography and animation.",
+  "desc": "Maps, archive and monochrome scenes for Chained Souls: Girmitiya, Prachyam’s film on Indian indentured labour.",
+  "lead": "I created motion sequences for Prachyam’s Chained Souls: Girmitiya, a documentary about Indian indentured labourers, using maps, archive material and typography.",
+  "body": "Chained Souls: Girmitiya follows the Indian workers sent to British colonies such as Mauritius, Fiji and Guyana under indenture. I developed the visual direction and motion for the sequences shown here: scenes of workers, a map to Mauritius, archive material and typography.",
+  "detail": "The sequences move between golden cane fields and black-and-white scenes of labour, with dates and language names set in bold type over the image.",
   "contribution": [
     "Led creative direction and visual design for the selected sequences.",
-    "Developed the composition, typography and motion treatment across maps, historical material and human scenes."
+    "Developed the composition, typography and motion across the map, the archive material and the scenes of workers."
   ],
   "assets": [
     "original-indentured-01",
@@ -43,5 +43,64 @@
     }
   ],
   "order": 15,
-  "summary": "I created motion sequences for Prachyam’s Chained Souls: Girmitiya, using maps, archival material and typography."
+  "summary": "I created motion sequences for Chained Souls: Girmitiya, Prachyam’s documentary on Indian indentured labour, using maps, archive and typography.",
+  "metaDescription": "Maps, archive sequences and typography by Shubham Shinde for Chained Souls: Girmitiya, Prachyam’s documentary on Indian indentured labourers.",
+  "page": {
+    "brief": [
+      "Chained Souls: Girmitiya is Prachyam’s documentary about Indian indentured labourers: workers recruited with promises of good wages and sent to British colonies including Mauritius, Fiji, Guyana and South Africa. The film’s own description calls this history “The Great Experiment”.",
+      "The story crosses an ocean and close to a century, from the first ship to Mauritius in 1834. The sequences had to show that scale and keep individual people in view."
+    ],
+    "did": [
+      "I worked in two registers. The first is people: a worker carrying cut cane through a field in warm golden light. Others are black and white: men under pouring water, and three workers seated among the cane with the words Tamil and Telugu in red label type above them, naming two of the languages they spoke.",
+      "The second register is the record. An animated map draws thin red lines from a British flag to Mauritius, so the route reads as many separate journeys. An archive sequence sets the year 1807 in tall type over a period engraving of the slave trade; that year Britain passed the [Slave Trade Act](https://en.wikipedia.org/wiki/Slave_Trade_Act_1807).",
+      "Plain, heavy type for dates, places and languages ties the two together, so each fact lands quickly over the image."
+    ],
+    "outcome": [
+      "The sequences are part of the documentary, which streams on Prachyam.",
+      "For the history behind the film, UNESCO’s page on [Aapravasi Ghat](https://whc.unesco.org/en/list/1227/), the immigration depot in Port Louis, is a good start: almost half a million indentured labourers from India arrived there between 1834 and 1920."
+    ],
+    "qa": [
+      {
+        "q": "What did Shubham Shinde do for Chained Souls: Girmitiya?",
+        "a": "I led creative direction and visual design for the sequences on this page and was the only designer on them. That covered the composition, typography and motion across the map, the archive material and the scenes of workers."
+      },
+      {
+        "q": "What does Girmitiya mean?",
+        "a": "Girmitiyas were indentured labourers from British India taken to work on plantations in places such as Fiji, Mauritius, South Africa and the Caribbean. The word girmit is an Indian pronunciation of “agreement”, the indenture contract they signed."
+      },
+      {
+        "q": "How do you show a migration history in motion?",
+        "a": "Use a map for the route and people for the cost. The map gives the scale in one move, and the scenes in the cane fields keep the film about the workers."
+      }
+    ],
+    "related": [
+      {
+        "href": "/project/bhabha/",
+        "label": "Homi Bhabha",
+        "note": "Same archival method: dated records and documents"
+      },
+      {
+        "href": "/project/angre/",
+        "label": "Kanhoji Angre",
+        "note": "Another animated map, along the Konkan coast"
+      },
+      {
+        "href": "/project/sahebs/",
+        "label": "Sahebs Who Never Left",
+        "note": "Campaign for another film on colonial history"
+      }
+    ],
+    "reading": [
+      {
+        "href": "https://en.wikipedia.org/wiki/Girmitiya",
+        "label": "Girmitiya",
+        "source": "Wikipedia"
+      },
+      {
+        "href": "https://en.wikipedia.org/wiki/Indian_indenture_system",
+        "label": "Indian indenture system",
+        "source": "Wikipedia"
+      }
+    ]
+  }
 }
