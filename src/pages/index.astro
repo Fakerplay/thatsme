@@ -15,11 +15,11 @@ import { origin } from '../lib/seo.js';
 const HOME_IDS=['benchmark-report','wizcrm','ecolab','solace','vistara','ikea','bhabha','phyllo','daulat','solaris'];
 const HOME=PROJECTS.filter(p=>HOME_IDS.includes(p.id));
 ---
-<Portfolio page="home" title="Shubham Shinde — Brand, Web & Motion Design for B2B SaaS" description="Brand identity, websites and launch films for B2B SaaS teams, founders and agencies. I take a few freelance projects with teams in the US and Australia." structuredData={identityFaqSchema(origin)}>
+<Portfolio page="home" title="Studio Shubham: brands, websites and films by Shubham Shinde" description="Shubham Shinde designs brands, websites and launch films for founder-led B2B SaaS, fintech and wealth-management teams in the US, Australia and India." structuredData={identityFaqSchema(origin)}>
   <HomeIntro />
   {HOME.slice(0,4).map(project=><ProjectGallery project={project} homepage />)}
   <Fragment set:html={companyLinks(films())} />
-  <section class="more-work"><div class="section-title"><h2>More of my work.</h2><a class="text-link" href="work/">Browse all projects</a></div>{HOME.slice(4).map(project=><ProjectGallery project={project} homepage />)}</section>
+  <section class="more-work"><div class="section-title"><h2>More brand, web and film work.</h2><a class="text-link" href="work/">See all projects</a></div>{HOME.slice(4).map(project=><ProjectGallery project={project} homepage />)}</section>
   <Testimonials />
   <IllustrationArchive />
   <HomeNotes />
