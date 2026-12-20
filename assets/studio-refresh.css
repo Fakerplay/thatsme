@@ -1,0 +1,102 @@
+/* Studio refresh: the animated logo, the testimonials band, the closing call to action and the blue footer.
+   Loaded after the other stylesheets. Every rule carries the same high-specificity prefix the rest of this site
+   uses, because the global type and button rules are !important and would otherwise restyle these sections. */
+:root{--sr-blue:#2340E0;--sr-ink:#141412;--sr-serif:"Instrument Serif",Georgia,"Times New Roman",serif;--sr-sans:"Geist Variable","Geist",Arial,sans-serif}
+
+/* Site-wide type: serif headings and project titles, Geist for everything else. This overrides the family and the
+   main sizes set in typography.css; component-specific sizes elsewhere are left as they are.
+   Scale: hero 56/52/38px, section heading 30/27/24px, body 18px/1.4, navigation 14px medium, buttons 16px medium. */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(body,p,a,button,input,textarea,select,dt,dd,li,figcaption,.btn-label){font-family:var(--sr-sans)!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(h1,h2,h3,h4,.row-title,.project-title-row h1){font-family:var(--sr-serif)!important;font-weight:400!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) h1{font-size:clamp(38px,3.9vw,56px);line-height:1.2;letter-spacing:-.02em}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) h2{font-size:clamp(24px,2.1vw,30px);line-height:1.2;letter-spacing:-.02em}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) h3{line-height:1.2;letter-spacing:-.02em}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(h1,h2,h3,h4,.row-title) a{font-family:inherit!important}
+/* the About page sets its own families with a stronger selector, so it is matched here */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) #app>.about-folio.about-personal.about-editorial :is(p,dt,dd,figcaption,a){font-family:var(--sr-sans)!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) #app>.about-folio.about-personal.about-editorial :is(h1,h2,h3){font-family:var(--sr-serif)!important;font-weight:400!important;line-height:1.2;letter-spacing:-.02em}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) #app>.about-folio.about-personal.about-editorial h1{font-size:clamp(38px,3.9vw,56px)}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) #app>.about-folio.about-personal.about-editorial h2{font-size:clamp(24px,2.1vw,30px)}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(.main-nav a,.header-contact){font-family:var(--sr-sans)!important;font-size:14px;font-weight:500;line-height:1.5;letter-spacing:-.005em}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(.btn,.btn-label,.text-link,.back-link,.career-resume){font-family:var(--sr-sans)!important;font-size:16px;font-weight:500}
+
+
+/* Logo: one shared animated mask (#lg-mask, placed once per page) cuts the letters out of a rect filled with the
+   current text colour. Letters hop in a wave, the star turns, the badge wobbles. Still under reduced motion. */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-logo{display:block;height:auto;overflow:visible}
+.lg-all,.lg-l,.lg-star{transform-box:fill-box}
+.lg-all{transform-origin:50% 50%;animation:lg-jelly 3.6s ease-in-out infinite}
+.lg-l{transform-origin:50% 100%;animation:lg-hop 3.6s cubic-bezier(.3,.7,.3,1) infinite;animation-delay:calc(var(--i)*.09s)}
+.lg-star{transform-origin:50% 50%;animation:lg-spin 2.4s ease-in-out infinite}
+@keyframes lg-jelly{0%,100%{transform:none}25%{transform:scale(1.014,.986) rotate(-.7deg)}50%{transform:scale(.99,1.012)}75%{transform:scale(1.012,.99) rotate(.7deg)}}
+@keyframes lg-hop{0%,30%,100%{transform:none}8%{transform:translateY(-8px) rotate(-4deg) scale(.97,1.04)}16%{transform:translateY(0) scale(1.05,.95)}22%{transform:scale(.98,1.02)}}
+@keyframes lg-spin{0%{transform:rotate(0) scale(1)}50%{transform:rotate(90deg) scale(1.4)}100%{transform:rotate(180deg) scale(1)}}
+@media (prefers-reduced-motion:reduce){.lg-all,.lg-l,.lg-star{animation:none}}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .site-header .masthead{display:block;line-height:0!important;color:var(--sr-ink)}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .site-header .masthead .sr-logo{width:clamp(84px,7.6vw,116px)}
+
+/* Shared: the dot-field canvas sits behind the content of its host */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(.sr-testi,.sr-foot,.sr-btn)>canvas.pxb{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+
+/* Testimonials band */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-testi{position:relative;isolation:isolate;overflow:hidden;background:var(--sr-blue);color:#fff;text-align:center;padding:clamp(64px,8vw,112px) 0!important;margin:0!important;width:auto!important;max-width:none!important;border:0!important;border-radius:0!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-testi h2{font-family:var(--sr-serif)!important;font-weight:400!important;font-size:clamp(28px,2.6vw,40px)!important;line-height:1.15!important;letter-spacing:-.02em!important;margin:0!important;padding:0 24px;color:#fff!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-tcar{position:relative;height:176px;margin-top:40px}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-tq{position:absolute;left:50%;top:0;width:min(560px,82vw);margin:0;opacity:.22;filter:blur(1.6px);transition:transform .8s cubic-bezier(.3,.7,.2,1),opacity .6s,filter .6s}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-tq.on{opacity:1;filter:none}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-tq blockquote{margin:0!important;padding:0!important;border:0!important;font-family:var(--sr-serif)!important;font-weight:400!important;font-size:clamp(21px,1.8vw,26px)!important;line-height:1.3!important;letter-spacing:-.01em!important;text-wrap:balance;color:#fff!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-tq figcaption{margin-top:16px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:14px!important;line-height:1.5!important;color:rgba(255,255,255,.74)!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-tq figcaption b{font-weight:500;color:#fff}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-tctl{display:flex;gap:12px;justify-content:center;margin-top:20px}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-tctl button{all:unset!important;box-sizing:border-box!important;cursor:pointer!important;width:44px!important;height:44px!important;border-radius:50%!important;display:grid!important;place-items:center!important;color:#fff!important;border:1px solid rgba(255,255,255,.45)!important;transition:background .2s,border-color .2s!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-tctl button:hover{background:rgba(255,255,255,.14)!important;border-color:#fff!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-tctl button:focus-visible{outline:2px solid #fff!important;outline-offset:3px!important}
+@media(max-width:520px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-tcar{height:212px}}
+
+/* Closing call to action */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-cta{background:#EFEFEC;color:var(--sr-ink);text-align:center;display:flex;flex-direction:column;align-items:center;padding:clamp(72px,9vw,128px) 24px!important;margin:0!important;width:auto!important;max-width:none!important;border:0!important;border-radius:0!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-cta h2{font-family:var(--sr-serif)!important;font-weight:400!important;font-size:clamp(38px,4.6vw,68px)!important;line-height:1.04!important;letter-spacing:-.025em!important;max-width:15ch;margin:0!important;color:var(--sr-ink)!important;text-wrap:balance}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-cta .sr-lede{max-width:50ch;margin:20px 0 0!important;font-size:clamp(16px,1.3vw,18px)!important;line-height:1.45!important;color:rgba(20,20,18,.75)!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-cta .sr-note{max-width:52ch;margin:20px 0 0!important;font-size:14px!important;line-height:1.5!important;color:rgba(20,20,18,.7)!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-cta .sr-note a{color:inherit!important;text-decoration:underline!important;text-underline-offset:3px}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:32px}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-btn{position:relative;isolation:isolate;overflow:hidden;display:inline-flex!important;align-items:center;justify-content:center;min-height:52px;padding:0 26px!important;border:1px solid var(--sr-blue)!important;border-radius:0!important;background:var(--sr-blue)!important;color:#fff!important;font-size:16px!important;font-weight:500!important;line-height:1!important;text-decoration:none!important;box-shadow:none!important;transform:none!important;transition:background .2s,color .2s}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-btn.sr-ghost{background:transparent!important;border-color:var(--sr-ink)!important;color:var(--sr-ink)!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-btn.sr-ghost:hover{background:var(--sr-ink)!important;color:#fff!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-btn:focus-visible{outline:2px solid var(--sr-ink)!important;outline-offset:3px!important}
+@media(max-width:520px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-btns{width:100%}html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-btn{flex:1 1 100%}}
+
+/* Coins: flat bright faces with a thin edge, a light brushed-metal sheen (--m) and a glass dome (--gl).
+   Transforms, depth blur and the moving glint (--p) are set by the script. */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-coins{position:relative;width:100%;max-width:520px;height:200px;margin:0 auto 28px;perspective:900px;--k:1;--m:.4;--gl:.35}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-coin{position:absolute;left:50%;top:50%;width:calc(128px*var(--k));height:calc(128px*var(--k));margin:calc(-64px*var(--k)) 0 0 calc(-64px*var(--k));border-radius:50%;will-change:transform;font-style:normal}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-coin span{position:relative;display:block;width:100%;height:100%;border-radius:50%;overflow:hidden;box-shadow:calc(1.5px*var(--k)) calc(2px*var(--k)) 0 var(--e,transparent)}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-coin svg{display:block;width:100%;height:100%}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-coin svg text{font-family:var(--sr-serif)!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-coin span::before{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;background:radial-gradient(ellipse 72% 44% at 50% 6%,rgba(255,255,255,calc(.9*var(--gl))),rgba(255,255,255,0) 72%),radial-gradient(ellipse 62% 30% at 50% 102%,rgba(255,255,255,calc(.45*var(--gl))),rgba(255,255,255,0) 72%),radial-gradient(circle at 50% 50%,rgba(0,0,30,0) 56%,rgba(0,0,30,calc(.26*var(--gl))) 100%);box-shadow:inset 0 calc(2px*var(--k)) calc(3px*var(--k)) rgba(255,255,255,calc(.85*var(--gl))),inset 0 calc(-7px*var(--k)) calc(11px*var(--k)) rgba(0,0,30,calc(.2*var(--gl)))}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-coin span::after{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;background:linear-gradient(125deg,rgba(255,255,255,0) calc(var(--p,48%) - 15%),rgba(255,255,255,calc(.2 + .6*var(--m))) var(--p,48%),rgba(255,255,255,0) calc(var(--p,48%) + 11%)),conic-gradient(from 215deg,rgba(255,255,255,calc(.5*var(--m))),rgba(0,0,20,calc(.34*var(--m))) 24%,rgba(255,255,255,calc(.42*var(--m))) 50%,rgba(0,0,20,calc(.34*var(--m))) 76%,rgba(255,255,255,calc(.5*var(--m))));box-shadow:inset 0 0 0 calc(1.5px*var(--k)) rgba(255,255,255,calc(.75*var(--m))),inset 0 0 0 calc(3px*var(--k)) rgba(0,0,20,calc(.16*var(--m)))}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-coin:nth-child(1){--e:#1630A8}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-coin:nth-child(2){--e:#0B8747}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-coin:nth-child(3){--e:#D98F0E}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-coin:nth-child(5){--e:#C21659}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-coin:nth-child(6){--e:#C93D12}
+/* the colour wheel is a ring: its centre is cut out */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-coin:nth-child(4) span{-webkit-mask:radial-gradient(circle closest-side,transparent 33.5%,#000 35%);mask:radial-gradient(circle closest-side,transparent 33.5%,#000 35%)}
+@media(max-width:640px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-coins{--k:.66;height:140px;margin-bottom:22px}}
+
+/* Footer */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-foot{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:720px;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;width:auto!important;max-width:none!important;background:var(--sr-blue)!important;color:#fff!important;text-align:center}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-fmid{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:96px 24px 72px}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-fmark{display:block;line-height:0!important;color:#fff!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-fmark .sr-logo{width:clamp(190px,21vw,270px)}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-flinks{display:flex;flex-direction:column;align-items:center}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-flinks a{font-family:var(--sr-serif)!important;font-weight:400!important;font-size:clamp(40px,4.2vw,60px)!important;line-height:1.16!important;letter-spacing:-.02em!important;color:#fff!important;text-decoration:none!important;transition:opacity .2s}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-flinks:hover a{opacity:.5}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-flinks a:hover{opacity:1}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-foot p{margin:0!important;font-size:14px!important;line-height:1.5!important;color:rgba(255,255,255,.82)!important;text-wrap:balance}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-fsoc{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 28px;margin:0 clamp(20px,6vw,88px);padding:22px 0;border-top:1px solid rgba(255,255,255,.24)}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-fsoc :is(a,button){all:unset!important;cursor:pointer!important;display:inline-flex!important;align-items:center!important;gap:6px!important;font-size:14px!important;line-height:1.5!important;color:rgba(255,255,255,.82)!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-fsoc :is(a,button):hover{color:#fff!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-foot :is(a,button):focus-visible{outline:2px solid #fff!important;outline-offset:4px!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-fbot{padding:0 24px 28px;font-size:14px;line-height:1.5;color:rgba(255,255,255,.82)}
+@media(max-width:520px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-foot{min-height:640px}html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-fmid{padding-top:72px}}
