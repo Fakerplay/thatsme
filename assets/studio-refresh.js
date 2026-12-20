@@ -28,6 +28,9 @@
  function frame(now){requestAnimationFrame(frame);if(now-lastT<33)return;lastT=now;document.querySelectorAll('.sr-testi,.sr-foot,.main-nav.mobile-open').forEach(s=>paint(s,now,true));document.querySelectorAll('[data-sr-dots]').forEach(b=>paint(b,now,false));}
  requestAnimationFrame(frame);})();
 
+/* Every primary button carries the dot field: mark them so the painter above picks them up. */
+document.querySelectorAll('.btn,.career-resume,.case-index-primary,.jr-cta').forEach(b=>b.setAttribute('data-sr-dots',''));
+
 /* Closing call to action: six coins revolve on a tight tilted orbit, each tumbling slightly. Still under reduced motion. */
 (function(){const still=matchMedia('(prefers-reduced-motion: reduce)'),t0=performance.now();
  function place(now){requestAnimationFrame(place);const st=document.querySelector('.sr-coins');if(!st)return;const r=st.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
