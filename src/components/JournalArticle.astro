@@ -33,11 +33,11 @@ const structuredData=providedStructuredData||articleSchema;
       <p class="jr-eyebrow">{eyebrow || (isBlog ? 'Notes on design and making' : 'Experiment · Diwali 2026')}</p>
       <h1>{title}</h1>
       <p class="jr-deck">{description}</p>
-      {topCtaUrl && <a class="case-index-primary jr-top-cta" href={topCtaUrl} target="_blank" rel="noopener noreferrer">{topCtaLabel} ↗</a>}
+      {topCtaUrl && <a class="case-index-primary jr-top-cta" href={topCtaUrl} target="_blank" rel="noopener noreferrer">{topCtaLabel}</a>}
       <div class="jr-byline">
         <img class="jr-avatar" src="/assets/about-shubham-red.webp" alt="" width="44" height="44" />
         <div><a href="/about/">{author}</a><span><time datetime={published}>{new Date(published+'T12:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'})}</time> · {readTime}</span></div>
-        {!topCtaUrl && <a class="case-index-primary jr-cta" href={projectUrl} target={projectUrl.startsWith('http')?'_blank':undefined} rel={projectUrl.startsWith('http')?'noopener noreferrer':undefined}>{ctaText} ↗</a>}
+        {!topCtaUrl && <a class="case-index-primary jr-cta" href={projectUrl} target={projectUrl.startsWith('http')?'_blank':undefined} rel={projectUrl.startsWith('http')?'noopener noreferrer':undefined}>{ctaText}</a>}
       </div>
     </header>
     <div class={`journal-body ${isBlog ? 'journal-body-blog' : ''}`}>
@@ -46,7 +46,7 @@ const structuredData=providedStructuredData||articleSchema;
     <div class="jr-foot">
       <div class="jr-try">
         <div><p class="jr-eyebrow">{isBlog ? 'Work with me' : 'Made with AI · Directed by me'}</p><h2>{projectLabel}</h2></div>
-        <a class="case-index-primary" href={projectUrl} target={projectUrl.startsWith('http')?'_blank':undefined} rel={projectUrl.startsWith('http')?'noopener noreferrer':undefined}>{ctaText} ↗</a>
+        <a class="case-index-primary" href={projectUrl} target={projectUrl.startsWith('http')?'_blank':undefined} rel={projectUrl.startsWith('http')?'noopener noreferrer':undefined}>{ctaText}</a>
       </div>
     </div>
   </article>
