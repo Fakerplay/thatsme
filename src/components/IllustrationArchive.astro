@@ -16,7 +16,7 @@ const art = [
   <div class="illustration-window" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Six original illustrations. Use the arrow buttons or the left and right arrow keys to explore.">
     <div class="illustration-track">
       <div class="illustration-group">
-        {art.map(([width,height,alt],i)=><div class="illustration-slot" style={`aspect-ratio:${width}/${height}`}><div class="illustration-scale"><div class="illustration-card"><img src={`/assets/illustration-archive/art-0${i+1}.webp`} width={width} height={height} alt={alt} loading="eager" decoding="async" draggable="false" /></div></div></div>)}
+        {art.map(([width,height,alt],i)=><div class="illustration-slot" style={`aspect-ratio:${width}/${height}`}><div class="illustration-scale"><div class="illustration-card"><img loading="lazy" src={`/assets/illustration-archive/art-0${i+1}.webp`} srcset={`/assets/illustration-archive/small/art-0${i+1}.webp 1000w, /assets/illustration-archive/art-0${i+1}.webp ${width}w`} sizes="(max-width: 768px) 80vw, 500px" width={width} height={height} alt={alt} decoding="async" draggable="false" /></div></div></div>)}
       </div>
     </div>
   </div>

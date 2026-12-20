@@ -13,6 +13,13 @@ if (section) {
     copy.setAttribute('aria-hidden', 'true');
     track.append(copy);
   }
+  // The pictures wait until the section is close, then all load together: the strip moves sideways, so
+  // per-image lazy loading would leave gaps as cards slide in.
+  const loadAll = () => track.querySelectorAll('img[loading="lazy"]').forEach(img => { img.loading = 'eager'; });
+  if ('IntersectionObserver' in window) {
+    const near = new IntersectionObserver(entries => { if (entries.some(e => e.isIntersecting)) { near.disconnect(); loadAll(); } }, { rootMargin: '1200px 0px' });
+    near.observe(section);
+  } else loadAll();
   const slots = [...track.querySelectorAll('.illustration-slot')];
   let cycle = 0, offset = 0, velocity = 0, last = 0, frame = 0;
   let visible = false, paused = preference.matches, hovered = false;

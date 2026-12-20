@@ -6,6 +6,7 @@ import HomeContact from '../components/HomeContact.astro';
 import Dialogs from '../components/Dialogs.astro';
 import data from '../data/portfolio.json';
 import mobileMedia from '../data/mobile-media.json';
+import webMedia from '../data/web-media.json';
 import { PROJECTS } from '../lib/projects.js';
 import { metadata, origin } from '../lib/seo.js';
 import { logoDefs } from '../lib/studio.js';
@@ -26,7 +27,7 @@ const shareImage = socialImage || pageShareImages[page] || hero;
 const shareAlt = socialImageAlt || (project?project.title+' — selected project visual':'Illustrated introduction to Shubham Shinde, designer and art director');
 const pageGraph = structuredData ? [...graph, ...(Array.isArray(structuredData) ? structuredData : [structuredData])] : graph;
 const base = route ? '../'.repeat(route.split('/').filter(Boolean).length) : './';
-const clientData = JSON.stringify({A:data.A,M:{v:mobileMedia.videos,a:mobileMedia.anim},PROJECTS:PROJECTS.map(({id,title,desc,role,body,ownership,category})=>({id,title,desc,role,body,ownership,category}))}).replace(/</g,'\\u003c');
+const clientData = JSON.stringify({A:data.A,M:{v:mobileMedia.videos,a:mobileMedia.anim,w:webMedia.videos},PROJECTS:PROJECTS.map(({id,title,desc,role,body,ownership,category})=>({id,title,desc,role,body,ownership,category}))}).replace(/</g,'\\u003c');
 ---
 <!doctype html>
 <html lang="en">
