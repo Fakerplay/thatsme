@@ -1,21 +1,24 @@
 /* Studio refresh: the animated logo, the testimonials band, the closing call to action and the blue footer.
    Loaded after the other stylesheets. Every rule carries the same high-specificity prefix the rest of this site
    uses, because the global type and button rules are !important and would otherwise restyle these sections. */
-:root{--sr-blue:#2340E0;--sr-ink:#141412;--sr-serif:"Instrument Serif",Georgia,"Times New Roman",serif;--sr-sans:"Geist Variable","Geist",Arial,sans-serif}
+/* Heading serif: The Seasons, Light for the page headline and Regular for other headings. Files supplied by Shubham. */
+@font-face{font-family:"The Seasons";src:url("fonts/the-seasons/TheSeasons-Light.woff2") format("woff2");font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:"The Seasons";src:url("fonts/the-seasons/TheSeasons-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+:root{--sr-blue:#2340E0;--sr-ink:#141412;--sr-serif:"The Seasons",Georgia,"Times New Roman",serif;--sr-sans:"Geist Variable","Geist",Arial,sans-serif}
 
 /* Site-wide type: serif headings and project titles, Geist for everything else. This overrides the family and the
    main sizes set in typography.css; component-specific sizes elsewhere are left as they are.
    Scale: hero 56/52/38px, section heading 30/27/24px, body 18px/1.4, navigation 14px medium, buttons 16px medium. */
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(body,p,a,button,input,textarea,select,dt,dd,li,figcaption,.btn-label){font-family:var(--sr-sans)!important}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(h1,h2,h3,h4,.row-title,.project-title-row h1){font-family:var(--sr-serif)!important;font-weight:400!important}
-html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) h1{font-size:clamp(38px,3.9vw,56px);line-height:1.2;letter-spacing:-.02em}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) h1:is(h1,.sr-x){font-weight:300!important;font-size:clamp(38px,3.9vw,56px);line-height:1.2;letter-spacing:-.02em}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) h2{font-size:clamp(24px,2.1vw,30px);line-height:1.2;letter-spacing:-.02em}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) h3{line-height:1.2;letter-spacing:-.02em}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(h1,h2,h3,h4,.row-title) a{font-family:inherit!important}
 /* the About page sets its own families with a stronger selector, so it is matched here */
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) #app>.about-folio.about-personal.about-editorial :is(p,dt,dd,figcaption,a){font-family:var(--sr-sans)!important}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) #app>.about-folio.about-personal.about-editorial :is(h1,h2,h3){font-family:var(--sr-serif)!important;font-weight:400!important;line-height:1.2;letter-spacing:-.02em}
-html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) #app>.about-folio.about-personal.about-editorial h1{font-size:clamp(38px,3.9vw,56px)}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) #app>.about-folio.about-personal.about-editorial h1{font-weight:300!important;font-size:clamp(38px,3.9vw,56px)}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) #app>.about-folio.about-personal.about-editorial h2{font-size:clamp(24px,2.1vw,30px)}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(.main-nav a,.header-contact){font-family:var(--sr-sans)!important;font-size:14px;font-weight:500;line-height:1.5;letter-spacing:-.005em}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(.btn,.btn-label,.text-link,.back-link,.career-resume){font-family:var(--sr-sans)!important;font-size:16px;font-weight:500}
