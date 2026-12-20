@@ -167,3 +167,6 @@ html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-case-links li{padding:12px 0!import
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-case-links li:first-child{padding-top:0!important}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-case-links a{font-size:17px!important;color:#141413!important;text-decoration:underline!important;text-underline-offset:3px!important}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-case-links span{font-size:14px!important;color:rgba(20,20,19,.6)!important}
+/* Links inside article text: visible as links */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(.journal-copy,.blog-faq,.identity-faq) :is(p,li,dd,td) a:not(.btn){color:inherit!important;text-decoration:underline!important;text-decoration-thickness:1px!important;text-underline-offset:3px!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(.journal-copy,.blog-faq,.identity-faq) :is(p,li,dd,td) a:not(.btn):hover{color:#2340E0!important}
