@@ -153,7 +153,7 @@ html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-fbot{padding:0 24px 28px;font-size:
 
 /* Written case study under a project gallery */
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-case{max-width:1120px;margin:clamp(64px,9vw,128px) auto 0;padding:0;border-top:1px solid rgba(20,20,19,.14)}
-html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-case-block{display:grid;grid-template-columns:minmax(180px,26%) minmax(0,1fr);gap:5vw;padding:clamp(28px,4vw,48px) 0;border-bottom:1px solid rgba(20,20,19,.14)}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-case-block{display:grid;grid-template-columns:minmax(180px,26%) minmax(0,1fr);gap:5vw;align-items:start;padding:clamp(28px,4vw,48px) 0;border-bottom:1px solid rgba(20,20,19,.14)}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-case-block>h2{margin:0!important;font-size:clamp(22px,2vw,28px)!important;line-height:1.2!important}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-case-text{max-width:680px}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-case-text p{margin:0 0 1em!important;font-size:17px!important;line-height:1.65!important;color:rgba(20,20,19,.82)!important}
