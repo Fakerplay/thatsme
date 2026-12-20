@@ -4,10 +4,10 @@
   "type": "Editorial & print",
   "year": "2024",
   "role": "Creative Lead & Art Direction · Prachyam",
-  "desc": "Prachyam’s story, told through illustrated spreads and typography.",
-  "lead": "I designed Prachyam’s brochure, bringing its story into print through cultural collages, typography and editorial layouts.",
-  "body": "I designed a brochure introducing Prachyam and the ideas behind its work. English and Devanagari typography sit alongside cultural collages and an illustrated timeline, with orange accents and recurring page details connecting the spreads.",
-  "detail": "I paired large collages and an illustrated timeline with quieter areas for text. Warm orange accents, fine rules and recurring page details connect the spreads.",
+  "desc": "Prachyam’s brand brochure: red map collages, English and Devanagari type, and an illustrated timeline.",
+  "lead": "I designed Prachyam’s brand brochure, telling its story in print through cultural collages, English and Devanagari typography and editorial spreads.",
+  "body": "The brochure introduces Prachyam, an Indian streaming platform for history and culture, and the ideas behind its work. Red-orange collages of India, its temples and its people sit beside quiet text columns, an illustrated timeline and spreads on the platform’s films and community.",
+  "detail": "I paired large collages and an illustrated timeline with quiet areas for text. Red-orange accents, fine rules and a recurring circular seal connect the spreads.",
   "assets": [
     "original-brochure-01",
     "original-brochure-02",
@@ -37,8 +37,8 @@
   "color": "#8b4929",
   "category": "Editorial & print",
   "contribution": [
-    "Designed the cover and interior editorial layouts.",
-    "Combined cultural imagery, illustration and typography to carry the brand’s story across the brochure."
+    "Designed the cover and the interior editorial layouts.",
+    "Combined cultural imagery, line illustration and English and Devanagari typography to carry the brand’s story across the brochure."
   ],
   "context": "Prachyam · Brochure design",
   "ownership": "Sole contributor",
@@ -49,5 +49,64 @@
     }
   ],
   "order": 10,
-  "summary": "I designed Prachyam’s brochure, bringing its story into print through cultural collages, typography and editorial layouts."
+  "summary": "I designed Prachyam’s brand brochure, telling its story in print through cultural collages, English and Devanagari typography and editorial spreads.",
+  "metaDescription": "Brochure design by Shubham Shinde for Prachyam: cultural collages, English and Devanagari typography, an illustrated timeline and editorial spreads.",
+  "page": {
+    "brief": [
+      "Prachyam is an Indian streaming platform for documentaries and classes on history and culture. In 2024 it needed a brochure that introduced the platform and the ideas behind its work.",
+      "The name carries the idea. As the brochure explains, Prāchyam means Eastern, from the Sanskrit Prāchi, because the sun lights the East first. One spread sums up the platform as creativity meets modern technology, and I designed the book around that pairing."
+    ],
+    "did": [
+      "The opening image is a collage: a red-orange silhouette of India surrounded by black-and-white line drawings of temples, dancers, a sage and city life. That pairing, one flat warm colour against detailed monochrome illustration, runs through the whole book.",
+      "Inside, the spreads move from the reasons the platform was started to an illustrated timeline that runs from 1674 through 1947 to the present day. Later spreads cover art, music, films and research, a feature on the Kashi Vishwanath Temple, the 10 Indic Films series and the community around the platform.",
+      "Headlines run in English and Devanagari, with body text in short, open columns. Fine red rules, a circular seal and page numbers in the same red tie the spreads together."
+    ],
+    "outcome": [
+      "The full set of spreads is on Behance, linked above.",
+      "Across the content I created at Prachyam there were 5M+ views, and the OTT platform had 1,000+ subscribers at launch."
+    ],
+    "qa": [
+      {
+        "q": "What did Shubham Shinde design for Prachyam’s brochure?",
+        "a": "I designed the cover and the interior spreads: the layouts, the English and Devanagari typography, and the collages that combine cultural imagery, line illustration and type. I was the only designer on it."
+      },
+      {
+        "q": "How do you design a brand brochure for a cultural company?",
+        "a": "Pick one visual pairing and repeat it on every spread. Here it was a single red-orange against detailed black-and-white illustration, held together by fine rules, a seal and page numbers."
+      },
+      {
+        "q": "Do you design reports and brochures for B2B companies?",
+        "a": "Yes. Editorial design is the same job in any industry: a clear order, room for the text and one visual system across the pages. The [B2B Commerce Benchmark Report](/project/benchmark-report/) is a B2B example, with research turned into a report and landing page."
+      }
+    ],
+    "related": [
+      {
+        "href": "/project/indiclass/",
+        "label": "Prachyam Indiclass",
+        "note": "The same brand as a series opening"
+      },
+      {
+        "href": "/project/sahebs/",
+        "label": "Sahebs Who Never Left",
+        "note": "Campaign for the first of the 10 Indic Films"
+      },
+      {
+        "href": "/project/benchmark-report/",
+        "label": "B2B Commerce Benchmark Report",
+        "note": "Editorial design for B2B research"
+      }
+    ],
+    "reading": [
+      {
+        "href": "https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple",
+        "label": "Kashi Vishwanath Temple",
+        "source": "Wikipedia"
+      },
+      {
+        "href": "https://en.wikipedia.org/wiki/Devanagari",
+        "label": "Devanagari",
+        "source": "Wikipedia"
+      }
+    ]
+  }
 }

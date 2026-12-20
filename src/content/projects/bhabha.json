@@ -4,10 +4,10 @@
   "type": "Film & motion",
   "year": "2024",
   "role": "Creative Lead & Art Direction · Prachyam",
-  "desc": "1960s-inspired graphics for a documentary on Homi Bhabha.",
-  "lead": "I created 1960s-inspired graphics and motion for Prachyam’s Who Killed Bhabha?",
-  "body": "Prachyam’s film looks at Homi Bhabha’s contribution to Indian nuclear science and the circumstances of his death. I worked on the graphics and motion design, bringing archival images, documents and scientific references into the sequences shown here.",
-  "detail": "I used typography, texture and compositing to connect the archival material. The 1960s-inspired treatment gave portraits, records and institutional scenes a consistent visual style.",
+  "desc": "1960s-style archival graphics and motion for Who Killed Bhabha?, Prachyam’s documentary on Homi Bhabha.",
+  "lead": "I designed the graphics and motion for Who Killed Bhabha?, Prachyam’s documentary on the physicist Homi Bhabha, in a 1960s-inspired style built from archival material.",
+  "body": "Who Killed Bhabha? follows Homi Bhabha’s work on India’s nuclear research and the questions around his death in 1966. I turned the film’s archival photographs, documents and scientific references into motion sequences with one period look.",
+  "detail": "Dated tags, film-strip borders, red highlights and a shared texture tie together material from very different sources: childhood photographs, Cambridge records, the Tata Institute of Fundamental Research, the Air India flight and the CIA material the film examines.",
   "assets": [
     "original-bhabha-01",
     "bhabha-motion-01",
@@ -39,7 +39,7 @@
   "captions": [
     "Tata Institute of Fundamental Research — motion sequence",
     "Homi Bhabha — main title sequence",
-    "Air India 101",
+    "Air India Flight 101 — documentary motion sequence",
     "Airport — documentary motion sequence",
     "Aircraft sequence",
     "Bhabha — childhood sequence",
@@ -67,19 +67,19 @@
   "color": "#aa322b",
   "category": "Film & motion",
   "contribution": [
-    "Created 1960s-inspired graphics and motion design for the documentary.",
-    "Composed archival imagery, documents and typography for the sequences shown here."
+    "Designed the 1960s-inspired graphics and motion for the documentary.",
+    "Composited archival photographs, documents and typography into the sequences shown here."
   ],
   "story": {
     "context": "Documentary · Prachyam",
-    "challenge": "Prachyam’s Who Killed Bhabha? looks at the scientist’s life and death. My brief was to give its archival photographs, documents and scientific references a consistent period treatment.",
-    "ownership": "As Creative Lead and Art Director at Prachyam, I was the sole contributor to the work presented: archival composition, visual treatment and motion-design execution.",
+    "challenge": "Who Killed Bhabha? is Prachyam’s documentary on Homi Bhabha’s life and death. My brief was to give its archival photographs, documents and scientific references one consistent period treatment.",
+    "ownership": "As Creative Lead and Art Director at Prachyam, I was the only designer on the work shown: archival composition, visual treatment and motion design.",
     "decisions": [
-      "Use a 1960s-inspired graphic treatment to place the sequences in the period.",
-      "Connect material from different sources with consistent typography and texture.",
+      "Use a 1960s-inspired graphic treatment to place the sequences in the period of the film.",
+      "Hold material from different sources together with the same typography, texture and framing devices.",
       "Build sequences around portraits, institutions and records, including the Tata Institute of Fundamental Research."
     ],
-    "result": "The work became part of the documentary released on Prachyam OTT. This selection brings together my graphics and motion sequences for the film.",
+    "result": "The sequences are part of the documentary, released on Prachyam in 2024. This page collects my graphics and motion for the film.",
     "evidence": "bhabhaextra1"
   },
   "context": "Who Killed Bhabha? · Prachyam documentary · 2024",
@@ -117,6 +117,60 @@
     }
   ],
   "order": 7,
-  "summary": "I created 1960s-inspired graphics and motion for Prachyam’s Who Killed Bhabha?",
-  "metaDescription": "Graphics and motion design for Prachyam’s film Who Killed Bhabha?, built from archival images, documents and scientific references in a 1960s style."
+  "summary": "I designed the 1960s-inspired graphics and motion for Who Killed Bhabha?, Prachyam’s documentary on Homi Bhabha, built from archival images and records.",
+  "metaDescription": "1960s-style graphics and motion by Shubham Shinde for Who Killed Bhabha?, Prachyam’s documentary on Homi Bhabha, built from archival photos and records.",
+  "page": {
+    "brief": [
+      "Who Killed Bhabha? is Prachyam’s 2024 documentary about Homi Bhabha, the physicist behind India’s early nuclear research. It covers his life, the institutions he built and the theories around his death in the Air India Flight 101 crash near Mont Blanc in January 1966.",
+      "Almost everything on screen is archival: photographs, documents and reports from different decades and sources. My brief was to give all of it one period treatment, so it reads as one story."
+    ],
+    "did": [
+      "I designed the graphics and motion in a 1960s-inspired style. Dates appear as small black tags with a red dot, film-strip borders frame the photographs, and red boxes pick out names and headlines over a shared texture.",
+      "The biographical sequences cover his birth on 30 October 1909, his childhood, Cambridge and a scene with C. V. Raman. The Adams Prize is set in animated type beside trophy graphics, and a sepia shot of the [Tata Institute of Fundamental Research](https://www.tifr.res.in/) carries a thin red outline and a 1945 tag.",
+      "The sequences about his death are more cinematic: the Air India aircraft over snowy mountains, then the fuselage and a burning engine filling the frame. An animated map highlights the United States, and CIA archive photographs and the French final report on the crash are composited into the sequences."
+    ],
+    "outcome": [
+      "The sequences are part of the released documentary. [Watch Who Killed Bhabha? on YouTube](https://www.youtube.com/watch?v=p6lDrkBhIdY), or start with the official trailer linked at the top of this page.",
+      "I used the same archival method, with maps and dated records, on [Chained Souls: Girmitiya](/project/indentured/), a film about Indian indentured labour."
+    ],
+    "qa": [
+      {
+        "q": "What did Shubham Shinde do on Who Killed Bhabha?",
+        "a": "I designed the graphics and motion for the sequences on this page: the archival compositing, the 1960s-inspired treatment and the animation. I was the only designer on this work, as Creative Lead and Art Director at Prachyam."
+      },
+      {
+        "q": "How do you give archival material a consistent period look?",
+        "a": "Choose one decade and hold every element to it: type, texture, colour and framing. In Who Killed Bhabha? dated tags, film-strip borders and red highlights repeat in every sequence, so scans from different sources read as one film."
+      }
+    ],
+    "related": [
+      {
+        "href": "/project/indentured/",
+        "label": "Chained Souls: Girmitiya",
+        "note": "Same archival method: maps, records and dates"
+      },
+      {
+        "href": "/project/lachit/",
+        "label": "Lachit Borphukan",
+        "note": "Another 2024 history film, with AI-assisted panels and maps"
+      },
+      {
+        "href": "/project/benchmark-report/",
+        "label": "B2B Commerce Benchmark Report",
+        "note": "Dense source material made easy to read"
+      }
+    ],
+    "reading": [
+      {
+        "href": "https://en.wikipedia.org/wiki/Homi_J._Bhabha",
+        "label": "Homi J. Bhabha",
+        "source": "Wikipedia"
+      },
+      {
+        "href": "https://en.wikipedia.org/wiki/Air_India_Flight_101",
+        "label": "Air India Flight 101",
+        "source": "Wikipedia"
+      }
+    ]
+  }
 }

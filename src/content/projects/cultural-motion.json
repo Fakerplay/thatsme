@@ -7,13 +7,13 @@
   "role": "Creative Lead & Art Direction",
   "ownership": "Sole contributor",
   "context": "Prachyam · Selected highlights",
-  "desc": "Illustrated portraits, devotional scenes and cultural motion work.",
-  "lead": "A few more motion sequences I created at Prachyam, from illustrated portraits to devotional scenes and cultural practices.",
-  "body": "This selection includes a cave meditation scene, a guru portrait, kirtan, Krishna and Rukmini, and an Upanayan sequence.",
-  "detail": "I worked on creative direction, visual design and motion treatment across these selected scenes.",
+  "desc": "A cave meditation, a guru portrait, kirtan, Krishna and Rukmini and an Upanayan ceremony in motion for Prachyam.",
+  "lead": "Five more motion sequences I made at Prachyam, from a cave meditation and a painted guru portrait to kirtan, Krishna and Rukmini, and an Upanayan ceremony.",
+  "body": "These five scenes show the range of illustration styles I used at Prachyam: a near-monochrome cave with one shaft of light, a painted portrait, a crowded kirtan in gold light, a miniature-style Krishna and Rukmini, and a boy before the sacred fire of his Upanayan.",
+  "detail": "Each scene has its own illustration style, matched to its subject. I handled creative direction, visual design and motion across all five.",
   "contribution": [
-    "Handled creative direction and visual design for the selected work.",
-    "Worked on composition and motion treatment across the illustrated scenes."
+    "Handled creative direction and visual design for the selected scenes.",
+    "Worked on composition and motion across five illustrated scenes, each in its own style."
   ],
   "assets": [
     "original-cultural-motion-01",
@@ -32,5 +32,55 @@
   "color": "#ba7744",
   "externalLinks": [],
   "order": 16,
-  "summary": "A few more motion sequences I created at Prachyam, from illustrated portraits to devotional scenes and cultural practices."
+  "summary": "Five motion sequences I made at Prachyam: a cave meditation, a guru portrait, kirtan, Krishna and Rukmini, and an Upanayan ceremony, each in its own style.",
+  "metaDescription": "Five cultural motion sequences by Shubham Shinde for Prachyam: a cave meditation, a guru portrait, kirtan, Krishna and Rukmini, and an Upanayan.",
+  "page": {
+    "brief": [
+      "At Prachyam I worked as Creative Lead and Art Director on documentaries, classes and campaigns about Indian history and culture. Some of that work is a single scene, not a whole film. This page collects five of those scenes, all on devotional and cultural practice.",
+      "Each one needed a look that suits its subject, so the five are deliberately different from each other."
+    ],
+    "did": [
+      "The cave meditation is almost monochrome: grey rock, deep shadow and one shaft of light falling on a seated figure in a red robe, the only colour in the frame.",
+      "The guru is a painted portrait with fine linework, set against stylised clouds and mountains. Kirtan is the opposite, a crowded street procession in warm gold light with a divine figure above the crowd. Krishna and Rukmini are painted in the manner of a miniature, flat and decorative, among lotus flowers.",
+      "The [Upanayan](https://en.wikipedia.org/wiki/Upanayana) sequence shows a boy with a shaved head seated before a sacred fire in a temple courtyard. Upanayana is the rite that marks the start of a student’s formal education with a teacher."
+    ],
+    "outcome": [
+      "These scenes sit alongside the larger films on this site. Across the content I created at Prachyam there were 5M+ views, and the OTT platform had 1,000+ subscribers at launch.",
+      "For a lighter take on Indian festival forms in motion, see my [Diwali effects experiment](/experiments/diwali-isometric-motion/): a diya, anar, chakri, kandil and kamal on an isometric grid."
+    ],
+    "qa": [
+      {
+        "q": "What other motion work did Shubham Shinde do at Prachyam?",
+        "a": "Alongside full films such as [Who Killed Bhabha?](/project/bhabha/), I made standalone scenes like these five: a cave meditation, a guru portrait, kirtan, Krishna and Rukmini, and an Upanayan ceremony. I handled creative direction, visual design and motion for each."
+      },
+      {
+        "q": "How do you choose an illustration style for a scene?",
+        "a": "Start from the subject’s own visual tradition where it has one. Krishna and Rukmini borrow from miniature painting, the guru portrait uses fine painted linework, and the cave meditation strips colour back so the light does the work."
+      }
+    ],
+    "related": [
+      {
+        "href": "/project/indiclass/",
+        "label": "Prachyam Indiclass",
+        "note": "Light and Indian art as a series identity"
+      },
+      {
+        "href": "/project/sanskrit/",
+        "label": "Gauri Mahulikar on Sanskrit",
+        "note": "Script and illustrated tradition in motion"
+      },
+      {
+        "href": "/project/wootz/",
+        "label": "Wootz Steel",
+        "note": "A painted gurukul and other historical scenes"
+      }
+    ],
+    "reading": [
+      {
+        "href": "https://en.wikipedia.org/wiki/Kirtan",
+        "label": "Kirtan",
+        "source": "Wikipedia"
+      }
+    ]
+  }
 }
