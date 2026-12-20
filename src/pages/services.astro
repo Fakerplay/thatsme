@@ -5,10 +5,10 @@ import IdentityFaq from '../components/IdentityFaq.astro';
 import { servicesFaq, faqSchema } from '../lib/identity-faq.js';
 
 const serviceTypes = [
-  { id: 'brand-identity', icon: 'shapes-line', name: 'Brand identity', text: 'A visual identity that gives the business a clear point of view and helps the team use it consistently.', links: [{ href: '/project/vistara/', label: 'Studio Vistara — identity across touchpoints' }, { href: '/project/daulat/', label: 'Daulat — illustration and digital expression' }] },
-  { id: 'website-design', icon: 'window-line', name: 'Website design', text: 'Page structure, visual direction and responsive design that make the offer easier to understand and act on.', links: [{ href: '/project/daulat/', label: 'Daulat — wealth-management website' }, { href: '/project/wizcrm/', label: 'WizCRM — product landing page' }] },
-  { id: 'art-direction', icon: 'compasses-line', name: 'Art direction', text: 'A clear visual point of view for a brand, campaign or film, carried consistently across every touchpoint.', links: [{ href: '/project/ecolab/', label: 'Ecolab — campaign and event work' }, { href: '/project/indentured/', label: 'Chained Souls: Girmitiya — film and visual storytelling' }] },
-  { id: 'motion', icon: 'movie-line', name: 'Motion', text: 'Motion design that gives identity and campaign work a sense of pace, sequence and life.', links: [{ href: '/project/cultural-motion/', label: 'Other highlights from Prachyam — cultural motion work' }, { href: '/project/indentured/', label: 'Chained Souls: Girmitiya — film and visual storytelling' }] },
+  { id: 'brand-identity', icon: 'shapes-line', name: 'Brand identity', text: 'A logo, colour, type and the rules that hold them together, so a small team can use the brand the same way everywhere. I built the Studio Vistara identity around a line-drawn architectural mark, and the Solaris fintech concept around a sunburst symbol and warm, light-filled imagery.', links: [{ href: '/project/vistara/', label: 'Studio Vistara — architecture studio identity' }, { href: '/project/solaris/', label: 'Solaris — fintech identity concept' }, { href: '/project/solace/', label: 'Solace AI — identity and website concept' }, { href: '/blog/logo-vs-brand-identity/', label: 'Note: logo vs brand identity' }] },
+  { id: 'website-design', icon: 'window-line', name: 'Website design', text: 'Page structure, type and imagery that explain the offer and lead visitors to one next step. The Daulat website brought 15% more site visits and form submissions in the three months after its June launch than in the three months before. The WizCRM landing page brought 60 new leads from September to November.', links: [{ href: '/project/daulat/', label: 'Daulat — wealth-management website' }, { href: '/project/wizcrm/', label: 'WizCRM — AI CRM landing page' }, { href: 'https://wizcommerce.com/product/ai-crm-for-distributors-and-wholesalers/', label: 'The live WizCRM page on WizCommerce' }, { href: '/blog/webflow-vs-wordpress-small-business-india/', label: 'Note: Webflow vs WordPress' }] },
+  { id: 'art-direction', icon: 'compasses-line', name: 'Art direction', text: 'One visual point of view carried across a report, a campaign or a film. For WizCommerce’s B2B Commerce Benchmark Report, I set the editorial system and chart style for a 50-page report, which had 150 downloads after its September launch.', links: [{ href: '/project/benchmark-report/', label: 'B2B Commerce Benchmark Report — editorial design and charts' }, { href: 'https://wizcommerce.com/templates/b2b-ecommerce-benchmark-report-2026/', label: 'The live benchmark report on WizCommerce' }, { href: '/project/ecolab/', label: 'Ecolab — event films and campaign visuals' }, { href: '/project/ikea/', label: 'Invisible Hand — IKEA concept campaign' }] },
+  { id: 'motion', icon: 'movie-line', name: 'Motion', text: 'Titles, maps, explainers and product motion that give a story its pace. At Prachyam I designed motion for documentaries and series, and the content I created passed 5M+ views. At WizCommerce I make motion studies that show product features at work.', links: [{ href: '/project/bhabha/', label: 'Homi Bhabha — 1960s-inspired documentary graphics' }, { href: '/project/lachit/', label: 'Lachit Borphukan — animated panels and custom maps' }, { href: '/project/wizcrm/', label: 'WizCRM — product motion studies' }, { href: '/experiments/dither-tool/', label: 'Note: building the Dither Boil tool' }] },
 ];
 const serviceSchema = serviceTypes.map((service) => ({
   '@type': 'Service',
@@ -20,12 +20,12 @@ const serviceSchema = serviceTypes.map((service) => ({
   url: new URL(`services/#${service.id}`, origin).href,
 }));
 ---
-<Portfolio page="services" route="services/" title="Design Services for B2B SaaS and Fintech — Shubham Shinde" description="Brand identity, website design, art direction and motion for founder-led teams in B2B SaaS, fintech and wealth management. Start with a free audit." structuredData={[...serviceSchema, faqSchema(new URL('services/', origin).href, servicesFaq)]}>
+<Portfolio page="services" route="services/" title="Design Services for B2B SaaS and Fintech — Shubham Shinde" description="Brand identity, website design, art direction and motion by Shubham Shinde for founder-led B2B SaaS, fintech and wealth teams, with projects that prove each." structuredData={[...serviceSchema, faqSchema(new URL('services/', origin).href, servicesFaq)]}>
   <div class="services-page">
     <header class="services-intro">
-      <p class="eyebrow">Ways to work together</p>
-      <h1>Good design makes the next step clear.</h1>
-      <p class="services-deck">Brand identity, website design, art direction and motion, shaped around what the project needs.</p>
+      <p class="eyebrow">Services</p>
+      <h1>Four services. One designer doing the work.</h1>
+      <p class="services-deck">I design brand identities, websites, art direction and motion for founder-led teams in B2B SaaS, fintech and wealth management. Each service links to the projects that show it.</p>
       <a class="btn fx-93" href="/contact/"><span class="btn-label">Start a project</span></a>
     </header>
     <section class="launch-services services-list" aria-label="Services">
@@ -42,7 +42,7 @@ const serviceSchema = serviceTypes.map((service) => ({
     <section class="launch-process services-process">
       <p class="eyebrow">A clear start</p>
       <h2>First, the brief.<br />Then the right scope.</h2>
-      <div><p>Share what you are building, who it is for, what is not working yet and where the work needs to show up. We can use that to agree the deliverables, timeline and fee before the project begins.</p><p>No package is assumed in advance; the scope follows the actual job. Not ready for a full project? Ask for a free brand or website audit first.</p></div>
+      <div><p>Send a short brief: what you are building, who it is for, what is not working yet and any dates already in view. From that, we agree the deliverables, timeline and fee in writing before the project begins.</p><p>No package is assumed in advance; the scope follows the job. If you are not ready for a full project, start with a free brand or website audit. <a class="company-link" href="/contact/">What to send</a> is on the contact page.</p></div>
     </section>
     <IdentityFaq items={servicesFaq} title="Questions before we start" />
   </div>
