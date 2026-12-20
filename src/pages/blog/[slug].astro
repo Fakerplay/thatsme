@@ -4,6 +4,7 @@ import JournalArticle from '../../components/JournalArticle.astro';
 import { origin } from '../../lib/seo.js';
 import BlogFaq from '../../components/BlogFaq.astro';
 import { blogFaq, blogFaqSchema } from '../../lib/blog-faq.js';
+import { blogCover } from '../../lib/blog-images.js';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog');
@@ -18,14 +19,7 @@ const updated = (updatedDate || pubDate).toISOString().slice(0, 10);
 const canonical = new URL(`blog/${slug}/`, origin).href;
 const faq = blogFaq[slug] || [];
 const lilyAlt = 'Three white lilies against deep red, with the title “What if three wishes were plenty?”';
-const shareImage = {
-  'three-wishes': '/three-wishes-lilies.jpg',
-  'brand-designer-bengaluru-how-to-hire': '/assets/approach-studio.png',
-  'logo-vs-brand-identity': '/assets/hero-vistara-poster.jpg',
-  'rebranding-checklist-indian-startups': '/assets/ecolab1.webp',
-  'webflow-vs-wordpress-small-business-india': '/assets/portfolio-files/daulat-case-typography.webp',
-  'pindrop-pinterest-references-for-ai-video': '/assets/pindrop-launch-poster.jpg',
-}[slug] || '/assets/og-g1-yellow.jpg';
+const shareImage = blogCover(slug);
 const structuredData = {
   '@type': 'BlogPosting',
   '@id': `${canonical}#article`,
