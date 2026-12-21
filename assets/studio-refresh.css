@@ -259,3 +259,10 @@ html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-contact-step{position:relative}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-contact-step+.sr-contact-step::before{content:"";position:absolute;left:-17px;top:48px;width:18px;height:1px;background:rgba(35,64,224,.35)}
 @media(max-width:900px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-contact-info{grid-template-columns:1fr}html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-contact-info-head{position:static}html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-contact-steps{grid-template-columns:1fr}html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-contact-step+.sr-contact-step::before{display:none}}
 @media(max-width:560px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-contact-cards{grid-template-columns:1fr}html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(.sr-contact-card,.sr-contact-step){padding:22px}}
+/* Contact: "What to send" stacked like "What happens next": heading and line on top, four cards in a row */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-contact-info{display:block!important;padding-bottom:clamp(24px,3vw,40px)!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-contact-info-head{position:static!important;margin-bottom:28px}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-contact-info-head p{max-width:none!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-contact-cards{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+@media(max-width:1000px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-contact-cards{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:560px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-contact-cards{grid-template-columns:1fr!important}}
