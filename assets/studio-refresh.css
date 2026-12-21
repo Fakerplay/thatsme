@@ -266,3 +266,13 @@ html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-contact-info-head p{max-width:none!
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-contact-cards{grid-template-columns:repeat(4,minmax(0,1fr))!important}
 @media(max-width:1000px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-contact-cards{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media(max-width:560px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-contact-cards{grid-template-columns:1fr!important}}
+/* Work page filter, centred under the intro */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-work-filter{display:flex!important;flex-wrap:wrap;justify-content:center;gap:8px;max-width:1000px;margin:0 auto clamp(40px,5vw,64px)!important;padding:0 var(--pad,24px)!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-work-filter .pill{border-radius:0!important;cursor:pointer}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="work"] #app>[data-category]:not([hidden]){display:contents!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="work"] #app [data-category][hidden]{display:none!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="work"] .more-work>[data-category]:not([hidden]){display:contents!important}
+/* Filter pills in the homepage style: ink outline, blue when active */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .filter-bar .pill{background:transparent!important;color:#202020!important;border:1px solid rgba(20,20,19,.25)!important;border-radius:0!important;box-shadow:none!important;min-height:40px!important;padding:9px 16px!important;font-size:15px!important;letter-spacing:0!important;cursor:pointer}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .filter-bar .pill:hover{border-color:#202020!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .filter-bar .pill.active{background:#2340E0!important;border-color:#2340E0!important;color:#fff!important}

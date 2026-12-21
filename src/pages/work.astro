@@ -5,11 +5,15 @@ import { PROJECTS } from '../lib/projects.js';
 import { films } from '../lib/render.js';
 import { companyLinks } from '../lib/links.js';
 import { origin } from '../lib/seo.js';
+import data from '../data/portfolio.json';
+// Filter pills use the same categories as Case studies; interactions.js hides rows whose data-category doesn't match.
+const categories = ['All', ...data.CATEGORIES].filter((c) => c === 'All' || PROJECTS.some((p) => p.category === c));
 const itemList = { '@type': 'ItemList', '@id': `${new URL('work/', origin).href}#projects`, name: 'Selected design work by Shubham Shinde', itemListElement: PROJECTS.map((project, index) => ({ '@type': 'ListItem', position: index + 1, name: project.title, url: new URL(`project/${project.id}/`, origin).href })) };
 ---
 <Portfolio page="work" route="work/" title="Work: SaaS, Brand, Web and Film Design — Shubham Shinde" description="Websites, reports, brand identities and documentary motion by Shubham Shinde for WizCommerce, Daulat, Ecolab, Phyllo and Prachyam, with his role on each." structuredData={itemList}>
 <section class="page-intro"><h1>Selected work</h1><p>Websites, reports, brand identities and films I designed, in-house at WizCommerce, Ecolab, Phyllo and Prachyam, and as freelance and self-initiated projects. Self-initiated concepts are labelled as concepts. For the brief and decisions behind each one, see the <a href="/studies/">case studies</a>.</p></section>
-{PROJECTS.slice(0,4).map(project=><ProjectGallery project={project} />)}
-<Fragment set:html={companyLinks(films())} />
-<section class="more-work">{PROJECTS.slice(4).map(project=><ProjectGallery project={project} />)}</section>
+<div class="filter-bar sr-work-filter" role="group" aria-label="Filter work by kind">{categories.map((c, i) => <button class="pill" class:list={[{ active: i === 0 }]} data-filter={c} aria-pressed={String(i === 0)}>{c}</button>)}</div>
+{PROJECTS.slice(0,4).map(project=><div data-category={project.category}><ProjectGallery project={project} /></div>)}
+<div data-category="Film & motion"><Fragment set:html={companyLinks(films())} /></div>
+<section class="more-work">{PROJECTS.slice(4).map(project=><div data-category={project.category}><ProjectGallery project={project} /></div>)}</section>
 </Portfolio>
