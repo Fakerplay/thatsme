@@ -297,3 +297,36 @@ html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .sr-wf-pill{background:t
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .sr-wf-pill:hover{border-color:#202020!important}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .sr-wf-pill.active{background:#2340E0!important;border-color:#2340E0!important;color:#fff!important}
 @media(max-width:760px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) :is(.sr-wf-mode button,.sr-wf-pill){font-size:13px!important;padding:0 12px!important;height:38px!important}}
+/* Services: the four services as a 2×2 grid of cards (Contact card style), process as a wide card, all on the 1200px grid */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .services-list{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px!important;max-width:1200px!important;width:auto!important;margin:0 auto!important;padding:clamp(24px,3vw,40px) var(--pad,24px)!important;border:0!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .launch-service{display:flex!important;flex-direction:column!important;gap:0!important;margin:0!important;padding:clamp(24px,2.6vw,36px)!important;background:#fff!important;border:1px solid rgba(20,20,19,.1)!important;border-radius:0!important;grid-template-columns:none!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .launch-service .service-title{display:block!important;position:relative!important;margin:0 0 14px!important;padding-top:62px!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .launch-service .service-title::before{content:"";position:absolute;left:0;top:0;width:44px;height:44px;background:rgba(35,64,224,.08)}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .launch-service .service-title::after{content:"";position:absolute;left:11px;top:11px;width:22px;height:22px;background:#2340E0;-webkit-mask:var(--sr-icon) center/contain no-repeat;mask:var(--sr-icon) center/contain no-repeat}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] #brand-identity{--sr-icon:url(/assets/service-icons/shapes-line.svg)}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] #website-design{--sr-icon:url(/assets/service-icons/window-line.svg)}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] #art-direction{--sr-icon:url(/assets/service-icons/compasses-line.svg)}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] #motion{--sr-icon:url(/assets/service-icons/movie-line.svg)}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .launch-service .service-icon{display:none!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .launch-service h2{margin:0!important;font-size:clamp(22px,1.8vw,26px)!important;line-height:1.25!important;font-weight:400!important;color:#202020!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .launch-service>div:last-child{display:flex!important;flex-direction:column!important;flex:1!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .launch-service p{margin:0 0 22px!important;max-width:none!important;font-size:16px!important;line-height:1.6!important;color:#62645D!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .launch-service nav{display:block!important;margin-top:auto!important;border-top:1px solid rgba(20,20,19,.1)!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .launch-service nav a{display:flex!important;justify-content:space-between!important;align-items:baseline!important;gap:16px!important;width:auto!important;margin:0!important;padding:12px 0!important;border:0!important;border-bottom:1px solid rgba(20,20,19,.1)!important;font-size:15px!important;line-height:1.4!important;color:#202020!important;text-decoration:none!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .launch-service nav a:hover{color:#2340E0!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .launch-service nav a span{color:#9a9c95!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .services-process{display:grid!important;grid-template-columns:minmax(0,5fr) minmax(0,7fr)!important;gap:clamp(24px,4vw,64px)!important;align-items:start!important;max-width:1200px!important;width:auto!important;box-sizing:border-box!important;margin:clamp(24px,3vw,40px) auto 0!important;padding:clamp(28px,3.4vw,48px)!important;background:#fff!important;border:1px solid rgba(20,20,19,.1)!important;border-radius:0!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .services-process h2{margin:0!important;font-size:clamp(28px,2.6vw,36px)!important;line-height:1.2!important;color:#202020!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .services-process p{margin:0 0 1em!important;max-width:none!important;font-size:17px!important;line-height:1.6!important;color:#62645D!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .services-process p:last-child{margin-bottom:0!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .services-process a{color:inherit!important;text-decoration:underline!important;text-underline-offset:3px!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .identity-faq{max-width:1200px!important;box-sizing:border-box!important;margin-left:auto!important;margin-right:auto!important;padding-left:var(--pad,24px)!important;padding-right:var(--pad,24px)!important}
+@media(max-width:900px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .services-list{grid-template-columns:1fr!important}html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .services-process{grid-template-columns:1fr!important;margin-left:var(--pad,24px)!important;margin-right:var(--pad,24px)!important}}
+/* Services: one shared edge for cards, process and FAQ */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] :is(.services-list,.services-process,.identity-faq){width:min(1200px,calc(100% - 48px))!important;max-width:none!important;box-sizing:border-box!important;margin-left:auto!important;margin-right:auto!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .services-list{padding-left:0!important;padding-right:0!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .identity-faq{padding-left:0!important;padding-right:0!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .identity-faq>*{max-width:none!important;margin-left:0!important;margin-right:0!important}
+@media(max-width:900px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .services-process{margin-left:auto!important;margin-right:auto!important}}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .launch-service nav{display:flex!important;flex-direction:column!important;align-items:stretch!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .launch-service nav a{width:100%!important;max-width:none!important;box-sizing:border-box!important}
