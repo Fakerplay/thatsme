@@ -13,7 +13,7 @@ const {project:localProject}=Astro.props;
 const story=await getCaseStudy(localProject.id);
 // Search results cut titles at about 60 characters, so the project type is dropped when it would not fit.
 const fullTitle=(p)=>p.title+' — '+p.type+' | Shubham Shinde';
-const project=story?{...localProject,title:story.content.title,summary:story.content.summary,role:story.content.role}:localProject;
+const project=story?{...localProject,title:story.content.title}:localProject;
 const pageTitle=fullTitle(project).length<=60?fullTitle(project):project.title+' | Shubham Shinde';
 ---
-<Portfolio page="project" route={'project/'+project.id+'/'} project={project} title={pageTitle} description={project.metaDescription||projectSummary(project)} structuredData={!story&&project.page?.qa?.length?faqSchema(new URL('project/'+project.id+'/',origin).href,project.page.qa.map(x=>({question:x.q,answer:x.a.replace(/\[([^\]]+)\]\([^)]+\)/g,'$1')}))):undefined}>{story ? <StoryblokComponent blok={story.content} /> : <Fragment set:html={companyLinks(projectPage(project))} />}<ProjectRelatedNotes projectId={project.id} /></Portfolio>
+<Portfolio page="project" route={'project/'+project.id+'/'} project={project} title={pageTitle} description={project.metaDescription||projectSummary(project)} structuredData={project.page?.qa?.length?faqSchema(new URL('project/'+project.id+'/',origin).href,project.page.qa.map(x=>({question:x.q,answer:x.a.replace(/\[([^\]]+)\]\([^)]+\)/g,'$1')}))):undefined}>{story ? <StoryblokComponent blok={story.content} /> : <Fragment set:html={companyLinks(projectPage(project))} />}<ProjectRelatedNotes projectId={project.id} /></Portfolio>
