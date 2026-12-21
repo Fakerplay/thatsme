@@ -3,17 +3,20 @@
 // a hairline grid for the details, and the client quotes band. Styles live in assets/studio-refresh.css (.sr-contact-*).
 import Portfolio from '../layouts/Portfolio.astro';
 import Testimonials from '../components/Testimonials.astro';
+import { readFileSync } from 'node:fs';
+// Remix Icon line icons (assets/contact-icons, licence alongside), inlined so they take the text colour.
+const icon = (name) => readFileSync(`${process.cwd()}/assets/contact-icons/${name}.svg`, 'utf8').replace('<svg', '<svg aria-hidden="true" focusable="false" width="22" height="22" fill="currentColor"');
 const email = 'shubhamshinde52@gmail.com';
 const send = [
-  { title: 'The context', text: 'What the business does, and why the work is needed now.' },
-  { title: 'Who it is for', text: 'The people you need to reach: buyers, investors, hires or all three.' },
-  { title: 'What you need', text: 'A brand identity, a website, art direction or a launch film, or a mix.' },
-  { title: 'Dates and links', text: 'Any launch or event in view, your current site and a rough brief if you have one.' },
+  { icon: 'building-2-line', title: 'The context', text: 'What the business does, and why the work is needed now.' },
+  { icon: 'group-line', title: 'Who it is for', text: 'The people you need to reach: buyers, investors, hires or all three.' },
+  { icon: 'pen-nib-line', title: 'What you need', text: 'A brand identity, a website, art direction or a launch film, or a mix.' },
+  { icon: 'calendar-event-line', title: 'Dates and links', text: 'Any launch or event in view, your current site and a rough brief if you have one.' },
 ];
 const next = [
-  { title: 'A reply from me', text: 'You hear back from the designer who would do the work, not an account manager.' },
-  { title: 'Scope in writing', text: 'From your note we agree the deliverables, timeline and fee before any work begins.' },
-  { title: 'Remote by default', text: 'I work with teams in the US, Australia and India, and the whole project can run online.' },
+  { icon: 'mail-send-line', title: 'A reply from me', text: 'You hear back from the designer who would do the work, not an account manager.' },
+  { icon: 'file-text-line', title: 'Scope in writing', text: 'From your note we agree the deliverables, timeline and fee before any work begins.' },
+  { icon: 'global-line', title: 'Remote by default', text: 'I work with teams in the US, Australia and India, and the whole project can run online.' },
 ];
 ---
 <Portfolio page="contact" route="contact/" title="Start a Project with Studio Shubham — Shubham Shinde" description="Email Shubham Shinde a few lines about your brand, website or launch film: the context, audience, what you need and dates in view. A free audit is available.">
@@ -52,19 +55,21 @@ const next = [
     </form>
   </section>
 
-  <section class="sr-contact-block" aria-labelledby="contact-send">
-    <h2 id="contact-send">What to send</h2>
-    <div class="sr-contact-grid sr-contact-grid-4">
-      {send.map((item) => <div class="sr-contact-cell"><h3>{item.title}</h3><p>{item.text}</p></div>)}
+  <section class="sr-contact-info" aria-labelledby="contact-send">
+    <div class="sr-contact-info-head">
+      <h2 id="contact-send">What to send</h2>
+      <p>You don’t need the whole answer before you write. Send what you have, and we’ll shape the rest together.</p>
     </div>
-    <p class="sr-contact-aside">You don’t need the whole answer before you write. Send what you have.</p>
+    <div class="sr-contact-cards">
+      {send.map((item) => <div class="sr-contact-card"><span class="sr-contact-icon" set:html={icon(item.icon)} /><h3>{item.title}</h3><p>{item.text}</p></div>)}
+    </div>
   </section>
 
-  <section class="sr-contact-block" aria-labelledby="contact-next">
+  <section class="sr-contact-steps-wrap" aria-labelledby="contact-next">
     <h2 id="contact-next">What happens next</h2>
-    <div class="sr-contact-grid sr-contact-grid-3">
-      {next.map((item) => <div class="sr-contact-cell"><h3>{item.title}</h3><p>{item.text}</p></div>)}
-    </div>
+    <ol class="sr-contact-steps">
+      {next.map((item) => <li class="sr-contact-step"><span class="sr-contact-icon" set:html={icon(item.icon)} /><h3>{item.title}</h3><p>{item.text}</p></li>)}
+    </ol>
   </section>
 
   <Testimonials />
