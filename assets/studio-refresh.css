@@ -345,3 +345,18 @@ html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .story-intro h1{max-widt
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) :is(.page-intro,.services-intro){max-width:1100px!important}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) :is(.page-intro,.services-intro,.sr-contact-hero) h1,html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .ae-intro>h1{max-width:min(1000px,100%)!important}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .sr-contact-hero{max-width:1100px!important}
+/* One corner system: square everywhere, except true circles (arrow buttons, coins, avatar) */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) :is(.art-slide,.art-slide>img,.art-slide>video,.film-card,.film-card>img,.index-card,.index-card>img,.illustration-card,.illustration-card>img,.xp-shot>img,.xp-shot>video,.sr-note-thumb,.sr-note-cover>img,.jr-try,.journal-window>a,.story-character,.hero-option,.project-tag,.btn-label,dt>span,li>svg){border-radius:0!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .rail img,html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .rail video,html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .case-index-grid :is(img,video),html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .case-media,html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .case-media :is(img,video),html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .home-notes img{border-radius:0!important}
+/* Project and film tags: readable, in the site's sans, square with a light outline */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .project-tag,html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .film-meta span{font-family:"Geist Variable",Geist,Arial,sans-serif!important;font-size:12px!important;letter-spacing:0!important;text-transform:none!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .project-tag{background:transparent!important;border:1px solid rgba(20,20,19,.18)!important;padding:5px 9px!important;line-height:1.2!important;color:#3d3f39!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .film-section .film-meta span{color:rgba(255,255,255,.72)!important}
+/* No short divider lines under page intros */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) :is(.services-intro,.page-intro,.launch-intro){border-bottom:0!important}
+/* Headlines on phones: a size down so they don't run to four lines */
+@media(max-width:640px){
+ html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .story-intro h1,html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) :is(.page-intro,.services-intro,.sr-contact-hero) h1,html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .ae-intro>h1{font-size:34px!important;line-height:1.15!important}
+ html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .sr-cta h2{font-size:34px!important;line-height:1.15!important}
+}
+@media(max-width:640px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .story-intro h1{font-size:30px!important}html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(#app,body) .jr-head h1{font-size:32px!important;line-height:1.15!important}}
