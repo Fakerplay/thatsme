@@ -173,7 +173,7 @@ html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(.journal-copy,.blog-faq,.identity-f
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) :is(.launch-contact-copy,.services-process>div) p+p{margin-top:1em!important}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .film-section .sr-film-sub{margin:14px 0 0!important;max-width:560px!important;font-size:17px!important;line-height:1.55!important;color:rgba(255,255,255,.72)!important}
 /* Notes page: a 16:9 cover beside each post */
-html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .launch-list .sr-note-item{display:grid!important;grid-template-columns:clamp(180px,22vw,300px) minmax(0,1fr) auto!important;gap:clamp(20px,3vw,40px)!important;align-items:center!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .launch-list .sr-note-item{display:grid!important;grid-template-columns:clamp(180px,22vw,300px) minmax(0,1fr)!important;gap:clamp(20px,3vw,40px)!important;align-items:center!important}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-note-cover{display:block!important;border:0!important;padding:0!important;background:none!important}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .sr-note-cover img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:6px;background:#e6e6e0}
-@media(max-width:768px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .launch-list .sr-note-item{grid-template-columns:1fr!important;gap:16px!important;align-items:start!important}html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .launch-list .sr-note-item .launch-read{justify-self:start}}
+@media(max-width:768px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) .launch-list .sr-note-item{grid-template-columns:1fr!important;gap:16px!important;align-items:start!important}}

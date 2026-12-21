@@ -14,7 +14,6 @@ const itemList = { '@type': 'ItemList', '@id': `${new URL('blog/', origin).href}
       <article class="launch-list-item sr-note-item">
         <a class="sr-note-cover" href={`/blog/${post.data.slug}/`} tabindex="-1" aria-hidden="true"><img src={blogCover(post.data.slug)} width="480" height="270" alt="" loading="lazy" decoding="async" /></a>
         <div class="launch-list-copy"><p class="launch-kicker">{post.data.category} · {post.data.readTime}</p><h2><a href={`/blog/${post.data.slug}/`}>{post.data.title}</a></h2><p>{post.data.description}</p></div>
-        <a class="launch-read" href={`/blog/${post.data.slug}/`} aria-label={`Read ${post.data.title}`}>Read</a>
       </article>
     ))}
   </section>
