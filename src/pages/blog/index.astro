@@ -8,7 +8,7 @@ const posts = (await getCollection('blog')).sort((a, b) => b.data.pubDate.valueO
 const itemList = { '@type': 'ItemList', '@id': `${new URL('blog/', origin).href}#articles`, name: 'Notes on design and making by Shubham Shinde', itemListElement: posts.map((post, index) => ({ '@type': 'ListItem', position: index + 1, name: post.data.title, url: new URL(`blog/${post.data.slug}/`, origin).href })) };
 ---
 <Portfolio page="blog" route="blog/" title="Notes on Brand Identity & Websites — Shubham Shinde" description="Practical notes from Shubham Shinde on brand identity, website platforms, rebranding and AI tools, drawn from real projects and the decisions behind them." structuredData={itemList}>
-  <section class="page-intro launch-intro"><p class="eyebrow">Ideas from the work</p><h1>Notes on design<br />and making.</h1><p>Short, practical answers drawn from my projects. For the work itself, see <a class="company-link" href="/work/">selected work</a>.</p></section>
+  <section class="page-intro launch-intro"><p class="eyebrow">Ideas from the work</p><h1>Notes on design and making.</h1><p>Short, practical answers drawn from my projects. For the work itself, see <a class="company-link" href="/work/">selected work</a>.</p></section>
   <section class="launch-list" aria-label="Articles">
     {posts.map((post) => (
       <article class="launch-list-item sr-note-item">
