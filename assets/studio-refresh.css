@@ -330,3 +330,9 @@ html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .identity-fa
 @media(max-width:900px){html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .services-process{margin-left:auto!important;margin-right:auto!important}}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .launch-service nav{display:flex!important;flex-direction:column!important;align-items:stretch!important}
 html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="services"] .launch-service nav a{width:100%!important;max-width:none!important;box-sizing:border-box!important}
+/* Project pages: case study and related reading on the gallery's own edge (4% sides, as .case-index-layout) */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="project"] :is(.sr-case,.project-notes){max-width:none!important;width:auto!important;box-sizing:border-box!important;margin-left:max(18px,4vw)!important;margin-right:max(18px,4vw)!important;padding-left:0!important;padding-right:0!important}
+/* Notes page: post list on the shared 1200px edge */
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="blog"] .launch-list{width:min(1200px,calc(100% - 48px))!important;max-width:none!important;box-sizing:border-box!important;margin-left:auto!important;margin-right:auto!important;padding-left:0!important;padding-right:0!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="blog"] .launch-list .sr-note-item{grid-template-columns:clamp(180px,24vw,340px) minmax(0,1fr)!important}
+html:not(#sr-a#sr-b#sr-c#sr-d#sr-e#sr-f) body[data-page="blog"] .launch-list-copy p:not(.launch-kicker){max-width:640px}
