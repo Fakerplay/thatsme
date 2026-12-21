@@ -28,9 +28,9 @@ const itemList = { '@type': 'ItemList', '@id': `${new URL('work/', origin).href}
     {industries.map((c) => <button type="button" class="sr-wf-pill" aria-pressed="false" data-wf={c}>{c}</button>)}
   </div>
 </div>
-{PROJECTS.slice(0,4).map(project=><div data-category={project.category} data-industry={project.industry}><ProjectGallery project={project} /></div>)}
-<div data-category="Film & motion" data-industry="Media & culture"><Fragment set:html={companyLinks(films())} /></div>
-<section class="more-work">{PROJECTS.slice(4).map(project=><div data-category={project.category} data-industry={project.industry}><ProjectGallery project={project} /></div>)}</section>
+{PROJECTS.slice(0,4).map(project=><ProjectGallery project={project} tag />)}
+<Fragment set:html={companyLinks(films()).replace(/<section\b/,'<section data-category="Film & motion" data-industry="Media & culture"')} />
+<section class="more-work">{PROJECTS.slice(4).map(project=><ProjectGallery project={project} tag />)}</section>
 <script is:inline>
 (() => {
   const bar = document.querySelector('.sr-wf'); if (!bar) return;

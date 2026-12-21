@@ -1,6 +1,9 @@
 ---
 import {gallery,homeGallery} from '../lib/render.js';
 import {companyLinks} from '../lib/links.js';
-const {project,homepage=false}=Astro.props;
+const {project,homepage=false,tag=false}=Astro.props;
+let html=companyLinks(homepage?homeGallery(project):gallery(project));
+// On the Work page the row carries its kind and industry for the filter, on the row itself so the page's layout rules still apply.
+if(tag) html=html.replace(/<section\b/,`<section data-category="${project.category}" data-industry="${project.industry||''}"`);
 ---
-<Fragment set:html={companyLinks(homepage?homeGallery(project):gallery(project))} />
+<Fragment set:html={html} />
