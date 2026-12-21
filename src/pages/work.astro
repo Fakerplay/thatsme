@@ -6,14 +6,44 @@ import { films } from '../lib/render.js';
 import { companyLinks } from '../lib/links.js';
 import { origin } from '../lib/seo.js';
 import data from '../data/portfolio.json';
-// Filter pills use the same categories as Case studies; interactions.js hides rows whose data-category doesn't match.
-const categories = ['All', ...data.CATEGORIES].filter((c) => c === 'All' || PROJECTS.some((p) => p.category === c));
+// Two ways to filter, one at a time: by kind of work (the Case studies categories) or by industry. Short labels keep it on one line.
+const short = { 'Web & digital': 'Web', 'Film & motion': 'Film & motion', 'Brand identity': 'Brand', 'Advertising & social': 'Advertising', 'Editorial & print': 'Print' };
+const kinds = data.CATEGORIES.filter((c) => PROJECTS.some((p) => p.category === c));
+const industries = ['B2B SaaS', 'Fintech & wealth', 'Enterprise', 'Media & culture', 'Lifestyle & design'].filter((c) => PROJECTS.some((p) => p.industry === c));
 const itemList = { '@type': 'ItemList', '@id': `${new URL('work/', origin).href}#projects`, name: 'Selected design work by Shubham Shinde', itemListElement: PROJECTS.map((project, index) => ({ '@type': 'ListItem', position: index + 1, name: project.title, url: new URL(`project/${project.id}/`, origin).href })) };
 ---
 <Portfolio page="work" route="work/" title="Work: SaaS, Brand, Web and Film Design — Shubham Shinde" description="Websites, reports, brand identities and documentary motion by Shubham Shinde for WizCommerce, Daulat, Ecolab, Phyllo and Prachyam, with his role on each." structuredData={itemList}>
 <section class="page-intro"><h1>Selected work</h1><p>Websites, reports, brand identities and films I designed, in-house at WizCommerce, Ecolab, Phyllo and Prachyam, and as freelance and self-initiated projects. Self-initiated concepts are labelled as concepts. For the brief and decisions behind each one, see the <a href="/studies/">case studies</a>.</p></section>
-<div class="filter-bar sr-work-filter" role="group" aria-label="Filter work by kind">{categories.map((c, i) => <button class="pill" class:list={[{ active: i === 0 }]} data-filter={c} aria-pressed={String(i === 0)}>{c}</button>)}</div>
-{PROJECTS.slice(0,4).map(project=><div data-category={project.category}><ProjectGallery project={project} /></div>)}
-<div data-category="Film & motion"><Fragment set:html={companyLinks(films())} /></div>
-<section class="more-work">{PROJECTS.slice(4).map(project=><div data-category={project.category}><ProjectGallery project={project} /></div>)}</section>
+<div class="sr-wf" role="group" aria-label="Filter work">
+  <div class="sr-wf-mode" role="tablist" aria-label="Filter by">
+    <button type="button" role="tab" aria-selected="true" data-wf-mode="kind">Kind</button>
+    <button type="button" role="tab" aria-selected="false" data-wf-mode="industry">Industry</button>
+  </div>
+  <div class="sr-wf-pills" data-wf-set="kind">
+    <button type="button" class="sr-wf-pill active" aria-pressed="true" data-wf="All">All</button>
+    {kinds.map((c) => <button type="button" class="sr-wf-pill" aria-pressed="false" data-wf={c}>{short[c] || c}</button>)}
+  </div>
+  <div class="sr-wf-pills" data-wf-set="industry" hidden>
+    <button type="button" class="sr-wf-pill active" aria-pressed="true" data-wf="All">All</button>
+    {industries.map((c) => <button type="button" class="sr-wf-pill" aria-pressed="false" data-wf={c}>{c}</button>)}
+  </div>
+</div>
+{PROJECTS.slice(0,4).map(project=><div data-category={project.category} data-industry={project.industry}><ProjectGallery project={project} /></div>)}
+<div data-category="Film & motion" data-industry="Media & culture"><Fragment set:html={companyLinks(films())} /></div>
+<section class="more-work">{PROJECTS.slice(4).map(project=><div data-category={project.category} data-industry={project.industry}><ProjectGallery project={project} /></div>)}</section>
+<script is:inline>
+(() => {
+  const bar = document.querySelector('.sr-wf'); if (!bar) return;
+  const rows = [...document.querySelectorAll('#app [data-industry]')];
+  let mode = 'kind';
+  const apply = (value) => rows.forEach((r) => { r.hidden = value !== 'All' && (mode === 'kind' ? r.dataset.category : r.dataset.industry) !== value; });
+  const select = (set, btn) => { set.querySelectorAll('.sr-wf-pill').forEach((p) => { const on = p === btn; p.classList.toggle('active', on); p.setAttribute('aria-pressed', String(on)); }); apply(btn.dataset.wf); };
+  bar.querySelectorAll('[data-wf-mode]').forEach((tab) => tab.addEventListener('click', () => {
+    mode = tab.dataset.wfMode;
+    bar.querySelectorAll('[data-wf-mode]').forEach((t) => t.setAttribute('aria-selected', String(t === tab)));
+    bar.querySelectorAll('[data-wf-set]').forEach((set) => { set.hidden = set.dataset.wfSet !== mode; if (!set.hidden) select(set, set.querySelector('[data-wf="All"]')); });
+  }));
+  bar.querySelectorAll('[data-wf-set]').forEach((set) => set.addEventListener('click', (e) => { const b = e.target.closest('.sr-wf-pill'); if (b) select(set, b); }));
+})();
+</script>
 </Portfolio>
