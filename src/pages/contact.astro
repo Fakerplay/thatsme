@@ -1,11 +1,111 @@
 ---
+// Contact page, built on the homepage's system: off-white page, centred serif headline, the same blue and outline buttons,
+// a hairline grid for the details, and the client quotes band. Styles live in assets/studio-refresh.css (.sr-contact-*).
 import Portfolio from '../layouts/Portfolio.astro';
+import Testimonials from '../components/Testimonials.astro';
+import { readFileSync } from 'node:fs';
+// Remix Icon line icons (assets/contact-icons, licence alongside), inlined so they take the text colour.
+const icon = (name) => readFileSync(`${process.cwd()}/assets/contact-icons/${name}.svg`, 'utf8').replace('<svg', '<svg aria-hidden="true" focusable="false" width="22" height="22" fill="currentColor"');
+const email = 'shubhamshinde52@gmail.com';
+const send = [
+  { icon: 'building-2-line', title: 'The context', text: 'What the business does, and why the work is needed now.' },
+  { icon: 'group-line', title: 'Who it is for', text: 'The people you need to reach: buyers, investors, hires or all three.' },
+  { icon: 'pen-nib-line', title: 'What you need', text: 'A brand identity, a website, art direction or a launch film, or a mix.' },
+  { icon: 'calendar-event-line', title: 'Dates and links', text: 'Any launch or event in view, your current site and a rough brief if you have one.' },
+];
+const next = [
+  { icon: 'mail-send-line', title: 'A reply from me', text: 'You hear back from the designer who would do the work, not an account manager.' },
+  { icon: 'file-text-line', title: 'Scope in writing', text: 'From your note we agree the deliverables, timeline and fee before any work begins.' },
+  { icon: 'global-line', title: 'Remote by default', text: 'I work with teams in the US, Australia and India, and the whole project can run online.' },
+];
 ---
-<Portfolio page="contact" route="contact/" title="Start a Project — Shubham Shinde" description="Tell me what you’re working on. A few lines are enough. Based in Bengaluru, taking freelance projects with teams in the US, Australia and India.">
-  <section class="page-intro launch-intro"><p class="eyebrow">Contact</p><h1>Tell me what<br />you’re working on.</h1><p>A few lines about the project are enough to start a useful conversation.</p></section>
-  <section class="launch-contact">
-    <div class="launch-contact-copy"><h2>What to include</h2><p>Share the context, the people you are trying to reach, what you need help with and any dates already in view. Links to the current site or a rough brief are useful too.</p><p>You do not need to have the whole answer before getting in touch.</p></div>
-    <div class="launch-contact-action"><p class="eyebrow">The simplest way to start</p><a class="launch-email" href="mailto:shubhamshinde52@gmail.com">shubhamshinde52@gmail.com <span aria-hidden="true">↗</span></a><p>Based in Bengaluru, India (UTC+5:30). Taking freelance projects with teams in the US, Australia and India.</p></div>
+<Portfolio page="contact" route="contact/" title="Start a Project with Studio Shubham — Shubham Shinde" description="Email Shubham Shinde a few lines about your brand, website or launch film: the context, audience, what you need and dates in view. A free audit is available.">
+  <section class="sr-contact-hero">
+    <h1>Tell me what you’re working on.</h1>
+    <p class="sr-contact-sub">A few lines are enough. The reply comes from me, the designer who would do the work.</p>
   </section>
-  <section class="launch-contact-links"><a href="/services/">See services <span aria-hidden="true">↗</span></a><a href="/work/">Explore selected work <span aria-hidden="true">↗</span></a></section>
+
+  <section class="sr-form-wrap" aria-labelledby="contact-form-title">
+    <h2 id="contact-form-title" class="sr-visually-hidden">Project enquiry form</h2>
+    <form class="sr-form" id="contact-form" action={`https://formsubmit.co/${email}`} method="POST">
+      <input type="hidden" name="_subject" value="New project enquiry from studioshubham.com" />
+      <input type="hidden" name="_template" value="table" />
+      <input type="hidden" name="_next" value="https://studioshubham.com/contact/?sent=1" />
+      <input type="text" name="_honey" class="sr-honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <div class="sr-form-row">
+        <label class="sr-field"><span>Your name</span><input name="name" type="text" autocomplete="name" required /></label>
+        <label class="sr-field"><span>Work email</span><input name="email" type="email" autocomplete="email" required /></label>
+      </div>
+      <div class="sr-form-row">
+        <label class="sr-field"><span>Company</span><input name="company" type="text" autocomplete="organization" /></label>
+        <label class="sr-field"><span>Website <em>(optional)</em></span><input name="website" type="url" inputmode="url" placeholder="https://" /></label>
+      </div>
+      <fieldset class="sr-field sr-choices">
+        <legend>What do you need?</legend>
+        <div>
+          {['Brand identity','Website','Art direction','Launch film or motion','Not sure yet: a free audit'].map((label) => <label class="sr-choice"><input type="checkbox" name="needs" value={label} /><span>{label}</span></label>)}
+        </div>
+      </fieldset>
+      <label class="sr-field"><span>Tell me about the project</span><textarea name="message" rows="6" required placeholder="What the business does, who it’s for, what you need, and any dates in view."></textarea></label>
+      <div class="sr-form-foot">
+        <button class="btn fx-93 story-main-cta" type="submit"><span class="btn-label">Send</span></button>
+        <p class="sr-form-alt">Or email <a href={`mailto:${email}`}>{email}</a>.</p>
+      </div>
+      <p class="sr-form-status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section class="sr-contact-info" aria-labelledby="contact-send">
+    <div class="sr-contact-info-head">
+      <h2 id="contact-send">What to send</h2>
+      <p>You don’t need the whole answer before you write. Send what you have, and we’ll shape the rest together.</p>
+    </div>
+    <div class="sr-contact-cards">
+      {send.map((item) => <div class="sr-contact-card"><span class="sr-contact-icon" set:html={icon(item.icon)} /><h3>{item.title}</h3><p>{item.text}</p></div>)}
+    </div>
+  </section>
+
+  <section class="sr-contact-steps-wrap" aria-labelledby="contact-next">
+    <h2 id="contact-next">What happens next</h2>
+    <ol class="sr-contact-steps">
+      {next.map((item) => <li class="sr-contact-step"><span class="sr-contact-icon" set:html={icon(item.icon)} /><h3>{item.title}</h3><p>{item.text}</p></li>)}
+    </ol>
+  </section>
+
+  <Testimonials />
+
+  <script is:inline>
+  (() => {
+    const form = document.getElementById('contact-form');
+    if (!form) return;
+    const status = form.querySelector('.sr-form-status');
+    const button = form.querySelector('button[type=submit]');
+    const label = button.querySelector('.btn-label');
+    if (new URLSearchParams(location.search).get('sent')) { status.textContent = 'Thanks, your message is on its way. I’ll reply by email.'; status.dataset.state = 'ok'; }
+    form.addEventListener('submit', async (event) => {
+      if (!window.fetch || !window.FormData) return; // plain POST still works
+      event.preventDefault();
+      const data = new FormData(form);
+      const needs = data.getAll('needs'); data.delete('needs'); if (needs.length) data.append('needs', needs.join(', '));
+      button.disabled = true; label.textContent = 'Sending…'; status.textContent = ''; delete status.dataset.state;
+      try {
+        const res = await fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), { method: 'POST', headers: { Accept: 'application/json' }, body: data });
+        const body = await res.json().catch(() => ({}));
+        if (!res.ok || String(body.success) === 'false') throw new Error(body.message || 'failed');
+        form.reset(); label.textContent = 'Sent'; status.dataset.state = 'ok';
+        setTimeout(() => { button.disabled = false; label.textContent = 'Send'; }, 4000);
+        status.textContent = 'Thanks, your message is on its way. I’ll reply by email.';
+      } catch (error) {
+        button.disabled = false; label.textContent = 'Send'; status.dataset.state = 'error';
+        status.innerHTML = 'That didn’t send. Please try again, or email <a href="mailto:shubhamshinde52@gmail.com">shubhamshinde52@gmail.com</a>.';
+      }
+    });
+  })();
+  </script>
+
+  <section class="sr-contact-more" aria-label="More about the studio">
+    <a href="/work/">See selected work</a>
+    <a href="/services/">See the four services</a>
+    <a href="/about/">Read how I work</a>
+  </section>
 </Portfolio>

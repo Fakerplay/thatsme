@@ -7,13 +7,13 @@
   "role": "Creative Lead & Art Direction",
   "ownership": "Sole contributor",
   "context": "Prachyam · Documentary campaign",
-  "desc": "Poster, social artwork and trailer work for a Prachyam documentary.",
-  "lead": "I worked on the poster, social artwork and trailer for Prachyam’s Sahebs Who Never Left.",
-  "body": "Sahebs Who Never Left presents Prachyam’s argument about colonial influence and Indian history. My work here covers the film’s poster, social campaign and trailer.",
-  "detail": "I used historical portraits, layered collage and bold typography across the campaign, with red, black and paper textures tying the pieces together.",
+  "desc": "Poster, social campaign and trailer work for Sahebs Who Never Left, the first of Prachyam’s 10 Indic Films.",
+  "lead": "I designed the poster, social campaign and trailer work for Sahebs Who Never Left, the first film in Prachyam’s 10 Indic Films series.",
+  "body": "Sahebs Who Never Left presents Prachyam’s argument about colonial influence on Indian history, ending with Partition. I made its poster, a run of social posts and trailer work, built from historical portraits, collage, stamps and bold type.",
+  "detail": "Red, black and aged-paper textures tie the pieces together, with a round Saheb rubber stamp repeated across them.",
   "contribution": [
-    "Creative direction and visual design for the selected campaign work.",
-    "Composition, typography and motion treatment across the poster, social artwork and trailer."
+    "Creative direction and visual design for the poster, the social campaign and the trailer work.",
+    "Composition, typography and motion treatment across the campaign."
   ],
   "assets": [
     "original-sahebs-01",
@@ -55,6 +55,55 @@
     }
   ],
   "order": 19,
-  "summary": "I worked on the poster, social artwork and trailer for Prachyam’s Sahebs Who Never Left.",
-  "metaDescription": "Poster, social campaign artwork and trailer for Sahebs Who Never Left, Prachyam’s film about colonial influence on Indian history."
+  "summary": "I designed the poster, social campaign and trailer work for Sahebs Who Never Left, the first film in Prachyam’s 10 Indic Films series.",
+  "metaDescription": "Poster, social campaign and trailer work by Shubham Shinde for Sahebs Who Never Left, Prachyam’s film on colonial influence and Partition.",
+  "page": {
+    "brief": [
+      "Sahebs Who Never Left is the first film in Prachyam’s 10 Indic Films series. It links the idea of ideological subversion to Indian history, through the East India Company and the freedom movement, and ends with Partition in 1947.",
+      "My part was the campaign around the film: the poster, the social posts and the trailer work. Each piece takes one figure or one event and states the film’s claim about it."
+    ],
+    "did": [
+      "The poster sets an engraved portrait in deep red, with the title in tall white capitals and the release line, 14 November 2022 on YouTube, at the top.",
+      "The social posts borrow from printed ephemera. Partition of India appears as an orange ticket stamped Divide and Rule. Another post arranges 1947 photographs in a grid like a newspaper page, and a third is the front page of an invented paper, The Sahebs Times. The Churchill post covers a pencil portrait with red painted words, and the Nehru post tears a photograph open to show a Union Jack beneath, under the hashtag #MeetTheSahebs.",
+      "A round Saheb rubber stamp recurs on most pieces, and aged paper, red and black keep the series consistent. The trailer work carries the same engraved, monochrome look into motion."
+    ],
+    "outcome": [
+      "[Watch Sahebs Who Never Left on YouTube](https://www.youtube.com/watch?v=N3E534MpkHU), or on the platform through the link above.",
+      "The same collage and print language appears in the [Prachyam brochure](/project/brochure/), which has a spread on the 10 Indic Films series."
+    ],
+    "qa": [
+      {
+        "q": "What did Shubham Shinde do for Sahebs Who Never Left?",
+        "a": "I designed the film’s poster and social campaign and worked on its trailer, handling composition, typography and the visual treatment across the pieces."
+      },
+      {
+        "q": "How do you design a social campaign for a documentary?",
+        "a": "Give every post one subject and one format people recognise. Here each post is a single figure or event, set as a ticket, a newspaper page or a torn photograph, and the recurring Saheb stamp tells the viewer which film it belongs to."
+      }
+    ],
+    "related": [
+      {
+        "href": "/project/brochure/",
+        "label": "Prachyam — Brochure",
+        "note": "The same collage and print language"
+      },
+      {
+        "href": "/project/indentured/",
+        "label": "Chained Souls: Girmitiya",
+        "note": "Another film on colonial history"
+      },
+      {
+        "href": "/project/ikea/",
+        "label": "Invisible Hand — IKEA",
+        "note": "An independent advertising concept"
+      }
+    ],
+    "reading": [
+      {
+        "href": "https://en.wikipedia.org/wiki/Partition_of_India",
+        "label": "Partition of India",
+        "source": "Wikipedia"
+      }
+    ]
+  }
 }

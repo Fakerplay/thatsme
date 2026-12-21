@@ -4,10 +4,10 @@
   "type": "Brand & motion",
   "year": "2025–26",
   "role": "Visual Design & Design Direction",
-  "desc": "Event films, campaign visuals and internal showcases for Ecolab.",
-  "lead": "I handled visual design for Ecolab’s films, event screens and internal showcases, including Spark Growth and RELIGHT.",
-  "body": "My work at Ecolab ranged from event screens in Egypt to an internal year-in-review showcase. I handled visual design and design direction for the selected work, adapting the brand’s blue palette, typography and motion to each format.",
-  "detail": "This selection includes Spark Growth, RELIGHT and sales campaign visuals alongside internal communications. The gallery combines original project material with clearly labelled portfolio refreshes.",
+  "desc": "Event films, campaign visuals and internal showcases for Ecolab, held together by Ecolab blue, precise type and structured motion.",
+  "lead": "As Senior Marketing Visual Designer at Ecolab, I handled visual design and design direction for event films, campaign visuals and internal showcases, including Spark Growth and RELIGHT.",
+  "body": "My work at Ecolab ranged from event screens in Egypt to an internal year-in-review showcase in the style of Spotify Wrapped. I kept Ecolab blue, precise typography and structured motion constant, and changed the treatment to suit each format and room.",
+  "detail": "This selection includes Spark Growth, RELIGHT, GBS+ Year in Review and sales campaign visuals. Some frames are refreshed portfolio styleframes and are labelled that way; the original Behance project shows the work as delivered.",
   "assets": [
     "ecolabextra0",
     "ecolabextra1",
@@ -33,19 +33,19 @@
   "color": "#1347ca",
   "category": "Film & motion",
   "contribution": [
-    "Handled visual design and design direction for the work presented.",
-    "Adapted Ecolab’s visual language for event screens, campaign films and internal showcases."
+    "Handled visual design and design direction for the work shown.",
+    "Adapted Ecolab’s visual language to event screens, campaign films and internal showcases."
   ],
   "story": {
     "context": "In-house work · Ecolab",
-    "challenge": "I needed to give event films, sales communications and internal showcases their own character while keeping them recognisably Ecolab.",
-    "ownership": "I was the sole contributor to the work presented, responsible for visual design and design direction. The work spans event screens, campaign films and internal showcases.",
+    "challenge": "Give event films, sales communications and internal showcases their own character while keeping every one recognisably Ecolab.",
+    "ownership": "I worked in-house as Senior Marketing Visual Designer and was the only designer on the work shown, responsible for its visual design and design direction.",
     "decisions": [
-      "I used Ecolab blue and consistent typography to connect pieces with very different themes.",
-      "I used motion to structure information and give key messages emphasis across the films.",
-      "I adapted each visual treatment to its setting, from event screens to an internal year-in-review showcase."
+      "Keep Ecolab blue and consistent typography fixed, so pieces with very different themes still connect.",
+      "Use motion to structure information and give the key message emphasis.",
+      "Change the treatment for each setting, from event screens to an internal year-in-review."
     ],
-    "result": "I created a selection of films, campaign visuals and event-screen work, including Spark Growth and RELIGHT, during my time at Ecolab.",
+    "result": "The work was recognised by stakeholders, with increased engagement with the Creative Team.",
     "evidence": "ecolabextra0"
   },
   "context": "In-house work · Senior Marketing Visual Designer at Ecolab",
@@ -57,5 +57,49 @@
     }
   ],
   "order": 2,
-  "summary": "I handled visual design for Ecolab’s films, event screens and internal showcases, including Spark Growth and RELIGHT."
+  "summary": "As Senior Marketing Visual Designer at Ecolab, I designed event films, campaign visuals and internal showcases, including Spark Growth and RELIGHT.",
+  "metaDescription": "Event films, campaign visuals and internal showcases Shubham Shinde designed in-house at Ecolab, including Spark Growth, RELIGHT and GBS+ Year in Review.",
+  "page": {
+    "brief": [
+      "I worked in-house at Ecolab as Senior Marketing Visual Designer in 2025 and 2026. On the work shown here my role was visual design and design direction, and I was the only designer on it.",
+      "The pieces had very different jobs: screens for live events, including events in Egypt, films for sales teams, and an internal year-in-review in the style of Spotify Wrapped. Each one needed its own character, and every one still had to look like Ecolab."
+    ],
+    "did": [
+      "I kept three things fixed: Ecolab blue, precise sans-serif typography, and motion that structures the information instead of decorating it. Everything else changed with the format and the room the piece was going into.",
+      "The title frames on this page are refreshed styleframes I made for the portfolio, and they are labelled that way. Spark Growth sets its title in light-streaked letters with a glowing star between the two words, over a reflective floor. RELIGHT is one word in large white capitals with light breaking through it. GBS+ Year in Review uses angled glass planes on blue, a calmer look for an internal audience.",
+      "Campaign pieces such as Stop Pop Sell and Level Up take a louder route, with comic-book lettering and bold typographic titles, but stay on the same blue.",
+      "Fixing a few things so everything else can flex is step five of my [rebranding checklist](/blog/rebranding-checklist-indian-startups/): decide what must stay recognisable."
+    ],
+    "outcome": [
+      "The work was recognised by stakeholders, with increased engagement with the Creative Team.",
+      "The [original Ecolab video project on Behance](https://www.behance.net/gallery/254027613/Video-Work-for-Ecolab) shows the films as they were delivered."
+    ],
+    "qa": [
+      {
+        "q": "What did Shubham Shinde do at Ecolab?",
+        "a": "I was Senior Marketing Visual Designer at Ecolab in 2025 and 2026. I handled visual design and design direction for event films, sales campaign visuals and internal showcases, including Spark Growth, RELIGHT and GBS+ Year in Review."
+      },
+      {
+        "q": "How do you keep corporate event films on brand when each has a different theme?",
+        "a": "Decide the few things that never change, at Ecolab the brand blue, the typography and the way motion structures information, and let the rest change with the event. The films then feel related without looking the same."
+      }
+    ],
+    "related": [
+      {
+        "href": "/project/benchmark-report/",
+        "label": "B2B Commerce Benchmark Report",
+        "note": "In-house work with one visual system across formats"
+      },
+      {
+        "href": "/project/solaris/",
+        "label": "Solaris",
+        "note": "An identity built around light"
+      },
+      {
+        "href": "/project/bhabha/",
+        "label": "Homi Bhabha",
+        "note": "Title design and motion for a documentary"
+      }
+    ]
+  }
 }

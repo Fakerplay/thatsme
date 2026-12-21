@@ -7,13 +7,13 @@
   "role": "Creative Lead & Art Direction",
   "ownership": "Sole contributor",
   "context": "Prachyam · Gifts of India · Selected motion work",
-  "desc": "Titles, maps and illustrated scenes for a documentary on Wootz steel.",
-  "lead": "I created titles, maps and historical motion sequences for Prachyam’s Wootz Steel documentary.",
-  "body": "Wootz Steel is a short documentary in Prachyam’s Gifts of India collection, exploring the history and craft of steelmaking. I led the creative direction and visual design of the selected motion work shown here.",
-  "detail": "My work spans the title treatment, geographic sequences and illustrated historical environments, with composition, typography and motion treatment across these pieces.",
+  "desc": "An ember-red title, a map of southern India and illustrated history for Prachyam’s Gifts of India film on wootz steel.",
+  "lead": "I created the title, map and historical motion sequences for Wootz Steel, a short documentary in Prachyam’s Gifts of India collection.",
+  "body": "Wootz Steel is a short Prachyam documentary, in Hindi and English, on the history and making of the crucible steel first developed in southern India. I led the creative direction and visual design of the sequences shown here.",
+  "detail": "The work spans the title treatment, a map of southern India, a historical sequence on the Crusades and an illustrated gurukul.",
   "contribution": [
     "Led creative direction and hands-on visual design for the selected sequences.",
-    "Developed composition, typography and motion treatments across titles, maps and historical scenes."
+    "Developed composition, typography and motion across the title, the map and the historical scenes."
   ],
   "assets": [
     "original-wootz-01",
@@ -49,6 +49,55 @@
     }
   ],
   "order": 18,
-  "summary": "I created titles, maps and historical motion sequences for Prachyam’s Wootz Steel documentary.",
-  "metaDescription": "Titles, maps and historical motion sequences for Wootz Steel, a short documentary in Prachyam’s Gifts of India collection."
+  "summary": "I created the title, map and historical sequences for Wootz Steel, a Prachyam documentary on the crucible steel first made in southern India.",
+  "metaDescription": "Title design, a map and illustrated history by Shubham Shinde for Wootz Steel, a Gifts of India documentary by Prachyam on India’s crucible steel.",
+  "page": {
+    "brief": [
+      "Wootz Steel is part of Gifts of India, Prachyam’s collection of short documentaries on Indian heritage. It tells the story of wootz, a high-carbon crucible steel developed in southern India in the mid-first millennium BC, traded west and later linked to Damascus blades.",
+      "In a short running time the film covers how the steel was made, what made it prized and centuries of history. The sequences had to explain a place and a period quickly and still feel like a film about craft."
+    ],
+    "did": [
+      "The title sets Gifts of India and Wootz Steel in glowing red letters on black, like metal still hot from the furnace. Heat is what the subject is known for, so the type is built around it.",
+      "The map is quiet on purpose: a grey, paper-like map of the Indian Ocean region with a cluster of short white marks over southern India, where wootz was made. With almost no colour on screen, the eye goes straight to the marks.",
+      "The two historical scenes are opposites. The Crusades sequence shows a ruler on a throne among his courtiers, darkly lit, with fine horizontal scan lines over the image. The illustrated gurukul is bright and painted: a teacher and students under a large tree beside a river and waterfalls."
+    ],
+    "outcome": [
+      "The sequences are part of the film, which streams on Prachyam.",
+      "The [official Wootz Steel trailer](https://www.youtube.com/watch?v=Ybcb_NhV-I4) is on YouTube.",
+      "For another film about Indian knowledge, see the sequences I made for [Gauri Mahulikar on Sanskrit](/project/sanskrit/)."
+    ],
+    "qa": [
+      {
+        "q": "What did Shubham Shinde make for Wootz Steel?",
+        "a": "I led creative direction and visual design for the sequences on this page and was the only designer on them: the title, the map of southern India, the Crusades sequence and the illustrated gurukul."
+      },
+      {
+        "q": "What is wootz steel?",
+        "a": "Wootz is a crucible steel with a high carbon content and banded patterns, developed in southern India in the mid-first millennium BC and exported widely. Trade carried it to the Middle East, where it fed the making of Damascus steel."
+      },
+      {
+        "q": "How do you design a title for a short documentary?",
+        "a": "Find the one quality the subject is known for and build the type around it. For wootz that was heat, so the title letters glow red on black like metal from a furnace."
+      }
+    ],
+    "related": [
+      {
+        "href": "/project/sanskrit/",
+        "label": "Gauri Mahulikar on Sanskrit",
+        "note": "Script, typography and maps for an Indiclass"
+      },
+      {
+        "href": "/project/angre/",
+        "label": "Kanhoji Angre",
+        "note": "Another animated map, for a naval history"
+      }
+    ],
+    "reading": [
+      {
+        "href": "https://en.wikipedia.org/wiki/Wootz_steel",
+        "label": "Wootz steel",
+        "source": "Wikipedia"
+      }
+    ]
+  }
 }

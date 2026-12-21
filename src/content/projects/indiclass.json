@@ -4,10 +4,10 @@
   "type": "Film & motion",
   "year": "2023",
   "role": "Creative Lead & Art Direction · Prachyam",
-  "desc": "I designed an opening identity for Prachyam’s Indiclass series.",
-  "lead": "I developed the opening identity and motion-design styleframes for Prachyam’s Indiclass series.",
-  "body": "I explored logo directions and developed the title treatment for Indiclass, Prachyam’s series on Indian culture and knowledge. The styleframes bring together cultural imagery and light as a symbol of learning.",
-  "detail": "My work spans logo exploration, the final title design, styleframes and motion direction for the series opening.",
+  "desc": "Logo directions, a title treatment and lit styleframes for the opening of Prachyam’s Indiclass series.",
+  "lead": "I designed the opening identity for Indiclass, Prachyam’s series on Indian culture and knowledge: logo directions, the title treatment, styleframes and motion direction.",
+  "body": "Indiclass is Prachyam’s series on Indian culture and knowledge. I explored logo directions, designed the final title and made styleframes that use Indian art, cultural imagery and light as a symbol of learning.",
+  "detail": "The styleframes place bronze-toned sculpture, manuscripts and teaching scenes on a black ground, picked out by warm light, and end on an illuminated Prachyam mark.",
   "assets": [
     "indiclassframe3",
     "indiclassframe4",
@@ -23,7 +23,7 @@
   "contribution": [
     "Led the visual direction, from logo exploration to the final title treatment.",
     "Created styleframes using Indian art, cultural imagery and light as a symbol of knowledge.",
-    "Developed the motion direction for the opening identity."
+    "Set the motion direction for the opening identity."
   ],
   "context": "Prachyam · Series opening identity",
   "ownership": "Sole contributor",
@@ -38,6 +38,64 @@
     }
   ],
   "order": 11,
-  "summary": "I developed the opening identity and motion-design styleframes for Prachyam’s Indiclass series.",
-  "metaDescription": "Logo directions, title treatment and motion styleframes for Indiclass, Prachyam’s series on Indian culture and knowledge."
+  "summary": "I designed the opening identity for Indiclass, Prachyam’s series on Indian culture and knowledge, from logo directions to motion styleframes.",
+  "metaDescription": "Shubham Shinde’s opening identity for Indiclass, Prachyam’s series on Indian culture and knowledge: logo directions, title design and styleframes.",
+  "page": {
+    "brief": [
+      "Indiclass is Prachyam’s series on Indian culture and knowledge, with classes such as Gauri Mahulikar on Sanskrit, Indian Mathematics and Shefali Vaidya Teaches Sarees. In 2023 the series needed an opening identity: a title and an opening sequence that introduce it.",
+      "The idea I worked from was light as a symbol of learning. Every decision in the opening comes back to it."
+    ],
+    "did": [
+      "I started with a set of logo directions and narrowed them to the final title treatment. The full exploration is on Behance, linked above.",
+      "The styleframes put Indian art on a black ground. Bronze-toned figures, Saraswati with her veena, a dancing Nataraja, a teacher with a student, a temple, sit among manuscripts and lines of Devanagari verse, each picked out by warm light. A faint map with river names, including the Narmada, runs behind them.",
+      "The last styleframe is the illuminated Prachyam mark: the logo drawn in glowing red-orange light, as if the light in the earlier frames has gathered into it. From these frames I set the motion direction for the full opening."
+    ],
+    "outcome": [
+      "The styleframes and motion direction defined the opening for the series.",
+      "I also made motion sequences inside one of the classes, [Gauri Mahulikar on Sanskrit](/project/sanskrit/), from carved Brahmi script to a language-family tree."
+    ],
+    "qa": [
+      {
+        "q": "What did Shubham Shinde design for Prachyam Indiclass?",
+        "a": "I designed the opening identity for the series: logo explorations, the final title treatment, the styleframes and the motion direction. I was the only designer on this work."
+      },
+      {
+        "q": "How do you design an opening identity for an educational series?",
+        "a": "Start from one idea the whole series can share and make every frame carry it. For Indiclass the idea was light as a symbol of learning, so each styleframe is built around light falling on Indian art, and the sequence ends on the logo lit the same way."
+      },
+      {
+        "q": "Does the same process work for a SaaS or fintech brand film?",
+        "a": "Yes. A product launch film or a brand opener goes through the same steps: logo or title exploration, styleframes, then motion direction. The [services page](/services/) explains how I take on brand and motion projects."
+      }
+    ],
+    "related": [
+      {
+        "href": "/project/sanskrit/",
+        "label": "Gauri Mahulikar on Sanskrit",
+        "note": "Motion sequences inside one of the classes"
+      },
+      {
+        "href": "/project/brochure/",
+        "label": "Prachyam — Brochure",
+        "note": "The same brand in print"
+      },
+      {
+        "href": "/project/cultural-motion/",
+        "label": "Other highlights from Prachyam",
+        "note": "More scenes of Indian art and practice"
+      }
+    ],
+    "reading": [
+      {
+        "href": "https://prachyam.com/indiclass/gauri-mahulikar-on-sanskrit",
+        "label": "Gauri Mahulikar On Sanskrit, an Indiclass",
+        "source": "Prachyam"
+      },
+      {
+        "href": "https://en.wikipedia.org/wiki/Nataraja",
+        "label": "Nataraja",
+        "source": "Wikipedia"
+      }
+    ]
+  }
 }

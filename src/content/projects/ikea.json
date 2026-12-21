@@ -4,10 +4,10 @@
   "type": "Advertising",
   "year": "2025",
   "role": "Visual storytelling",
-  "desc": "An independent campaign concept about human craft in the age of AI.",
-  "lead": "I explored human craft in an independent IKEA campaign concept, using hands, shadows and close-up workshop imagery.",
-  "body": "I put the maker’s hands at the centre of the campaign, drawing attention to the care behind everyday objects. This was an independent concept, not commissioned by IKEA.",
-  "detail": "Dramatic light and close-up craft imagery carry the idea through posters and film. Blue-and-yellow illustrations translate gestures such as measuring, sanding and assembling into a supporting graphic system.",
+  "desc": "Independent campaign concept about human craft in the age of AI: hand-led posters, blue-and-yellow illustrations and social. Not commissioned by IKEA.",
+  "lead": "Invisible Hand is my independent campaign concept for IKEA about human craft in the age of AI. IKEA did not commission it.",
+  "body": "I put the maker’s hands at the centre of the campaign, to draw attention to the care behind everyday objects. This was an independent concept, not commissioned by IKEA.",
+  "detail": "Hard, low light and close-up workshop imagery carry the idea through a key poster, a poster series and social posts. Blue-and-yellow illustrations turn gestures such as measuring, sanding and assembling into a supporting graphic system.",
   "assets": [
     "ikea",
     "ikeaextra0",
@@ -27,8 +27,8 @@
   "color": "#7e3815",
   "category": "Advertising & social",
   "contribution": [
-    "Developed the campaign idea and visual direction.",
-    "Created poster concepts, a supporting illustration system and social applications."
+    "Developed the campaign idea and the visual direction.",
+    "Designed the key poster, a poster series, a supporting illustration system and a social application."
   ],
   "context": "Independent concept campaign · not commissioned by IKEA",
   "ownership": "Sole contributor",
@@ -39,5 +39,49 @@
     }
   ],
   "order": 5,
-  "summary": "I explored human craft in an independent IKEA campaign concept, using hands, shadows and close-up workshop imagery."
+  "summary": "Invisible Hand is my independent IKEA campaign concept about human craft in the age of AI, told through hands, shadows and workshop light.",
+  "metaDescription": "Invisible Hand, an independent IKEA campaign concept by Shubham Shinde about human craft in the age of AI: posters, illustrations and social. Not commissioned.",
+  "page": {
+    "brief": [
+      "Invisible Hand is an independent concept. IKEA did not commission it and was not involved. I set the brief myself: a campaign that celebrates the role of human touch in modern craftsmanship, at a time when AI and automation increasingly shape how things are designed and made.",
+      "The goal I wrote down was to make the invisible visible: the small marks, textures and refinements that only a maker’s hand leaves behind. I gave it one week, covering creative direction, visual design and campaign strategy."
+    ],
+    "did": [
+      "The key visual is a poster in a workshop window. Two hands, drawn in black and white, hold a small table together with red threads, like a puppeteer’s strings, above the words “Invisible Hand” in tall condensed capitals.",
+      "A series of four portrait posters carries the idea. Each pairs one sentence with one photograph in hard, low light: “Behind every smart design is a smarter hand.” “Machines make furniture. People make home.” “Technology can make it perfect. Humans make it yours.” The IKEA logo sits small at the foot of each.",
+      "Alongside the photography I drew eight illustrations in blue and yellow, each showing a hand at work: gluing, measuring with a spirit level, drilling, sanding, arranging flowers, carrying a box. They give the campaign a lighter register next to the dark posters.",
+      "Close-up photographs of carving, planing and pottery tie the illustrations back to real craft, and a phone mockup shows the key visual running as a social post."
+    ],
+    "outcome": [
+      "The idea matters to me because AI tools are part of my own workflow, as I describe in [the PinDrop note](/blog/pindrop-pinterest-references-for-ai-video/). The part people value is still what a person decided.",
+      "For campaign work I did for a real brand, in-house, see [my work at Ecolab](/project/ecolab/)."
+    ],
+    "qa": [
+      {
+        "q": "Did IKEA commission Invisible Hand?",
+        "a": "No. Invisible Hand is an independent campaign concept by Shubham Shinde. IKEA did not commission it and was not involved."
+      },
+      {
+        "q": "What does a campaign concept include?",
+        "a": "A key visual, a line that can repeat across a series, a supporting graphic system and examples in the channels it would run in. Invisible Hand has a key poster, four portrait posters, eight illustrations and a social mockup."
+      }
+    ],
+    "related": [
+      {
+        "href": "/project/sahebs/",
+        "label": "Sahebs Who Never Left",
+        "note": "A poster and social campaign for a film"
+      },
+      {
+        "href": "/project/phyllo/",
+        "label": "Phyllo",
+        "note": "Social graphics for B2B products"
+      },
+      {
+        "href": "/project/vibe/",
+        "label": "The Vibe Collective",
+        "note": "Another self-initiated concept"
+      }
+    ]
+  }
 }

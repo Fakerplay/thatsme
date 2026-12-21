@@ -5,10 +5,10 @@
   "category": "Web & digital",
   "year": "",
   "role": "Research, visual design & website design",
-  "desc": "A landing page and product visuals for WizCommerce’s AI-first CRM.",
-  "lead": "I designed WizCRM’s landing page and product visuals, connecting its CRM and AI features to everyday sales tasks.",
-  "body": "I designed the WizCRM landing page and supporting product visuals at WizCommerce. The page connects account information, AI assistance and everyday sales tasks.",
-  "detail": "The three-day scope covered research, visual direction, page design and supporting visuals while the product interface was still evolving.",
+  "desc": "Landing page and product visuals for WizCRM, WizCommerce’s AI-first CRM for distributors, designed in a three-day scope.",
+  "lead": "I designed the landing page and product visuals for WizCRM, WizCommerce’s AI-first CRM for distributors and wholesalers.",
+  "body": "WizCRM connects account information, AI assistance and everyday sales tasks. I researched the product and designed the page and its visuals in three days, while the product interface was still changing.",
+  "detail": "A lavender palette, serif headlines and soft product cards carry the page. The visuals show real tasks: reviewing an account, creating a follow-up, managing a quote and tracking a deal.",
   "assets": [
     "original-crm-features",
     "original-crm-home-copilot",
@@ -41,20 +41,20 @@
   ],
   "color": "#9871cb",
   "story": {
-    "challenge": "Explain WizCRM’s core capabilities and AI features in one connected landing page, with three days for research, design and supporting visuals while the interface was still evolving.",
+    "challenge": "Explain WizCRM’s core capabilities and AI features in one connected landing page, with three days for research, design and visuals, while the interface was still changing.",
     "decisions": [
-      "Lead with the product. A focused hero, editorial typography and a consistent lavender palette connect the page.",
-      "Build illustrations around everyday tasks: reviewing accounts, creating follow-ups, managing quotes and tracking deals.",
-      "Show what AI helps someone do, using specific moments such as prioritising opportunities and creating tasks."
+      "Lead with the product: a focused hero, serif headlines and one lavender palette across the page.",
+      "Draw the product as simplified cards built around everyday tasks: accounts, follow-ups, quotes and deals.",
+      "Show what the AI does in specific moments, such as surfacing opportunities and answering a question about at-risk accounts."
     ],
-    "result": "The finished showcase brings together the landing page, device mockups, feature illustrations and motion studies."
+    "result": "The landing page brought in 60 new leads from September to November."
   },
   "context": "WizCommerce · CRM landing page · Three-day design scope",
   "ownership": "",
   "contribution": [
-    "Researched the product and shaped the landing page’s visual direction.",
-    "Designed the page and supporting illustrations around accounts, follow-ups, quotes and deals.",
-    "Created motion studies to show product features and interactions."
+    "Researched the product and set the landing page’s visual direction.",
+    "Designed the page and its product visuals around accounts, follow-ups, quotes and deals.",
+    "Made motion studies that show the product’s features and AI moments at work."
   ],
   "externalLinks": [
     {
@@ -63,5 +63,49 @@
     }
   ],
   "order": 1,
-  "summary": "I designed WizCRM’s landing page and product visuals, connecting its CRM and AI features to everyday sales tasks."
+  "summary": "I designed the WizCRM landing page and product visuals at WizCommerce. The page brought in 60 new leads from September to November.",
+  "metaDescription": "Shubham Shinde designed the landing page and product visuals for WizCRM, an AI-first CRM for distributors, in a three-day scope at WizCommerce.",
+  "page": {
+    "brief": [
+      "WizCRM is WizCommerce’s AI-first CRM for distributors and wholesalers. It brings accounts, contacts, deals, quotes, tasks and reports into one place, with an AI copilot that answers questions such as “Which accounts are at risk this month?”",
+      "The landing page had to explain all of that in one connected story. I had three days for research, visual direction, page design and the supporting visuals, and the product interface was still changing while I worked. I designed it in-house."
+    ],
+    "did": [
+      "I led with the product. The hero pairs a serif headline, “The AI-First CRM For Distributors, That Turns Account Intelligence Into Sales Action”, with a full product screen on a lavender gradient. That palette runs through every section, so a long page reads as one piece.",
+      "Because the interface was still moving, I drew the product as simplified cards instead of screenshots: a deals pipeline, an account summary, a day’s meetings, a revenue chart. Each card shows one everyday task, so a sales lead can see their own day in it.",
+      "For the AI features I chose specific moments over general claims. One visual shows WizCRM surfacing “2 opportunities worth your time today”; another shows the copilot answering a question about at-risk accounts. I animated several of these as short motion studies for the page.",
+      "Further down, the page explains where WizCRM fits with WizOrder, WizShop and Ella, compares it with a generic CRM in a two-column table, and shows the ERP systems it connects to."
+    ],
+    "outcome": [
+      "The landing page brought in 60 new leads from September to November. You can [see the live WizCRM page](https://wizcommerce.com/product/ai-crm-for-distributors-and-wholesalers/).",
+      "Most of that work was deciding what the page says and in what order, not which platform it runs on, the distinction I draw in [Webflow vs WordPress for a small-business website](/blog/webflow-vs-wordpress-small-business-india/)."
+    ],
+    "qa": [
+      {
+        "q": "What did Shubham Shinde do for WizCRM?",
+        "a": "I researched the product, set the visual direction and designed the WizCRM landing page, its product visuals and motion studies, in a three-day scope at WizCommerce. The page brought in 60 new leads from September to November."
+      },
+      {
+        "q": "How do you design a SaaS landing page while the product UI is still changing?",
+        "a": "I draw the product as simplified cards built around tasks instead of using screenshots that will go out of date. Each card shows one job a user does, and the AI features are shown as specific moments rather than claims."
+      }
+    ],
+    "related": [
+      {
+        "href": "/project/benchmark-report/",
+        "label": "B2B Commerce Benchmark Report",
+        "note": "Report and landing page, also for WizCommerce"
+      },
+      {
+        "href": "/project/daulat/",
+        "label": "Daulat",
+        "note": "A website built around one route to a consultation"
+      },
+      {
+        "href": "/project/solace/",
+        "label": "Solace AI",
+        "note": "Identity and website for an AI product concept"
+      }
+    ]
+  }
 }

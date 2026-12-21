@@ -4,10 +4,10 @@
   "type": "Film & motion",
   "year": "2024",
   "role": "Creative Lead & Art Direction · Prachyam",
-  "desc": "Visual treatment, animated panels and custom maps for Prachyam.",
-  "lead": "I led the visual treatment and motion design for Prachyam’s film on Lachit Borphukan, working within a twelve-day schedule.",
-  "body": "Prachyam’s film follows Lachit Borphukan, an Ahom commander associated with the Battle of Saraighat. My work covered the visual treatment and motion design for its panels.",
-  "detail": "I used Midjourney and Photoshop’s generative fill for most panels, and designed the maps myself. The project ran for twelve days.",
+  "desc": "AI-assisted panels, hand-made maps and motion for Prachyam’s film on Lachit Borphukan and the Battle of Saraighat.",
+  "lead": "I led the visual treatment and motion design for Prachyam’s film on Lachit Borphukan, the Ahom commander at the Battle of Saraighat, in twelve days.",
+  "body": "Prachyam’s film tells the story of Lachit Borphukan and the Ahom victory over a Mughal fleet at Saraighat, on the Brahmaputra, in 1671. I built most of its panels with Midjourney and Photoshop’s generative fill, designed the maps myself and animated the result.",
+  "detail": "The panels cover the Ahom fleet in rain, war councils, the court, a palace interior and a battlefield at sunset. A red map of Assam with the Brahmaputra in teal marks Itakhuli, Guwahati, Jorhat and Garhgaon so the geography is easy to follow.",
   "assets": [
     "original-lachit-01",
     "original-lachit-02",
@@ -22,14 +22,14 @@
     "lachit6"
   ],
   "captions": [
-    "Opening sequence",
+    "Lachit Borphukan — opening sequence",
     "Ahom fleet — cinematic sequence",
     "Itakhuli — animated map",
     "Council — cinematic sequence",
     "Lachit — character sequence",
     "Leadership — motion artwork",
-    "Court scene",
-    "Character frame",
+    "Court scene — Lachit Borphukan film",
+    "Character frame — Lachit Borphukan film",
     "Council scene",
     "Battlefield at sunset",
     "Palace interior"
@@ -38,18 +38,18 @@
   "category": "Film & motion",
   "contribution": [
     "Led the visual treatment and motion design for the panels.",
-    "Created AI-assisted imagery and custom map panels."
+    "Created AI-assisted imagery with Midjourney and Photoshop’s generative fill, and designed the map panels by hand."
   ],
   "story": {
     "context": "Film production · Prachyam",
-    "challenge": "Prachyam’s film follows Lachit Borphukan, the Ahom commander associated with the Battle of Saraighat. I had twelve days to develop the visual treatment and motion design for my part of the film.",
-    "ownership": "As Creative Lead and Art Director at Prachyam, I owned the visual treatment and execution as the sole contributor, including compositing and custom maps.",
+    "challenge": "Prachyam’s film follows Lachit Borphukan, the Ahom commander who defeated a Mughal fleet at the Battle of Saraighat in 1671. I had twelve days to develop the visual treatment and motion design for my part of the film.",
+    "ownership": "As Creative Lead and Art Director at Prachyam, I was the only designer on this work: the visual treatment, the compositing, the custom maps and the animation.",
     "decisions": [
-      "Use Midjourney and Photoshop’s generative fill to create most panels.",
-      "I designed custom map panels to make the geography easier to follow.",
-      "Carry the visual treatment through each panel’s motion design."
+      "Use Midjourney and Photoshop’s generative fill to create most panels, then composite and animate them.",
+      "Design the map panels by hand so the geography of Assam is easy to follow.",
+      "Carry one visual treatment through every panel’s motion."
     ],
-    "result": "The completed work is documented in my film showreel and selected frames.",
+    "result": "The finished panels and maps are part of the film, and the selected frames are documented in my film showreel.",
     "evidence": "lachit0"
   },
   "context": "Historical film · Prachyam OTT",
@@ -79,5 +79,60 @@
     }
   ],
   "order": 8,
-  "summary": "I led the visual treatment and motion design for Prachyam’s film on Lachit Borphukan, working within a twelve-day schedule."
+  "summary": "I led the visual treatment and motion design for Prachyam’s film on Lachit Borphukan, with AI-assisted panels and hand-made maps, in twelve days.",
+  "metaDescription": "AI-assisted panels, hand-made maps and motion by Shubham Shinde for Prachyam’s film on Lachit Borphukan and the 1671 Battle of Saraighat.",
+  "page": {
+    "brief": [
+      "Lachit Borphukan was the Ahom commander who defeated a Mughal fleet at the Battle of Saraighat, fought on the Brahmaputra near present-day Guwahati in 1671. Prachyam’s 2024 film tells his story through palaces, war councils, river battles and the geography of Assam.",
+      "I had twelve days to develop the visual treatment and motion design for my part of the film. A schedule that short decided the method before the first panel was made."
+    ],
+    "did": [
+      "I built most of the panels with Midjourney and Photoshop’s generative fill, then composited and animated them. The court and battlefield scenes stay warm: gold interiors, red banners, a commander against a low orange sun. The river scenes switch to grey rain and dark water, a different world from the council room.",
+      "I designed the maps by hand, because that is where accuracy matters most. Assam is drawn in deep red, the Brahmaputra runs through it as a bright teal line, and the places the story needs, Itakhuli, Guwahati, Jorhat and Garhgaon, are marked as small gold points. A viewer who has never seen the region can follow where the campaign moves.",
+      "The opening sets a year, 1658, in large type over a palace at dusk, so the film starts in a place and a time."
+    ],
+    "outcome": [
+      "The panels and maps are part of the finished film on Prachyam, and my film showreel on Behance, linked above, collects the selected frames.",
+      "You can also watch [Prachyam’s Lachit Borphukan video on YouTube](https://www.youtube.com/watch?v=yaOM2Q5qhHY)."
+    ],
+    "qa": [
+      {
+        "q": "What did Shubham Shinde do on the Lachit Borphukan film?",
+        "a": "I led the visual treatment and motion design for my part of the film and was the only designer on it. That covered the AI-assisted panels, the compositing, the hand-made maps and the animation, delivered in twelve days."
+      },
+      {
+        "q": "How do you use AI image tools in a historical film without losing control of the look?",
+        "a": "I treat Midjourney and Photoshop’s generative fill as a source of raw panels, not finished frames. Each panel is composited and held to one palette, and the maps, where accuracy matters most, are designed by hand. I’ve written about how I gather references for AI video in [the PinDrop note](/blog/pindrop-pinterest-references-for-ai-video/)."
+      }
+    ],
+    "related": [
+      {
+        "href": "/project/angre/",
+        "label": "Kanhoji Angre",
+        "note": "Another naval history, with a coastal map and storm scenes"
+      },
+      {
+        "href": "/project/bhabha/",
+        "label": "Homi Bhabha",
+        "note": "Another 2024 film, built from archival material"
+      },
+      {
+        "href": "/project/wootz/",
+        "label": "Wootz Steel",
+        "note": "Maps and illustrated history for a short documentary"
+      }
+    ],
+    "reading": [
+      {
+        "href": "https://en.wikipedia.org/wiki/Lachit_Borphukan",
+        "label": "Lachit Borphukan",
+        "source": "Wikipedia"
+      },
+      {
+        "href": "https://en.wikipedia.org/wiki/Battle_of_Saraighat",
+        "label": "Battle of Saraighat",
+        "source": "Wikipedia"
+      }
+    ]
+  }
 }

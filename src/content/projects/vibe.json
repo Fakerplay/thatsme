@@ -4,10 +4,10 @@
   "type": "Brand identity",
   "year": "2025",
   "role": "Visual identity & branding",
-  "desc": "A lifestyle identity concept across clothing, bags and motion.",
-  "lead": "I created The Vibe Collective as a personal lifestyle-brand concept, exploring logo variations, motion and apparel mockups.",
-  "body": "I explored a flexible identity using bold lettering, peace signs and smileys. The system carries across garments, tote bags and campaign imagery.",
-  "detail": "Logo variations and animation explore how the identity can change between formats. Apparel and bag mockups show the marks at different sizes and on fabric.",
+  "desc": "Personal lifestyle-brand concept: a cobalt orbit wordmark, peace-sign and smiley marks, logo animations, apparel, tote bags and a flag.",
+  "lead": "I created The Vibe Collective as a personal lifestyle-brand concept, with logo variations, logo animations and apparel and bag mockups.",
+  "body": "I built a flexible identity from bold slanted lettering, an orbit swoosh, stars, a peace-sign hand and smileys. The system carries across garments, tote bags, a flag and campaign imagery.",
+  "detail": "The main wordmark sets “The Vibe Collective” in heavy italic capitals inside a sweeping orbit with two four-point stars, mostly in cobalt blue. Smaller marks, like the peace-sign hand on a woven neck label, work where the wordmark is too big.",
   "assets": [
     "vibe0",
     "vibelogos",
@@ -35,8 +35,8 @@
   "color": "#8b4929",
   "category": "Brand identity",
   "contribution": [
-    "Developed the identity, symbols and logo variations.",
-    "Created logo animations and apparel, bag and campaign mockups."
+    "Designed the identity, the symbols and the logo variations.",
+    "Made the logo animations and the apparel, bag and campaign mockups."
   ],
   "context": "Personal concept · lifestyle identity",
   "ownership": "Sole contributor",
@@ -47,5 +47,49 @@
     }
   ],
   "order": 6,
-  "summary": "I created The Vibe Collective as a personal lifestyle-brand concept, exploring logo variations, motion and apparel mockups."
+  "summary": "The Vibe Collective is my personal lifestyle-brand concept. I designed an orbit wordmark, a set of smaller marks, logo animations and apparel mockups.",
+  "metaDescription": "The Vibe Collective, a lifestyle-brand concept by Shubham Shinde: a cobalt orbit wordmark, peace-sign marks, logo animation, apparel and tote bags.",
+  "page": {
+    "brief": [
+      "The Vibe Collective is a personal concept, not a client project. I wanted a lifestyle identity flexible enough to move between a T-shirt, a tote bag, a flag and a screen and still be recognised.",
+      "A lifestyle brand is seen on fabric and in motion more than on a letterhead, so I set the brief around those surfaces."
+    ],
+    "did": [
+      "The main wordmark stacks “The Vibe Collective” in heavy, slanted capitals inside a sweeping orbit, with two four-point stars. In cobalt blue on cream or yellow cotton, it has the energy of an old sports or space-age logo.",
+      "Around it I drew a set of smaller marks: a peace-sign hand, smileys and a monogram. They do the jobs the wordmark can’t, such as a woven neck label or a small badge on a striped T-shirt.",
+      "I animated the logo collection, including a globe version, so the identity also works on screen.",
+      "Then I tested it on fabric: a yellow T-shirt caught mid-movement, a black tote with the line “Collective over Everything”, an oversized canvas bag, a yellow flag against a blue sky, and a campaign photograph of a group in tracksuits."
+    ],
+    "outcome": [
+      "The Vibe Collective shows how far a family of logo variations can stretch. I use it as an example in [logo vs brand identity](/blog/logo-vs-brand-identity/): an identity has to stay recognisable when it changes size and surface.",
+      "For the same thinking applied to an architecture studio, see [Studio Vistara](/project/vistara/)."
+    ],
+    "qa": [
+      {
+        "q": "What is The Vibe Collective?",
+        "a": "The Vibe Collective is a personal lifestyle-brand concept by Shubham Shinde. It includes an orbit wordmark, smaller marks such as a peace-sign hand and smileys, logo animations, and mockups on apparel, tote bags and a flag."
+      },
+      {
+        "q": "How do you design a logo that works on clothing?",
+        "a": "Design a family of marks instead of one: a full wordmark for the front of a garment and small marks for labels and badges. Then test each one on fabric, at its real size, before calling it finished."
+      }
+    ],
+    "related": [
+      {
+        "href": "/project/vistara/",
+        "label": "Studio Vistara",
+        "note": "An identity tested on signage, print and web"
+      },
+      {
+        "href": "/project/solaris/",
+        "label": "Solaris",
+        "note": "A self-initiated identity with a strong mark"
+      },
+      {
+        "href": "/project/ikea/",
+        "label": "Invisible Hand — IKEA",
+        "note": "Another independent concept"
+      }
+    ]
+  }
 }

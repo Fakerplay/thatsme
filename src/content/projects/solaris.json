@@ -4,10 +4,10 @@
   "type": "Brand identity",
   "year": "",
   "role": "Branding & creative direction",
-  "desc": "A fintech brand concept spanning identity, campaign imagery and communication layouts.",
-  "lead": "I developed a fintech identity concept for Solaris around a sunburst mark, warm colour and imagery inspired by light.",
+  "desc": "Self-initiated fintech identity concept for Solaris: a sunburst mark, Solaris Orange, Tenor Sans with Lato, and light-filled campaign imagery.",
+  "lead": "I developed Solaris, a self-initiated fintech identity concept built around a sunburst mark, warm colour and imagery of light.",
   "body": "For Solaris, I explored the visual language of light: a sunburst symbol, orange landscapes and tactile materials. I carried the identity across social layouts, brand cards, staff passes, an app-icon mockup and a billboard concept.",
-  "detail": "I carried the identity across social layouts, brand cards, staff passes, an app-icon mockup and a billboard concept. The work moves between expressive campaign imagery and simpler white layouts for financial messaging.",
+  "detail": "The palette has three named colours: Solaris Orange, Cognitive Blue and Adaptive Silver. The type pairs Tenor Sans with Lato. The work moves between expressive campaign imagery and plain white layouts for financial messaging.",
   "assets": [
     "solaris0",
     "solaris1",
@@ -43,9 +43,9 @@
   "color": "#e37823",
   "category": "Brand identity",
   "contribution": [
-    "Developed the brand mark, colour direction and typography treatments.",
-    "Created a visual direction built around sunlight, glowing forms and dimensional materials.",
-    "Explored the identity across campaign, print and digital mockups."
+    "Designed the brand mark, the colour system and the type pairing.",
+    "Set a visual direction built around sunlight, glowing forms and dimensional materials.",
+    "Applied the identity to campaign, print and digital mockups, from an app icon to a billboard."
   ],
   "context": "Fintech brand identity concept",
   "ownership": "Sole contributor",
@@ -56,5 +56,49 @@
     }
   ],
   "order": 13,
-  "summary": "I developed a fintech identity concept for Solaris around a sunburst mark, warm colour and imagery inspired by light."
+  "summary": "Solaris is my self-initiated fintech identity concept: a sunburst mark, a warm colour system and imagery of light, applied from an app icon to a billboard.",
+  "metaDescription": "Solaris, a fintech identity concept by Shubham Shinde: sunburst mark, Solaris Orange, Tenor Sans and Lato, across cards, app icon and billboard.",
+  "page": {
+    "brief": [
+      "Solaris is a self-initiated concept, not a client commission. I set myself a fintech brief: an identity for an AI-powered finance platform that feels confident, modern and radiant.",
+      "The identity had to work in two registers. Launch and campaign material could be expressive, but the financial messaging had to stay plain and easy to trust."
+    ],
+    "did": [
+      "The mark is a sunburst: a ring of fine rays around an open centre, somewhere between the sun and an eye. It sits in white on a blurred orange field for the hero, and in orange on white for print. How a mark like this sits inside a wider system is the subject of my note on [logo vs brand identity](/blog/logo-vs-brand-identity/).",
+      "The colour system has three named colours, each with a stated role: Solaris Orange for “powering financial precision”, Cognitive Blue for “intelligence in motion” and Adaptive Silver for “human-tech balance”. The type pairs Tenor Sans for headlines with Lato for text.",
+      "The campaign imagery is built from light: orange dunes under a low sun, a planet rising over a horizon, glowing rings on still water. Brand cards carry the line “Connected by Light”, and the billboard concept reads “Solaris Has Arrived” beside a giant orange planet.",
+      "Then I tested the system where it gets small and practical: a staff identity card, an orange keycap with the sunburst, an app icon on a phone home screen, and white social cards with short lines such as “Finance, Finally Effortless”."
+    ],
+    "outcome": [
+      "Solaris covers the range a fintech identity has to survive, from a billboard down to an app icon. Testing a mark at every size before calling it finished is step nine of my [rebranding checklist](/blog/rebranding-checklist-indian-startups/).",
+      "For finance design that went live, see the [Daulat website](/project/daulat/), designed for a wealth-management firm."
+    ],
+    "qa": [
+      {
+        "q": "Is Solaris a real client?",
+        "a": "No. Solaris is a self-initiated fintech identity concept by Shubham Shinde, made to explore how a finance brand can be built around light. It is not a client commission."
+      },
+      {
+        "q": "What does a fintech brand identity need to include?",
+        "a": "A mark that works from an app icon to a billboard, a small set of named colours, a type pairing, and layouts for plain financial messaging as well as for campaigns. The Solaris concept includes each of these."
+      }
+    ],
+    "related": [
+      {
+        "href": "/project/daulat/",
+        "label": "Daulat",
+        "note": "A live website for a wealth-management firm"
+      },
+      {
+        "href": "/project/solace/",
+        "label": "Solace AI",
+        "note": "Another self-initiated identity and website"
+      },
+      {
+        "href": "/project/vistara/",
+        "label": "Studio Vistara",
+        "note": "A mark carried across signage, print and web"
+      }
+    ]
+  }
 }

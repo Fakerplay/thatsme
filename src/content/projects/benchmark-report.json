@@ -7,10 +7,10 @@
   "role": "Art direction, editorial design, data visualisation & landing page design",
   "context": "WizCommerce · B2B commerce research",
   "ownership": "",
-  "desc": "I designed WizCommerce’s B2B benchmark report and landing page, turning dense industry research into clear layouts, charts and takeaways.",
-  "lead": "I designed WizCommerce’s B2B benchmark report and landing page, turning dense industry research into clear layouts, charts and takeaways.",
-  "body": "A 50-page report on B2B wholesale commerce, supported by a landing page for readers to download it.",
-  "detail": "An orange-and-black visual system connects the report, charts and digital touchpoints.",
+  "desc": "A 50-page B2B commerce benchmark report for WizCommerce, with an orange-and-navy chart system, campaign motion and a download landing page.",
+  "lead": "I designed WizCommerce’s 2026 B2B commerce benchmark report and its landing page, turning eight benchmarks into clear charts and takeaways.",
+  "body": "The report sets out eight benchmarks for wholesale and distribution teams across 50 pages. I designed the editorial system, the charts and the takeaway spreads, then carried the same look into the download landing page and the campaign motion.",
+  "detail": "Each benchmark opens with a monospaced label and closes with a takeaway page. Charts sit on dark navy panels, with orange bars for the comparison that matters and grey, black and cream for the rest.",
   "assets": [
     "benchmark-film",
     "benchmark-framefold",
@@ -54,18 +54,18 @@
     "Web"
   ],
   "contribution": [
-    "Set the art direction and editorial layout system for the report.",
-    "Designed charts, benchmark spreads and takeaway pages to make the findings easier to scan.",
-    "Extended the report’s visual language to its download landing page."
+    "Set the art direction and the editorial layout system for the report.",
+    "Designed the charts, benchmark spreads and takeaway pages so the findings are quick to scan.",
+    "Carried the report’s look into its download landing page, animated posters and a page-fold animation."
   ],
   "story": {
-    "challenge": "Make a research-heavy B2B commerce report easy to navigate, without losing the detail that makes it useful.",
+    "challenge": "Make a research-heavy B2B commerce report easy to navigate without losing the detail that makes a benchmark useful.",
     "decisions": [
-      "Use a consistent grid and strong typography so readers can find the benchmark, evidence and takeaway quickly.",
-      "Give charts and key figures room to breathe, using orange to draw attention to the important comparison.",
-      "Carry the same visual language into the landing page, connecting the report and its digital introduction."
+      "Give every benchmark the same order, an opener, the data and a takeaway, on one grid with strong sans-serif type.",
+      "Write each chart headline as the finding, and use orange only for the comparison that matters.",
+      "Use the same look on the landing page and the campaign, so the report and its promotion read as one piece."
     ],
-    "result": "A 50-page report design and an accompanying landing page, with one visual system across editorial layouts, data visualisation and digital promotion."
+    "result": "The 50-page report and its landing page launched in September, and the report had 150 downloads."
   },
   "externalLinks": [
     {
@@ -78,5 +78,49 @@
     }
   ],
   "order": 0,
-  "summary": "I designed WizCommerce’s B2B benchmark report and landing page, turning dense industry research into clear layouts, charts and takeaways."
+  "summary": "I designed WizCommerce’s 50-page B2B commerce benchmark report and its landing page. The report had 150 downloads after its September launch.",
+  "metaDescription": "Shubham Shinde’s design for WizCommerce’s B2B commerce benchmark report: 50 pages, eight benchmarks, orange charts and a download landing page.",
+  "page": {
+    "brief": [
+      "WizCommerce makes B2B commerce software for wholesalers and distributors. Its 2026 report, “8 Benchmarks Behind the Best Run Wholesalers”, draws on the company’s platform data and a market survey to show how distribution teams sell: digital order capture, rep tool adoption, product content and more.",
+      "The research was dense. A busy sales or operations lead had to find the benchmark, the evidence and the takeaway quickly, with the detail intact. I designed the 50 pages and the download landing page in-house."
+    ],
+    "did": [
+      "I set the art direction and the editorial system. The cover puts the title in white capitals on black, over an orange staircase that climbs to the right. Inside, one grid and strong sans-serif type give every chapter the same order: an opener with a monospaced label such as “Benchmark 01 — Digital Order Capture”, the data, then a takeaway page.",
+      "The charts do most of the work. Each sits on a dark navy panel with the finding as its headline, for example “Products with more images sell more, for reps and the website alike”, and a small “Benchmark to watch” figure beside it. Orange is kept for the comparison that matters; grey, black and cream carry the rest.",
+      "An interview spread from the company’s podcast adds an industry voice between the data, and a closing summary pulls the takeaways together.",
+      "I carried the same orange, black and grid onto the download landing page and into the campaign: animated posters for single benchmarks, a page-fold animation and a report animation. I use short loops in my own work too, as in [the Diwali isometric motion experiment](/experiments/diwali-isometric-motion/)."
+    ],
+    "outcome": [
+      "The report launched in September and had 150 downloads. You can [read the live 2026 benchmark report](https://wizcommerce.com/templates/b2b-ecommerce-benchmark-report-2026/).",
+      "One grid, one accent colour and a takeaway for every section is the approach I would bring to any B2B team publishing research. The [WizCRM landing page](/project/wizcrm/) is the web side of the same in-house work."
+    ],
+    "qa": [
+      {
+        "q": "What did Shubham Shinde design for the WizCommerce benchmark report?",
+        "a": "I set the art direction and designed the 50-page report: the editorial system, the charts, the takeaway spreads, the download landing page and the campaign motion. The report had 150 downloads after its September launch."
+      },
+      {
+        "q": "How do you design a B2B research report that people read?",
+        "a": "Give every section the same order, so readers learn the pattern once. Write each chart headline as the finding, keep one accent colour for the comparison that matters, and end each section with a takeaway a reader can act on."
+      }
+    ],
+    "related": [
+      {
+        "href": "/project/wizcrm/",
+        "label": "WizCRM",
+        "note": "Landing page and product visuals, also for WizCommerce"
+      },
+      {
+        "href": "/project/brochure/",
+        "label": "Prachyam — Brochure",
+        "note": "Editorial design for print"
+      },
+      {
+        "href": "/project/phyllo/",
+        "label": "Phyllo",
+        "note": "Social posts that lead with one number"
+      }
+    ]
+  }
 }

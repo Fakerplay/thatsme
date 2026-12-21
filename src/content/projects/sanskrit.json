@@ -7,13 +7,13 @@
   "role": "Creative Lead & Art Direction",
   "ownership": "Sole contributor",
   "context": "Prachyam · Indiclass · Gauri Mahulikar on Sanskrit",
-  "desc": "Scripts, language maps and illustrated traditions in motion.",
-  "lead": "I created motion sequences for Prachyam’s Gauri Mahulikar on Sanskrit, combining script details, explanatory typography, maps and illustrations.",
-  "body": "I led creative direction and visual design for the selected sequences from Gauri Mahulikar on Sanskrit. The work moves between close studies of script, typographic explanations and illustrated scenes.",
-  "detail": "The selection covers Brahmi script, Shruti and Smruti, language families, and Shiv and Shakti. I developed the composition, typography and motion treatment across these pieces.",
+  "desc": "Carved Brahmi script, Vedic typography and a language-family tree in motion for Prachyam’s Indiclass on Sanskrit.",
+  "lead": "I created motion sequences for Gauri Mahulikar on Sanskrit, a Prachyam Indiclass, with script details, typographic explanations, a language-family tree and illustration.",
+  "body": "Gauri Mahulikar on Sanskrit is a 17-class Indiclass in which Prof. Dr. Gauri Mahulikar explores Indian culture and tradition through Sanskrit. I led creative direction and visual design for the sequences shown here, from carved Brahmi letters to an illustrated Shiv and Shakti.",
+  "detail": "The selection covers Brahmi script, Shruti and Smruti, language families, and Shiv and Shakti. I developed the composition, typography and motion for each.",
   "contribution": [
     "Led creative direction and hands-on visual design for the selected sequences.",
-    "Developed composition, typography and motion treatments for script details, explanations, maps and illustrations."
+    "Developed composition, typography and motion for the script details, the typographic explanations, the language-family tree and the illustrations."
   ],
   "assets": [
     "original-sanskrit-01",
@@ -24,7 +24,7 @@
   "captions": [
     "Brahmi — script detail",
     "Shruti and Smruti — typographic explanation",
-    "Language families — animated map",
+    "Language families — illustrated tree",
     "Shiv and Shakti — illustrated sequence"
   ],
   "color": "#a27745",
@@ -49,5 +49,65 @@
     }
   ],
   "order": 17,
-  "summary": "I created motion sequences for Prachyam’s Gauri Mahulikar on Sanskrit, combining script details, explanatory typography, maps and illustrations."
+  "summary": "I created motion sequences for Prachyam’s Indiclass Gauri Mahulikar on Sanskrit: carved Brahmi script, Vedic typography, a language-family tree and illustration.",
+  "metaDescription": "Motion sequences by Shubham Shinde for Gauri Mahulikar on Sanskrit, a Prachyam Indiclass: Brahmi script, Vedic typography and a language-family tree.",
+  "page": {
+    "brief": [
+      "Gauri Mahulikar on Sanskrit is an Indiclass, part of Prachyam’s series on Indian culture and knowledge. Across 17 classes, Prof. Dr. Gauri Mahulikar explores Indian culture and tradition through the Sanskrit language.",
+      "A class about language is mostly abstract: scripts, categories of text, relationships between languages. The sequences had to turn those ideas into something a viewer can look at while the speaker explains them."
+    ],
+    "did": [
+      "I based the look on old writing surfaces. [Brahmi](https://en.wikipedia.org/wiki/Brahmi_script), the ancient script that Devanagari descends from, appears as letters carved into dark stone, lit from the side so each stroke catches the light.",
+      "For Shruti and Smruti I set the explanation as typography on aged paper. The Devanagari word श्रुति sits in red at the centre with its transliteration and a one-line gloss, All Vedic texts, while the names of the four Vedas fade into the background.",
+      "The language-families sequence is an illustrated tree in black and deep red, its branches labelled European, Germanic and other families, over a chart titled Old World Language Families. Shiv and Shakti closes the selection as a sepia line drawing on textured paper."
+    ],
+    "outcome": [
+      "The sequences are part of the Indiclass, which streams on Prachyam.",
+      "The [official trailer on YouTube](https://www.youtube.com/watch?v=MWc1r3o4NW4) gives a short look at the class.",
+      "I also designed the [opening identity for the Indiclass series](/project/indiclass/), built on light and Indian art as symbols of learning."
+    ],
+    "qa": [
+      {
+        "q": "What did Shubham Shinde do on Gauri Mahulikar on Sanskrit?",
+        "a": "I led creative direction and visual design for the sequences on this page and was the only designer on them: the carved Brahmi script, the Shruti and Smruti typography, the language-family tree and the Shiv and Shakti illustration."
+      },
+      {
+        "q": "How do you animate a lecture about language?",
+        "a": "Give each idea one object a viewer can look at: a carved script, a single word on paper, a tree of languages. The speaker carries the argument, and the motion gives it something to point at."
+      },
+      {
+        "q": "What are Shruti and Smruti?",
+        "a": "In Hindu tradition, Shruti, “that which is heard”, is the most authoritative body of texts, mainly the four Vedas. Smriti, “that which is remembered”, covers later texts usually attributed to an author."
+      }
+    ],
+    "related": [
+      {
+        "href": "/project/indiclass/",
+        "label": "Prachyam Indiclass",
+        "note": "The opening identity for the series"
+      },
+      {
+        "href": "/project/wootz/",
+        "label": "Wootz Steel",
+        "note": "Another film on Indian knowledge, with a gurukul scene"
+      },
+      {
+        "href": "/project/cultural-motion/",
+        "label": "Other highlights from Prachyam",
+        "note": "Illustrated traditions in motion"
+      }
+    ],
+    "reading": [
+      {
+        "href": "https://en.wikipedia.org/wiki/%C5%9Aruti",
+        "label": "Śruti",
+        "source": "Wikipedia"
+      },
+      {
+        "href": "https://prachyam.com/indiclass/gauri-mahulikar-on-sanskrit",
+        "label": "Gauri Mahulikar On Sanskrit",
+        "source": "Prachyam"
+      }
+    ]
+  }
 }

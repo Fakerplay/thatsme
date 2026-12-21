@@ -51,8 +51,8 @@ const tools = [
 ];
 const itemList = { '@type': 'ItemList', '@id': `${new URL('experiments/', origin).href}#tools`, name: 'Interactive tools and experiments by Shubham Shinde', itemListElement: tools.map((tool, index) => ({ '@type': 'ListItem', position: index + 1, name: tool.title, url: new URL(tool.url.replace(/^\//, ''), origin).href })) };
 ---
-<Portfolio page="experiments" route="experiments/" title="Experiments — PinDrop and AI-built studio tools" description="PinDrop gathers Pinterest video references for AI video work. Also Dither Boil and interactive Diwali tools, designed by Shubham Shinde in Bengaluru." structuredData={itemList}>
-  <section class="page-intro"><h1>Experiments</h1><p>Tools I’ve designed and built with AI, and what each one can make.</p></section>
+<Portfolio page="experiments" route="experiments/" title="Experiments: PinDrop and AI-built tools — Studio Shubham" description="PinDrop, Dither Boil and two interactive Diwali pieces: small tools Shubham Shinde designed and built with AI, with notes on how they were made." structuredData={itemList}>
+  <section class="page-intro"><h1>Experiments</h1><p>Small tools I designed and built with code and AI. Each one opens in the browser, and three have a note on how I made them.</p></section>
   {tools.map((t) => (
     <section class="xp-row" aria-labelledby={`row-${t.id}`}>
       <div class="row-heading">
@@ -65,7 +65,7 @@ const itemList = { '@type': 'ItemList', '@id': `${new URL('experiments/', origin
         </div>
         <nav class="case-index-links xp-links" aria-label={`${t.title} links`}>
           <a class="case-index-primary" href={t.url}>{t.cta}</a>
-          {t.story && <a class="case-index-secondary" href={t.story}>Case study</a>}
+          {t.story && <a class="case-index-secondary" href={t.story}>How I built it</a>}
         </nav>
       </div>
       <div class="xp-shots">

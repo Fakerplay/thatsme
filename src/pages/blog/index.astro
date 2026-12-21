@@ -2,17 +2,18 @@
 import Portfolio from '../../layouts/Portfolio.astro';
 import { getCollection } from 'astro:content';
 import { origin } from '../../lib/seo.js';
+import { blogCover } from '../../lib/blog-images.js';
 
 const posts = (await getCollection('blog')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const itemList = { '@type': 'ItemList', '@id': `${new URL('blog/', origin).href}#articles`, name: 'Notes on design and making by Shubham Shinde', itemListElement: posts.map((post, index) => ({ '@type': 'ListItem', position: index + 1, name: post.data.title, url: new URL(`blog/${post.data.slug}/`, origin).href })) };
 ---
-<Portfolio page="blog" route="blog/" title="Notes on Brand Identity & Websites — Shubham Shinde" description="Practical notes on brand identity, website design and art direction from projects by Shubham Shinde, designer in Bengaluru." structuredData={itemList}>
-  <section class="page-intro launch-intro"><p class="eyebrow">Ideas from the work</p><h1>Notes on design<br />and making.</h1><p>Useful answers, drawn from real projects and the decisions behind them.</p></section>
+<Portfolio page="blog" route="blog/" title="Notes on Brand Identity & Websites — Shubham Shinde" description="Practical notes from Shubham Shinde on brand identity, website platforms, rebranding and AI tools, drawn from real projects and the decisions behind them." structuredData={itemList}>
+  <section class="page-intro launch-intro"><p class="eyebrow">Ideas from the work</p><h1>Notes on design and making.</h1><p>Short, practical answers drawn from my projects. For the work itself, see <a class="company-link" href="/work/">selected work</a>.</p></section>
   <section class="launch-list" aria-label="Articles">
     {posts.map((post) => (
-      <article class="launch-list-item">
+      <article class="launch-list-item sr-note-item">
+        <a class="sr-note-cover" href={`/blog/${post.data.slug}/`} tabindex="-1" aria-hidden="true"><img src={blogCover(post.data.slug)} width="480" height="270" alt="" loading="lazy" decoding="async" /></a>
         <div class="launch-list-copy"><p class="launch-kicker">{post.data.category} · {post.data.readTime}</p><h2><a href={`/blog/${post.data.slug}/`}>{post.data.title}</a></h2><p>{post.data.description}</p></div>
-        <a class="launch-read" href={`/blog/${post.data.slug}/`} aria-label={`Read ${post.data.title}`}>Read</a>
       </article>
     ))}
   </section>

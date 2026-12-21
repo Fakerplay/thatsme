@@ -7,13 +7,13 @@
   "role": "Creative Lead & Art Direction",
   "ownership": "Sole contributor",
   "context": "Prachyam · Kanhoji Angre · Selected motion work",
-  "desc": "Character scenes, coastal maps and naval motion design for Prachyam.",
-  "lead": "I worked on art direction and motion design for Prachyam’s film on Kanhoji Angre, with character scenes, coastal maps and naval sequences.",
-  "body": "Prachyam’s film follows Kanhoji Angre and his role in Maratha naval history. This selection brings together my character scenes, coastal maps and naval sequences.",
-  "detail": "My work covered creative direction, visual design and motion treatment across the selected sequences. The accompanying showcase includes Sambhaji Maharaj, Maharani Tarabai and Kanhoji Angre, alongside scenes of the naval fleets.",
+  "desc": "Painted character scenes, a Konkan coast map and storm-lit naval sequences for Prachyam’s film on Kanhoji Angre.",
+  "lead": "I worked on art direction and motion design for Prachyam’s film on Kanhoji Angre, the Maratha admiral, with character scenes, a coastal map and naval sequences.",
+  "body": "Prachyam’s film follows Kanhoji Angre, who commanded the Maratha navy on the Konkan coast from 1689 to 1729. This selection brings together the character scenes, the animated coastal map and the naval sequences I made for it.",
+  "detail": "The showcase includes Sambhaji Maharaj, Maharani Tarabai and Kanhoji Angre, a British captain at a ship’s wheel, a Maratha sailor and fleets in rough weather. I handled creative direction, visual design and motion across them.",
   "contribution": [
-    "Handled creative direction and visual design for the selected work.",
-    "Worked on composition and motion treatment across character, map and naval sequences."
+    "Handled creative direction and visual design for the selected sequences.",
+    "Worked on composition and motion across the character scenes, the Konkan coast map and the naval sequences."
   ],
   "assets": [
     "original-angre-01",
@@ -47,5 +47,54 @@
     }
   ],
   "order": 14,
-  "summary": "I worked on art direction and motion design for Prachyam’s film on Kanhoji Angre, with character scenes, coastal maps and naval sequences."
+  "summary": "I worked on art direction and motion design for Prachyam’s film on Kanhoji Angre, the Maratha admiral: character scenes, a coastal map and naval sequences.",
+  "metaDescription": "Character scenes, an animated Konkan coast map and naval sequences by Shubham Shinde for Prachyam’s film on the Maratha admiral Kanhoji Angre.",
+  "page": {
+    "brief": [
+      "Kanhoji Angre commanded the Maratha navy from the Konkan coast of western India between 1689 and 1729, and held his forts against British, Portuguese and Dutch attacks. Prachyam’s Hindi film, Kanhoji Angre: The Greatest Naval Commander, tells that story.",
+      "My sequences had to make an eighteenth-century conflict at sea easy to follow: the people, the coast and the fighting on the water."
+    ],
+    "did": [
+      "I set the film in painted, storm-lit scenes. Kanhoji Angre stands on a cliff with a saffron flag against a purple sky, and a British captain grips a ship’s wheel in driving rain. Rain, low cloud and dark water recur across the naval scenes.",
+      "The character scenes cover Sambhaji Maharaj, Maharani Tarabai and Kanhoji Angre, and a closing sequence returns to Angre. A Maratha sailor sequence puts the camera on deck under torn red sails, and a wide shot shows damaged ships with green sails in a heavy sea.",
+      "For geography I made an animated map of the Konkan coast. The land is a strong orange-red against a teal sea, clouds drift across it, and towns from Vasai and Mumbai down to Ratnagiri are marked in small white type, so a viewer can see the stretch of coast the Maratha fleet controlled."
+    ],
+    "outcome": [
+      "The sequences are part of the film, which streams on Prachyam. The full showcase of my scenes is on Behance, linked above.",
+      "The coastal map and the storm palette connect this film with [Lachit Borphukan](/project/lachit/), another history film I worked on, where a river battle and hand-made maps carry the story."
+    ],
+    "qa": [
+      {
+        "q": "What did Shubham Shinde make for the Kanhoji Angre film?",
+        "a": "I handled creative direction, visual design and motion for the sequences on this page: the character scenes, the animated Konkan coast map and the naval scenes. I was the only designer on this work."
+      },
+      {
+        "q": "Who was Kanhoji Angre?",
+        "a": "Kanhoji Angre (1669–1729) was the admiral, or Sarkhel, of the Maratha navy, based on the Konkan coast. In 1951 the Indian Navy’s Western Naval Command was named INS Angre in his honour."
+      },
+      {
+        "q": "How do you design a map for a history film?",
+        "a": "Keep only the places the story needs and make land and water read at a glance. Here that meant one strong colour for the coast, a calm sea and a short list of labelled towns."
+      }
+    ],
+    "related": [
+      {
+        "href": "/project/lachit/",
+        "label": "Lachit Borphukan",
+        "note": "A river battle told with panels and hand-made maps"
+      },
+      {
+        "href": "/project/indentured/",
+        "label": "Chained Souls: Girmitiya",
+        "note": "An animated map across an ocean"
+      }
+    ],
+    "reading": [
+      {
+        "href": "https://en.wikipedia.org/wiki/Kanhoji_Angre",
+        "label": "Kanhoji Angre",
+        "source": "Wikipedia"
+      }
+    ]
+  }
 }

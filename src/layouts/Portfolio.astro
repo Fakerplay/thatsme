@@ -24,7 +24,7 @@ const pageShareImages = {
   experiments: 'assets/experiments/diwali-3d-ui.jpg',
 };
 const shareImage = socialImage || pageShareImages[page] || hero;
-const shareAlt = socialImageAlt || (project?project.title+' — selected project visual':'Illustrated introduction to Shubham Shinde, designer and art director');
+const shareAlt = socialImageAlt || (project?project.title+' — selected project visual':'Studio Shubham: brands, websites and launch films by designer Shubham Shinde');
 const pageGraph = structuredData ? [...graph, ...(Array.isArray(structuredData) ? structuredData : [structuredData])] : graph;
 const base = route ? '../'.repeat(route.split('/').filter(Boolean).length) : './';
 const clientData = JSON.stringify({A:data.A,M:{v:mobileMedia.videos,a:mobileMedia.anim,w:webMedia.videos},PROJECTS:PROJECTS.map(({id,title,desc,role,body,ownership,category})=>({id,title,desc,role,body,ownership,category}))}).replace(/</g,'\\u003c');
@@ -42,7 +42,7 @@ const clientData = JSON.stringify({A:data.A,M:{v:mobileMedia.videos,a:mobileMedi
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
   <meta property="og:type" content={(page==='journal'||page==='blog-article') && structuredData ? 'article' : 'website'} />
-  <meta property="og:site_name" content="Shubham Shinde" />
+  <meta property="og:site_name" content="Studio Shubham" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
