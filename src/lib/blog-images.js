@@ -1,5 +1,7 @@
 // Cover image for each note, used for social sharing and for the thumbnails in the Notes list on the homepage.
 const covers = {
+  'wealth-management-website-redesign-checklist': '/assets/notes/advisory-website-checklist.jpg',
+  'daulat-wealth-management-website-design': '/assets/notes/daulat-design-decisions.jpg',
   'three-wishes': '/three-wishes-lilies.jpg',
   'brand-designer-bengaluru-how-to-hire': '/assets/approach-studio.png',
   'logo-vs-brand-identity': '/assets/hero-vistara-poster.jpg',
