@@ -1,4 +1,5 @@
 import { origin } from '../lib/seo.js';
+import { tools } from '../lib/tools.js';
 
 const content = `# Shubham Shinde
 
@@ -34,8 +35,13 @@ Works remotely with teams in the US, Australia and India.
 - How a project starts: a short brief with the context, the audience, what is needed and any dates in view. Deliverables, timeline and fee are agreed in writing before work begins.
 - Fees follow the scope; there are no fixed packages. A free brand or website audit is available as a first step.
 
+## Free tools
+- [Free tools for wealth and advisory firms](${origin}tools/): both run in the browser, with no sign-up to see the score
+${tools.map((tool) => `- [${tool.name}](${origin}${tool.route}): ${tool.summary}`).join('\n')}
+
 ## Writing
 - [Blog](${origin}blog/)
+- [What to fix before redesigning a wealth management website](${origin}blog/wealth-management-website-redesign-checklist/)
 - [What if three wishes were plenty?](${origin}blog/three-wishes/)
 - [How to choose a brand designer in Bengaluru](${origin}blog/brand-designer-bengaluru-how-to-hire/)
 - [Logo vs brand identity](${origin}blog/logo-vs-brand-identity/)

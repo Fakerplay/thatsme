@@ -1,0 +1,103 @@
+---
+// AI Visibility Self-Check and the 25-prompt pack. The rubric, the prompts and the answers are all plain HTML on the page;
+// assets/tools.js adds scoring, the fill-in fields, copy buttons and a log kept in the visitor's own browser.
+import Portfolio from '../../layouts/Portfolio.astro';
+import ToolQuiz from '../../components/ToolQuiz.astro';
+import ToolLead from '../../components/ToolLead.astro';
+import ToolAnswers from '../../components/ToolAnswers.astro';
+import ToolRelated from '../../components/ToolRelated.astro';
+import IdentityFaq from '../../components/IdentityFaq.astro';
+import { origin } from '../../lib/seo.js';
+import { faqSchema } from '../../lib/identity-faq.js';
+import { aiCheck, aiAnswers, aiFaq, promptGroups, promptFields, engines, sources, TOOLS_PUBLISHED, TOOLS_UPDATED } from '../../lib/tools.js';
+
+const route = 'tools/ai-visibility-check/';
+const url = new URL(route, origin).href;
+const person = { '@id': new URL('#person', origin).href };
+const app = { '@type': 'WebApplication', '@id': url + '#tool', name: 'AI Visibility Self-Check', url, applicationCategory: 'BusinessApplication', operatingSystem: 'Any', isAccessibleForFree: true, offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' }, description: 'A free 15-question self-check and 25 copy-paste prompts that show whether AI tools can understand and recommend a wealth management or advisory firm.', author: person, datePublished: TOOLS_PUBLISHED, dateModified: TOOLS_UPDATED };
+let n = 0;
+const groups = promptGroups.map((group) => ({ ...group, prompts: group.prompts.map((text) => ({ text, n: ++n })) }));
+const date = new Date(TOOLS_UPDATED + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+<Portfolio page="tools" route={route} title="AI Visibility Self-Check for Advisory Firms — Shubham Shinde" description="Free AI visibility check for wealth managers and RIAs: 15 questions, a score out of 100, and 25 prompts to test ChatGPT, Gemini, Perplexity and Google AI." socialImage="assets/tools/og-ai-visibility.png" socialImageAlt="Can AI find your firm? A 15-question self-check and 25 prompts for advisory firms, by Studio Shubham" structuredData={[app, faqSchema(url, [...aiAnswers, ...aiFaq])]} published={TOOLS_PUBLISHED} modified={TOOLS_UPDATED}>
+  <div class="tl">
+    <header class="services-intro">
+      <h1>Can AI find your firm?</h1>
+      <p class="services-deck">A free AI visibility self-check for wealth managers, RIAs and advisory firms. Fifteen questions and 25 copy-paste prompts show whether ChatGPT, Gemini, Perplexity and Google AI Overviews can understand your firm and recommend it.</p>
+      <div class="tl-intro-actions"><a class="btn fx-93" href={'/' + route + '#check'}><span class="btn-label">Start the self-check</span></a><a class="tl-ghost" href={'/' + route + '#prompts'}>Go to the 25 prompts</a></div>
+      <p class="tl-byline">By <a href="/about/">Shubham Shinde</a>. Updated <time datetime={TOOLS_UPDATED}>{date}</time>. Free, and no sign-up to see your score.</p>
+    </header>
+
+    <section class="tl-stat" aria-labelledby="tl-stat-title">
+      <p class="tl-stat-figure" aria-hidden="true">84 of 100</p>
+      <div>
+        <h2 id="tl-stat-title">Most top advisory firms never come up.</h2>
+        <p>On 28 October 2026 the PR firm Gregory published a study of 8,389 answers that ChatGPT, Gemini and Google AI Overviews gave to 248 questions about hiring a financial adviser. Of the 100 firms on CNBC’s 2026 Financial Advisor 100 list, 84 were never named. Specialists fared better. Firm websites were cited in 90% of answers, and firms with a clear niche often beat national names on questions about that niche.</p>
+        <p class="tl-sources">Source: <a href={sources.gregory.url} target="_blank" rel="noopener noreferrer">{sources.gregory.label}</a>.</p>
+      </div>
+    </section>
+
+    <section class="tl-section" id="check" aria-labelledby="tl-check-title">
+      <header class="tl-section-head">
+        <h2 id="tl-check-title">The 15-question self-check</h2>
+        <p>Answer for your firm’s public website as it is today. “Yes” scores 2, “Partly” 1 and “No” 0, scaled to 100 across five areas. Your answers stay in this browser.</p>
+      </header>
+      <ToolQuiz id="ai-check" groups={aiCheck.groups} options={aiCheck.options} bands={aiCheck.bands} />
+    </section>
+
+    <section class="tl-section tl-pack" id="prompts" data-pack aria-labelledby="tl-pack-title">
+      <header class="tl-section-head">
+        <h2 id="tl-pack-title">The 25-prompt pack</h2>
+        <p>The check above measures readiness. These prompts measure what actually happens. Fill in your details, copy each prompt into ChatGPT, Gemini, Perplexity and Google, and log who gets named.</p>
+      </header>
+      <ol class="tl-steps">
+        <li><b>Fill in the blanks.</b> For example, “best fee-only advisor for physicians in Austin”. The prompts update as you type.</li>
+        <li><b>Run each prompt in a fresh chat.</b> Signed out if you can, so your own history doesn’t colour the answer.</li>
+        <li><b>Log the result.</b> Tap a tool’s name once if it named your firm, twice if it didn’t. Note who was named instead.</li>
+      </ol>
+      <div class="tl-fill">
+        {promptFields.map((field) => <label class="sr-field"><span>{field.label}</span><input type="text" data-fill={field.key} placeholder={field.placeholder} autocomplete="off" /></label>)}
+      </div>
+      {groups.map((group) => (
+        <section class="tl-prompt-group">
+          <header class="tl-group-head"><h3>{group.name}</h3><p>{group.note}</p></header>
+          <ol class="tl-prompts" start={group.prompts[0].n}>
+            {group.prompts.map((prompt) => (
+              <li class="tl-prompt" data-prompt={prompt.n}>
+                <p class="tl-prompt-text"><span class="tl-num">{prompt.n}.</span> <span data-template={prompt.text}>{prompt.text}</span></p>
+                <div class="tl-prompt-tools">
+                  <button type="button" class="tl-copy" data-copy>Copy</button>
+                  <div class="tl-engines" role="group" aria-label="Log the result for each tool">{engines.map((engine) => <button type="button" class="tl-engine" data-engine={engine} data-state="">{engine}</button>)}</div>
+                  <input type="text" class="tl-named" data-named placeholder="Who was named instead?" aria-label={`Who was named instead for prompt ${prompt.n}`} />
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))}
+      <div class="tl-log">
+        <p>Your firm was named in <b data-named-count>0</b> of <b data-logged-count>0</b> answers logged.</p>
+        <div><button type="button" class="tl-ghost" data-export>Download the log (CSV)</button><button type="button" class="tl-link" data-clear>Clear the log</button></div>
+      </div>
+    </section>
+
+    <ToolLead quiz="ai-check" tool="AI Visibility Self-Check" route={route}
+      heading="Take the pack with you."
+      text="Get the self-check and all 25 prompts as a print-ready PDF, plus a tracking sheet you can share with your team. Tell me where to send my reply and the files are yours straight away."
+      files={[
+        { label: 'AI Visibility Pack (PDF)', note: 'The 15-question check, the 25 prompts and a log sheet.', href: '/assets/tools/ai-visibility-pack.pdf', kind: 'PDF' },
+        { label: 'Prompt tracking sheet (CSV)', note: 'Opens in Excel, Numbers or Google Sheets.', href: '/assets/tools/ai-visibility-tracker.csv', kind: 'CSV' },
+      ]}
+      extra={{ value: 'Manual AI visibility snapshot', label: 'Add a free manual snapshot.', note: 'I’ll run the key prompts for your firm myself and email you screenshots of who gets named.' }}
+      button="Send me the pack" />
+
+    <ToolAnswers items={aiAnswers} sources={[sources.gregory]} />
+    <IdentityFaq items={aiFaq} title="More questions" />
+    <ToolRelated links={[
+      { href: '/tools/wealth-website-grader/', label: 'Wealth Website Grader', note: 'Score your firm’s website out of 100 in twelve questions.' },
+      { href: '/project/daulat/', label: 'Daulat case study', note: 'A wealth-management website I designed, and what changed after launch.' },
+      { href: '/blog/wealth-management-website-redesign-checklist/', label: 'Redesign checklist', note: 'What to fix before redesigning a wealth management website.' },
+      { href: '/services/', label: 'Services', note: 'Brand identity, website design, art direction and motion.' },
+    ]} />
+  </div>
+</Portfolio>

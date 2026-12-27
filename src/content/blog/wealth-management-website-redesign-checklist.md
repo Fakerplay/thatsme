@@ -9,6 +9,7 @@ keywords:
   - financial advisor website design
   - independent advisory firm website
 pubDate: 2026-12-26
+updatedDate: 2026-12-27
 readTime: 4 min read
 ---
 
@@ -31,6 +32,10 @@ Put one piece of relevant evidence beside each important claim. That can be a re
 “Contact us” is easy to find and easy to defer. Tell a prospect where the message goes and what a first conversation is for. Ask for enough to reply, not enough to build a client file. Check the whole journey on a phone, including what happens if the form can’t be sent.
 
 Agree on what success means before launch. An enquiry from someone with a need your firm can serve matters more than a click on the contact button. Track both, but don’t call them the same thing.
+
+## Score the current site first
+
+If you want a number before the conversation with a designer, I turned this checklist into a free [Wealth Website Grader](/tools/wealth-website-grader/): twelve yes-or-no questions and a score out of 100. Its companion, the [AI Visibility Self-Check](/tools/ai-visibility-check/), shows whether ChatGPT, Gemini and Perplexity can read the site and recommend the firm.
 
 ## Where to start
 

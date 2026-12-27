@@ -35,6 +35,12 @@ Astro writes the 24 public pages, 404, sitemap and robots file into `dist/`. Ver
 
 Project URLs remain `/project/<id>/`. A new project JSON creates its route automatically. Register its media in `src/data/portfolio.json`, add captions in the same order, and choose a unique numeric `order`.
 
+## Free tools
+
+`/tools/` holds the lead-magnet tools. Their questions, prompts, answers and FAQ live in `src/lib/tools.js`; the pages, the FAQ schema, `llms.txt` and the downloadable files all read from it. Scoring, the prompt log and the download form are in `assets/tools.js` (tested in `tests/tools.test.mjs`); styles are in `assets/tools.css`.
+
+The PDFs, tracking sheet and share images in `assets/tools/` are committed. After editing `src/lib/tools.js`, rebuild them with `node scripts/build-tool-downloads.mjs` (needs a local Chrome; see the note at the top of the script).
+
 ## Compatibility
 
 The small root-level HTML files are redirects for the former GitHub Pages site, not editable page sources. Legacy About and Approach addresses remain available. `scripts/build.cjs` and `scripts/vercel-build.cjs` forward to the Astro build for older tooling. The former monolithic HTML/VM generator has been removed.

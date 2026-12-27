@@ -11,8 +11,8 @@ import { PROJECTS } from '../lib/projects.js';
 import { metadata, origin } from '../lib/seo.js';
 import { logoDefs } from '../lib/studio.js';
 import launchStyles from '../styles/launch-pages.css?url';
-const { page, title, description, route='', project, preview=false, socialImage, socialImageAlt, structuredData } = Astro.props;
-const { canonical, hero, graph } = metadata({page,title,description,route,project});
+const { page, title, description, route='', project, preview=false, socialImage, socialImageAlt, structuredData, published, modified } = Astro.props;
+const { canonical, hero, graph } = metadata({page,title,description,route,project,published,modified});
 const pageShareImages = {
   home: 'assets/og-g1-yellow.jpg',
   about: 'assets/about-shubham-red.webp',
@@ -22,6 +22,7 @@ const pageShareImages = {
   contact: 'assets/about-shubham-red.webp',
   blog: 'assets/portfolio-files/daulat-case-typography.webp',
   experiments: 'assets/experiments/diwali-3d-ui.jpg',
+  tools: 'assets/tools/og-tools.png',
 };
 const shareImage = socialImage || pageShareImages[page] || hero;
 const shareAlt = socialImageAlt || (project?project.title+' — selected project visual':'Studio Shubham: brands, websites and launch films by designer Shubham Shinde');
@@ -58,6 +59,7 @@ const clientData = JSON.stringify({A:data.A,M:{v:mobileMedia.videos,a:mobileMedi
   <noscript><style is:global>.option-enter{opacity:1!important;transform:none!important}.motion-toggle,.rail-prev,.rail-next,.filter-bar{display:none!important}.case-media-open{cursor:default}</style></noscript>
   {page==='home' && <link rel="stylesheet" href="assets/home-intro.css?v=1" />}
   {['home','services','contact','blog','blog-article'].includes(page) && <link rel="stylesheet" href={launchStyles} />}
+  {page==='tools' && <Fragment><link rel="stylesheet" href="assets/tools.css?v=1" /><script is:inline defer src="assets/tools.js?v=1"></script></Fragment>}
 </head>
 <body data-page={page}>
   <Fragment set:html={logoDefs} />

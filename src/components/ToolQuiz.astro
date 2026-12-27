@@ -1,0 +1,45 @@
+---
+// A scored self-check. Every question, the reason it matters and its fix are plain HTML, so the page reads in full
+// without JavaScript; assets/tools.js adds the scoring. `groups[].points` sets a per-question weight (default: the top option's value).
+const { id, groups, options, bands, labelField } = Astro.props;
+const top = Math.max(...options.map((o) => o.value));
+let n = 0;
+const numbered = groups.map((group) => ({ ...group, questions: group.questions.map((question) => ({ ...question, n: ++n, max: group.points ? group.points : top })) }));
+const total = n;
+---
+<div class="tl-quiz" data-quiz={id} data-bands={JSON.stringify(bands)}>
+  <div class="tl-quiz-main">
+    {labelField && <label class="sr-field tl-label"><span>{labelField.label} <em>(optional)</em></span><input type="text" inputmode="url" autocomplete="url" placeholder={labelField.placeholder} data-label /><small>{labelField.note}</small></label>}
+    {numbered.map((group) => (
+      <section class="tl-group" aria-labelledby={`${id}-${group.id}`}>
+        <header class="tl-group-head"><h3 id={`${id}-${group.id}`}>{group.name}</h3><p>{group.lead}</p></header>
+        <ol class="tl-qs" start={group.questions[0].n}>
+          {group.questions.map((item) => (
+            <li class="tl-q" id={`${id}-q${item.n}`} data-q={item.n} data-max={item.max} data-group={group.id}>
+              <fieldset>
+                <legend><span class="tl-num">{item.n}.</span> <span class="tl-qtext">{item.q}</span></legend>
+                <p class="tl-why">{item.why}</p>
+                <div class="tl-opts">
+                  {options.map((option) => <label class="tl-opt"><input type="radio" name={`${id}-q${item.n}`} value={group.points ? option.value * group.points : option.value} /><span>{option.label}</span></label>)}
+                </div>
+                <details class="tl-fix"><summary>How to fix it</summary><p>{item.fix}</p>{item.daulat && <p class="tl-ref">{item.daulat} <a href="/project/daulat/">See the Daulat case study</a>.</p>}</details>
+              </fieldset>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+  </div>
+  <aside class="tl-result" data-result aria-label="Your result" aria-live="polite">
+    <p class="tl-progress"><span data-answered>0</span> of {total} answered</p>
+    <p class="tl-score"><span data-score>–</span><span class="tl-outof">/100</span></p>
+    <p class="tl-band" data-band>Answer every question to see your score.</p>
+    <p class="tl-band-text" data-band-text></p>
+    <ul class="tl-bars">
+      {groups.map((group) => <li data-bar={group.id}><span>{group.name}</span><span class="tl-bar"><i></i></span><b data-bar-score>–</b></li>)}
+    </ul>
+    <div class="tl-fixes" data-fixes hidden><h4>Fix these first</h4><ol></ol></div>
+    <p class="tl-clean" data-clean hidden>No gaps. Nicely done.</p>
+    <div class="tl-actions"><button type="button" class="tl-ghost" data-print>Print or save result</button><button type="button" class="tl-link" data-reset>Start again</button></div>
+  </aside>
+</div>

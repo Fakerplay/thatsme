@@ -1,0 +1,7 @@
+---
+const { links } = Astro.props;
+---
+<section class="tl-related" aria-labelledby="tl-related-title">
+  <h2 id="tl-related-title">Keep going</h2>
+  <nav aria-label="Related pages">{links.map((link) => <a href={link.href}><b>{link.label}</b><span>{link.note}</span></a>)}</nav>
+</section>

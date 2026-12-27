@@ -1,0 +1,14 @@
+---
+// Buyer questions as headings, each opened by a short plain answer, then the supporting detail and its sources.
+const { items, sources = [] } = Astro.props;
+---
+<section class="tl-answers" aria-label="Straight answers">
+  {items.map((item) => (
+    <article class="tl-answer">
+      <h2>{item.question}</h2>
+      <p class="tl-answer-lead">{item.answer}</p>
+      {(item.more || []).map((paragraph) => <p>{paragraph}</p>)}
+    </article>
+  ))}
+  {sources.length > 0 && <p class="tl-sources">Sources: {sources.map((source, index) => <Fragment>{index > 0 && '; '}<a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a></Fragment>)}.</p>}
+</section>

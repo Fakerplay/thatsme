@@ -6,6 +6,15 @@
   "trailingSlash": true,
   "headers": [
     {
+      "source": "/assets/tools/(.*)\\.(pdf|csv)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
       "source": "/assets/(.*)",
       "headers": [
         {
