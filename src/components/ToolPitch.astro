@@ -1,0 +1,22 @@
+---
+// What the firm is missing, then what the download holds beside a look at its pages.
+const { pitch, insideTitle, previews, source, cta, route } = Astro.props;
+---
+<section class="tl-section tl-pitch" aria-labelledby="tl-pitch-title">
+  <header class="tl-section-head"><h2 id="tl-pitch-title">{pitch.heading}</h2></header>
+  <div class="tl-pitch-cards">
+    {pitch.cards.map((card) => <article><h3>{card.title}</h3><p>{card.text}</p></article>)}
+  </div>
+  {source && <p class="tl-sources">Sources: {source.map((item, index) => <Fragment>{index > 0 && '; '}<a href={item.url} target="_blank" rel="noopener noreferrer">{item.label}</a></Fragment>)}.</p>}
+</section>
+
+<section class="tl-section tl-inside" aria-labelledby="tl-inside-title">
+  <div class="tl-inside-copy">
+    <h2 id="tl-inside-title">{insideTitle}</h2>
+    <ul>{pitch.inside.map((item) => <li><b>{item.title}</b><span>{item.text}</span></li>)}</ul>
+    <a class="btn fx-93" href={'/' + route + '#download'}><span class="btn-label">{cta}</span></a>
+  </div>
+  <div class="tl-pages" aria-hidden="true">
+    {previews.map((src) => <img src={src} alt="" width="782" height="1012" loading="lazy" decoding="async" />)}
+  </div>
+</section>

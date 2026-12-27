@@ -1,0 +1,26 @@
+---
+// A short taste of the full check: three of its questions, answerable on the page. The count is worked out by assets/tools.js
+// and sent along with a download request; the fixes stay in the pack.
+const { id, title, text, items, options, total, noun, route, cta } = Astro.props;
+const top = Math.max(...options.map((option) => option.value));
+---
+<section class="tl-section tl-taster" data-taster={id} data-total={total} data-noun={noun} aria-labelledby={`${id}-taster-title`}>
+  <header class="tl-section-head"><h2 id={`${id}-taster-title`}>{title}</h2><p>{text}</p></header>
+  <ol class="tl-qs">
+    {items.map((item, index) => (
+      <li class="tl-q" data-sample={item.n}>
+        <fieldset>
+          <legend><span class="tl-num">{item.n}.</span> <span class="tl-qtext">{item.q}</span></legend>
+          <p class="tl-why">{item.why}</p>
+          <div class="tl-opts">
+            {options.map((option) => <label class="tl-opt"><input type="radio" name={`${id}-s${index}`} value={option.value === top ? 'yes' : option.value === 0 ? 'no' : 'partly'} /><span>{option.label}</span></label>)}
+          </div>
+        </fieldset>
+      </li>
+    ))}
+  </ol>
+  <div class="tl-taster-result" aria-live="polite">
+    <p data-taster-text>That’s three of the {total}. The other {total - items.length}, and the fix for each one, are in the download.</p>
+    <a class="btn fx-93" href={'/' + route + '#download'}><span class="btn-label">{cta}</span></a>
+  </div>
+</section>

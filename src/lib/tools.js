@@ -11,18 +11,18 @@ export const sources = {
 
 export const tools = [
   {
-    slug: 'ai-visibility-check', route: 'tools/ai-visibility-check/', name: 'AI Visibility Self-Check',
-    title: 'Can AI find your firm?',
-    summary: 'Fifteen questions that show whether ChatGPT, Gemini, Perplexity and Google AI Overviews can understand your advisory firm, plus 25 copy-paste prompts to see who they recommend instead.',
-    gets: ['A score out of 100 in about five minutes', '25 prompts with a log for who gets named', 'The pack as a PDF and a tracking sheet'],
-    cta: 'Run the self-check',
+    slug: 'ai-visibility-check', route: 'tools/ai-visibility-check/', name: 'AI Visibility Pack',
+    title: 'AI is naming advisors. Is it naming you?',
+    summary: 'A free pack for wealth managers and RIAs: a 15-question self-check and 25 copy-paste prompts that show whether ChatGPT, Gemini, Perplexity and Google AI Overviews recommend your firm, or someone else.',
+    gets: ['The 15-question self-check, with a fix for every gap', '25 prompts and a tracking sheet for who gets named', 'An interactive version that scores as you go'],
+    cta: 'Get the free pack',
   },
   {
-    slug: 'wealth-website-grader', route: 'tools/wealth-website-grader/', name: 'Wealth Website Grader',
-    title: 'Grade your firm’s website.',
-    summary: 'Twelve yes-or-no questions that score a wealth management or RIA website out of 100 across who you serve, proof and trust, the enquiry path, compliance visibility and AI readability.',
-    gets: ['A score out of 100 in about four minutes', 'A fix for every gap, worst first', 'The scorecard as a PDF'],
-    cta: 'Grade my website',
+    slug: 'wealth-website-grader', route: 'tools/wealth-website-grader/', name: 'Wealth Website Scorecard',
+    title: 'Is your website turning prospects away?',
+    summary: 'A free scorecard for wealth management and RIA websites: twelve yes-or-no questions, a score out of 100 across five pillars, and a fix for every gap a prospect would notice.',
+    gets: ['Twelve questions a prospect silently asks', 'A fix for every gap, with worked examples', 'An interactive version that scores as you go'],
+    cta: 'Get the free scorecard',
   },
 ];
 
@@ -129,15 +129,16 @@ export const aiAnswers = [
     more: ['Size and reputation don’t fix this. On 28 October 2026 the PR firm Gregory published a study of 8,389 answers that ChatGPT, Gemini and Google AI Overviews gave to 248 questions about hiring an adviser. Of the 100 firms on CNBC’s 2026 Financial Advisor 100 list, 84 were never named.', 'The firms that did appear were often specialists. Dentist Advisors showed up in 57% of the answers about advisers for dentists.'] },
   { question: 'How do wealth managers show up in AI search?', answer: 'By being specific and easy to verify. The firms that appear tend to have a page for each type of client they serve, plain answers to buyers’ questions, the same firm details everywhere online, and mentions in directories or the press. In Gregory’s October 2026 study, firm websites were cited in 90% of AI answers.',
     more: ['That last figure is the useful one. Your own website is the source these tools lean on most, ahead of directories (25% of answers) and business and financial media (24%). So the work starts on pages you control.'] },
-  { question: 'How can my RIA get mentioned by Perplexity?', answer: 'Perplexity searches the live web and shows its sources, so give it pages it can read and quote: a clear page for each client type, fees and minimums in plain text, and named advisers with credentials. Then earn mentions on the sites it already cites for your niche. The prompts above show which those are.',
+  { question: 'How can my RIA get mentioned by Perplexity?', answer: 'Perplexity searches the live web and shows its sources, so give it pages it can read and quote: a clear page for each client type, fees and minimums in plain text, and named advisers with credentials. Then earn mentions on the sites it already cites for your niche. The prompts in the pack show which those are.',
     more: ['When you run a prompt in Perplexity, look at the numbered sources under the answer. If the same directory or article keeps appearing, that is where you want to be listed or quoted next.'] },
 ];
 export const aiFaq = [
-  { question: 'What is the AI Visibility Self-Check?', answer: 'It is a free, 15-question check for wealth managers, RIAs and boutique advisory firms. It scores how easy your firm is for AI tools to understand across five areas: clarity, crawlability, answers, consistency and mentions. It runs in your browser and takes about five minutes.' },
-  { question: 'Does a high score mean AI tools will recommend my firm?', answer: 'No. The score measures readiness: whether the tools have what they need to understand you. Nobody can guarantee a mention, and answers change with the wording, the day and the tool. The 25 prompts are the real test, which is why the check and the prompts come together.' },
+  { question: 'What is in the AI Visibility Pack?', answer: 'A 15-question self-check that scores how easy your firm is for AI tools to understand, across clarity, crawlability, answers, consistency and mentions, with a fix for every gap. Then 25 prompts to run in ChatGPT, Gemini, Perplexity and Google, a tracking sheet, and an interactive version that scores as you go.' },
+  { question: 'Is it really free?', answer: 'Yes. I ask for your name and work email so I know who it went to and can reply. The files open straight away; you don’t wait for an email, and there is nothing to buy.' },
+  { question: 'Does a high score mean AI tools will recommend my firm?', answer: 'No. The score measures readiness: whether the tools have what they need to understand you. Nobody can guarantee a mention, and answers change with the wording, the day and the tool. The 25 prompts are the real test, which is why the pack has both.' },
   { question: 'Which AI tools should I test?', answer: 'ChatGPT, Gemini, Perplexity and Google’s AI Overviews cover most of what a prospect is likely to use. Gregory’s 2026 study looked at ChatGPT, Gemini and Google AI Overviews. Run each prompt in a fresh chat, signed out if you can, so your own history doesn’t colour the answer.' },
   { question: 'How often should I run the prompts?', answer: 'I’d run them once now for a baseline, again about a month after you change the site, and then every quarter. Keep the wording the same each time so you are comparing like with like.' },
-  { question: 'Is any of my information sent anywhere?', answer: 'Your answers and your log stay in your own browser. Nothing is sent unless you ask for the PDF pack or the manual snapshot, in which case your name, email and score come to me by email so I can reply.' },
+  { question: 'What happens to my details?', answer: 'Your name and email come to me, Shubham, by email, along with how you answered the three sample questions. I use them to reply to you. Anything you log in the interactive version stays in your own browser.' },
   { question: 'Is this compliance advice?', answer: 'No. It is a marketing and design check. Anything you publish about your firm should be reviewed by whoever handles compliance for you before it goes live.' },
 ];
 
@@ -191,7 +192,7 @@ export const grader = {
 };
 
 export const graderAnswers = [
-  { question: 'Is my financial advisor website any good?', answer: 'It is doing its job if a stranger can tell within a few seconds who the firm serves, why to trust it and what happens after they get in touch, and can find your regulatory disclosures without hunting. The twelve questions above check exactly those things and give you a score out of 100.',
+  { question: 'Is my financial advisor website any good?', answer: 'It is doing its job if a stranger can tell within a few seconds who the firm serves, why to trust it and what happens after they get in touch, and can find your regulatory disclosures without hunting. The scorecard’s twelve questions check exactly those things and give you a score out of 100.',
     more: ['Notice what isn’t on that list: animation, a blog, or how recently the site was redesigned. A plain site that answers those questions will bring in more of the right enquiries than a beautiful one that doesn’t.'] },
   { question: 'Why isn’t my RIA website generating leads?', answer: 'Most often because the site describes the firm instead of the client. It lists services, shows stock photos and ends in a generic contact form, so a good prospect can’t recognise their own situation or picture the first conversation. In a Broadridge survey reported in February 2024, 62% of advisors called their website ineffective at generating leads.',
     more: ['That survey is a few years old now, but the pattern hasn’t gone away. The fix is rarely more traffic. It is making the visitors you already have feel that the firm understands their situation, and then making the next step small.'] },
@@ -200,7 +201,8 @@ export const graderAnswers = [
 ];
 export const graderFaq = [
   { question: 'How is the website score calculated?', answer: 'Each “yes” earns points and the five pillars add up to 100: who you serve (24), proof and trust (24), the enquiry path (20), compliance visibility (16) and AI readability (16). The fixes are listed with the biggest gaps first.' },
-  { question: 'Does the grader scan my website?', answer: 'No. It is a self-assessment: you answer twelve questions about your own site and the score comes from your answers. The website field only labels your result. If you’d like someone to look at the site itself, ask for the page-by-page breakdown.' },
+  { question: 'Does the scorecard scan my website?', answer: 'No. It is a self-assessment: you answer twelve questions about your own site and the score comes from your answers. If you’d like someone to look at the site itself, tick the box for the free page-by-page breakdown when you ask for the scorecard.' },
+  { question: 'Is it really free?', answer: 'Yes. I ask for your name and work email so I know who it went to and can reply. The files open straight away; you don’t wait for an email, and there is nothing to buy.' },
   { question: 'Is the compliance pillar legal advice?', answer: 'No. It checks whether disclosures are easy to find, not whether they are correct or complete. Rules differ between the SEC, state regulators and SEBI, so confirm what applies to your firm with whoever handles compliance.' },
   { question: 'Has this approach worked on a real advisory website?', answer: 'Daulat is a wealth-management firm whose website I designed. In the three months after its June launch, compared with the three months before, the firm had 15% more site visits and form submissions.' },
   { question: 'Do I need a full redesign to improve my score?', answer: 'Usually not. Most gaps here are fixed with clearer words, a better first screen and a shorter form. A redesign makes sense when the firm’s positioning has changed and the site can no longer carry it.' },
@@ -210,3 +212,41 @@ export const graderFaq = [
 export const aiMax = aiCheck.groups.reduce((n, g) => n + g.questions.length * 2, 0);
 export const graderMax = grader.groups.reduce((n, g) => n + g.questions.length * g.points, 0);
 export const allPrompts = promptGroups.flatMap((g) => g.prompts);
+
+// ---------- Sales pages: what a firm is missing, what the download holds, and a short taste of it ----------
+// `samples` and `samplePrompts` are 1-based positions in the full lists above.
+export const aiPitch = {
+  heading: 'What you can’t see is costing you.',
+  cards: [
+    { title: 'You never see the shortlist.', text: 'Someone asks an AI tool for an advisor for people like them. It answers with a handful of names. If yours isn’t there, nobody tells you. There is no bounce, no lost lead, nothing in your analytics.' },
+    { title: 'Reputation doesn’t carry over.', text: 'In Gregory’s study of 8,389 AI answers, published on 28 October 2026, 84 of the 100 firms on CNBC’s 2026 Financial Advisor 100 list were never named. Not once.' },
+    { title: 'Specialists are taking the mention.', text: 'In the same study a firm called Dentist Advisors appeared in 57% of the answers about advisors for dentists. Firm websites were cited in 90% of answers, so most of the fix sits on pages you already control.' },
+  ],
+  samples: [1, 2, 5],
+  samplePrompts: [1, 6, 12],
+  inside: [
+    { title: 'The 15-question self-check', text: 'Five areas, scored to 100: clarity, crawlability, answers, consistency and mentions. Every question comes with why it matters and how to fix it.' },
+    { title: '25 copy-paste prompts', text: 'The questions prospects really type, in five groups, including a set for SEBI RIAs and PMS. Fill in your niche and city and run them.' },
+    { title: 'A log and a tracking sheet', text: 'Record which tool named you, and who it named instead. That second column is your real competitor list.' },
+    { title: 'The interactive version', text: 'The same check and prompts online. It scores as you answer and keeps your log in your browser.' },
+  ],
+};
+export const graderPitch = {
+  heading: 'The enquiries you never hear about.',
+  cards: [
+    { title: 'Nobody tells you they left.', text: 'A prospect lands on the site, can’t tell whether the firm is for people like them, and closes the tab. You see a visit in the analytics. You don’t see the client.' },
+    { title: 'Most advisors already suspect it.', text: 'In Broadridge’s advisor marketing survey, reported in February 2024, 62% of advisors said their website was ineffective at generating leads.' },
+    { title: 'The fixes are usually small.', text: 'After I redesigned Daulat’s wealth-management website, the firm had 15% more site visits and form submissions in the three months after launch than in the three before.' },
+  ],
+  samples: [1, 3, 7],
+  inside: [
+    { title: 'Twelve yes-or-no questions', text: 'The things a prospect silently checks in the first minute, across five pillars and 100 points.' },
+    { title: 'A fix for every gap', text: 'Not “improve your messaging”. A specific change for each “no”, in the order I’d make them.' },
+    { title: 'Worked examples', text: 'Three of the fixes shown on a real wealth-management website, so you can see what a “yes” looks like.' },
+    { title: 'The interactive version', text: 'The same scorecard online. It adds up the pillars for you and lists your gaps, worst first.' },
+  ],
+};
+const flat = (groups) => groups.flatMap((group) => group.questions.map((question) => ({ ...question, group: group.name })));
+export const aiSamples = aiPitch.samples.map((n) => ({ ...flat(aiCheck.groups)[n - 1], n }));
+export const graderSamples = graderPitch.samples.map((n) => ({ ...flat(grader.groups)[n - 1], n }));
+export const samplePrompts = aiPitch.samplePrompts.map((n) => ({ text: allPrompts[n - 1], n }));

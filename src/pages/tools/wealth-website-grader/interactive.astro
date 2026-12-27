@@ -1,0 +1,44 @@
+---
+// Interactive version of the Wealth Website Scorecard: the twelve questions scored across five pillars. A self-assessment; it does not
+// fetch or scan the visitor's site. Linked from the download panel; kept out of search (noindex, not in the sitemap).
+import Portfolio from '../../../layouts/Portfolio.astro';
+import ToolQuiz from '../../../components/ToolQuiz.astro';
+import { origin } from '../../../lib/seo.js';
+import { grader, TOOLS_PUBLISHED, TOOLS_UPDATED } from '../../../lib/tools.js';
+
+const route = 'tools/wealth-website-grader/interactive/';
+const url = new URL(route, origin).href;
+const pillars = grader.groups.map((group) => ({ name: group.name, lead: group.lead, points: group.points * group.questions.length }));
+---
+<Portfolio page="tools" route={route} noindex title="Wealth Website Scorecard, interactive version — Shubham Shinde" description="The interactive version of the Wealth Website Scorecard: answer twelve questions and see your score across five pillars." published={TOOLS_PUBLISHED} modified={TOOLS_UPDATED}>
+  <div class="tl">
+    <header class="services-intro">
+      <h1>Wealth Website Scorecard</h1>
+      <p class="services-deck">The interactive version. Answer twelve yes-or-no questions about your firm’s website and see your score out of 100, with your gaps listed worst first.</p>
+      <div class="tl-intro-actions"><a class="btn fx-93" href={'/' + route + '#grade'}><span class="btn-label">Grade my website</span></a><a class="tl-ghost" href={'/' + route + '#pillars'}>See what is scored</a></div>
+    </header>
+
+    <section class="tl-section" id="pillars" aria-labelledby="tl-pillars-title">
+      <header class="tl-section-head">
+        <h2 id="tl-pillars-title">Five pillars, 100 points</h2>
+        <p>This is a self-assessment: you answer for your own site, and nothing is scanned or sent. Open your website in another tab, on your phone if you can, and answer as a stranger would see it.</p>
+      </header>
+      <ul class="tl-pillars">
+        {pillars.map((pillar) => <li><b>{pillar.name}</b><span>{pillar.lead}</span><i>{pillar.points} points</i></li>)}
+      </ul>
+    </section>
+
+    <section class="tl-section" id="grade" aria-labelledby="tl-grade-title">
+      <header class="tl-section-head">
+        <h2 id="tl-grade-title">The twelve questions</h2>
+        <p>Be strict. If you have to think about it, the answer is “No”.</p>
+      </header>
+      <ToolQuiz id="website-grader" groups={grader.groups} options={grader.options} bands={grader.bands} labelField={{ label: 'Your firm’s website', placeholder: 'yourfirm.com', note: 'Only used to label your result. This page does not visit or scan it.' }} />
+    </section>
+
+    <section class="tl-section tl-next" aria-labelledby="tl-next-title">
+      <h2 id="tl-next-title">Want a second pair of eyes?</h2>
+      <p>I’ll look at your site myself and email you annotated notes on the pages that matter most, free. <a href="/contact/">Send me the address</a>, or go back to <a href="/tools/wealth-website-grader/">the scorecard</a>.</p>
+    </section>
+  </div>
+</Portfolio>

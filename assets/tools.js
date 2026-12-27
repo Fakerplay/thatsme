@@ -1,4 +1,5 @@
-// Free tools under /tools/: scoring, the prompt pack and its log, and the download form.
+// Free tools under /tools/: the three-question taster and download form on the sales pages, and scoring, the prompt pack
+// and its log on the interactive versions.
 // Everything runs in the browser. Answers and the log are kept in localStorage only; nothing is sent unless the form is submitted.
 (function (root) {
   'use strict';
@@ -28,7 +29,17 @@
   function csv(rows) {
     return rows.map(function (row) { return row.map(function (cell) { return '"' + String(cell === undefined || cell === null ? '' : cell).replace(/"/g, '""') + '"'; }).join(','); }).join('\r\n');
   }
-  root.StudioTools = { score: score, band: band, fill: fill, csv: csv };
+  // answers: [{n, value: 'yes' | 'partly' | 'no'}] for the sample questions; total is the size of the full check.
+  function sample(answers, total, noun) {
+    var yes = answers.filter(function (a) { return a.value === 'yes'; }).length;
+    var rest = total - answers.length;
+    var count = answers.length;
+    var text = yes === count
+      ? 'All ' + count + ' in place. Good start. The other ' + rest + ' questions go further, and they’re in the ' + noun + '.'
+      : (count - yes) + ' of these ' + count + (count - yes === 1 ? ' needs' : ' need') + ' work. The fix for each, and the other ' + rest + ' questions, are in the ' + noun + '.';
+    return { yes: yes, text: text, summary: yes + ' of ' + count + ' yes (' + answers.map(function (a) { return 'Q' + a.n + ' ' + a.value; }).join(', ') + ')' };
+  }
+  root.StudioTools = { score: score, band: band, fill: fill, csv: csv, sample: sample };
   if (!root.document) return;
 
   var doc = root.document;
@@ -38,7 +49,31 @@
     remove: function (key) { try { root.localStorage.removeItem(key); } catch (e) {} }
   };
   function each(scope, selector, fn) { Array.prototype.forEach.call(scope.querySelectorAll(selector), fn); }
-  var latest = {}; // quiz id -> last result, read by the download form
+  var latest = {}; // taster id -> how the sample questions were answered, sent with a download request
+  function copyText(text, button) {
+    var label = button.textContent;
+    var done = function () { button.textContent = 'Copied'; setTimeout(function () { button.textContent = label; }, 1600); };
+    if (root.navigator.clipboard && root.navigator.clipboard.writeText) root.navigator.clipboard.writeText(text).then(done, function () {});
+    else { var area = doc.createElement('textarea'); area.value = text; doc.body.appendChild(area); area.select(); try { doc.execCommand('copy'); done(); } catch (e) {} doc.body.removeChild(area); }
+  }
+
+  // ----- Taster: three sample questions on the sales page -----
+  each(doc, '[data-taster]', function (taster) {
+    var id = taster.getAttribute('data-taster');
+    var items = taster.querySelectorAll('[data-sample]');
+    var text = taster.querySelector('[data-taster-text]');
+    var total = Number(taster.getAttribute('data-total'));
+    var noun = taster.getAttribute('data-noun');
+    taster.addEventListener('change', function () {
+      var answers = Array.prototype.map.call(items, function (item) { var checked = item.querySelector('input:checked'); item.classList.toggle('is-answered', !!checked); return { n: item.getAttribute('data-sample'), value: checked ? checked.value : null }; });
+      if (answers.some(function (a) { return a.value === null; })) return;
+      var out = sample(answers, total, noun);
+      text.textContent = out.text;
+      taster.classList.add('is-done');
+      latest[id] = out.summary;
+    });
+  });
+  each(doc, '[data-copy-sample]', function (button) { button.addEventListener('click', function () { copyText(button.getAttribute('data-copy-sample'), button); }); });
 
   // ----- Quiz -----
   each(doc, '[data-quiz]', function (quiz) {
@@ -101,8 +136,6 @@
       fixes.hidden = !out.complete || !gaps.length;
       var clean = result.querySelector('[data-clean]');
       if (clean) clean.hidden = !(out.complete && !gaps.length);
-      latest[id] = out.complete ? { score: out.score, band: current.name, gaps: gaps.map(function (a) { return 'Q' + a.n; }).join(', ') || 'none', label: label ? label.value.trim() : '' } : null;
-      doc.dispatchEvent(new CustomEvent('studio-tools:score', { detail: { id: id, result: latest[id] } }));
       if (scrollWhenDone && out.complete && root.matchMedia && root.matchMedia('(max-width: 1000px)').matches) result.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
     quiz.addEventListener('change', function (e) { if (e.target.type === 'radio') render(true); });
@@ -152,12 +185,7 @@
         });
       });
       var copy = item.querySelector('[data-copy]');
-      copy.addEventListener('click', function () {
-        var text = item.querySelector('[data-template]').textContent;
-        var done = function () { copy.textContent = 'Copied'; setTimeout(function () { copy.textContent = 'Copy'; }, 1600); };
-        if (root.navigator.clipboard && root.navigator.clipboard.writeText) root.navigator.clipboard.writeText(text).then(done, function () {});
-        else { var area = doc.createElement('textarea'); area.value = text; doc.body.appendChild(area); area.select(); try { doc.execCommand('copy'); done(); } catch (e) {} doc.body.removeChild(area); }
-      });
+      copy.addEventListener('click', function () { copyText(item.querySelector('[data-template]').textContent, copy); });
     });
     pack.querySelector('[data-export]').addEventListener('click', function () {
       var engines = []; each(pack.querySelector('[data-prompt]'), '[data-engine]', function (b) { engines.push(b.getAttribute('data-engine')); });
@@ -186,17 +214,10 @@
     var quizId = form.getAttribute('data-lead');
     function reveal(start) {
       files.hidden = false;
-      status.textContent = 'Thanks. Your files are below, and I’ll reply by email if you asked for more.'; status.dataset.state = 'ok';
+      status.textContent = 'Thanks. Your files are below, and I’ll be in touch by email.'; status.dataset.state = 'ok';
       if (start) { var first = files.querySelector('a[download]'); if (first) first.click(); }
     }
-    function sync() {
-      var r = latest[quizId];
-      form.querySelector('[name=score]').value = r ? r.score + '/100 (' + r.band + ')' : 'not completed';
-      form.querySelector('[name=gaps]').value = r ? r.gaps : '';
-      var site = form.querySelector('[name=website]');
-      if (r && r.label && site && !site.value) site.value = r.label;
-    }
-    doc.addEventListener('studio-tools:score', sync);
+    function sync() { form.querySelector('[name=sample]').value = latest[quizId] || 'not answered'; }
     if (new URLSearchParams(root.location.search).get('sent')) reveal(false);
     form.addEventListener('submit', function (event) {
       sync();

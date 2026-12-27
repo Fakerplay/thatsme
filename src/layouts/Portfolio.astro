@@ -11,7 +11,7 @@ import { PROJECTS } from '../lib/projects.js';
 import { metadata, origin } from '../lib/seo.js';
 import { logoDefs } from '../lib/studio.js';
 import launchStyles from '../styles/launch-pages.css?url';
-const { page, title, description, route='', project, preview=false, socialImage, socialImageAlt, structuredData, published, modified } = Astro.props;
+const { page, title, description, route='', project, preview=false, socialImage, socialImageAlt, structuredData, published, modified, noindex=false } = Astro.props;
 const { canonical, hero, graph } = metadata({page,title,description,route,project,published,modified});
 const pageShareImages = {
   home: 'assets/og-g1-yellow.jpg',
@@ -38,6 +38,7 @@ const clientData = JSON.stringify({A:data.A,M:{v:mobileMedia.videos,a:mobileMedi
   <style is:inline>html.reveal-pending #app{opacity:0}</style>
   <script is:inline>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){document.documentElement.classList.add('reveal-pending');setTimeout(function(){document.documentElement.classList.remove('reveal-pending')},1500)}</script>
   {preview && <meta name="robots" content="noindex,nofollow" />}
+  {noindex && !preview && <meta name="robots" content="noindex,follow" />}
   <meta name="generator" content={Astro.generator} />
   <title>{title}</title>
   <meta name="description" content={description} />

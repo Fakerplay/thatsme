@@ -35,7 +35,7 @@ Agree on what success means before launch. An enquiry from someone with a need y
 
 ## Score the current site first
 
-If you want a number before the conversation with a designer, I turned this checklist into a free [Wealth Website Grader](/tools/wealth-website-grader/): twelve yes-or-no questions and a score out of 100. Its companion, the [AI Visibility Self-Check](/tools/ai-visibility-check/), shows whether ChatGPT, Gemini and Perplexity can read the site and recommend the firm.
+If you want a number before the conversation with a designer, I turned this checklist into a free [Wealth Website Scorecard](/tools/wealth-website-grader/): twelve yes-or-no questions, a score out of 100 and a fix for every gap. Its companion, the [AI Visibility Pack](/tools/ai-visibility-check/), shows whether ChatGPT, Gemini and Perplexity recommend the firm.
 
 ## Where to start
 

@@ -36,7 +36,7 @@ Works remotely with teams in the US, Australia and India.
 - Fees follow the scope; there are no fixed packages. A free brand or website audit is available as a first step.
 
 ## Free tools
-- [Free tools for wealth and advisory firms](${origin}tools/): both run in the browser, with no sign-up to see the score
+- [Free tools for wealth and advisory firms](${origin}tools/): two free downloads, each with sample questions on the page
 ${tools.map((tool) => `- [${tool.name}](${origin}${tool.route}): ${tool.summary}`).join('\n')}
 
 ## Writing

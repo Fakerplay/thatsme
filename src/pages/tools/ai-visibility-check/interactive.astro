@@ -1,0 +1,71 @@
+---
+// Interactive version of the AI Visibility Pack: the full 15-question check and the 25 prompts with a log kept in the visitor's browser.
+// Linked from the download panel after someone asks for the pack; kept out of search (noindex, not in the sitemap).
+import Portfolio from '../../../layouts/Portfolio.astro';
+import ToolQuiz from '../../../components/ToolQuiz.astro';
+import { origin } from '../../../lib/seo.js';
+import { aiCheck, promptGroups, promptFields, engines, TOOLS_PUBLISHED, TOOLS_UPDATED } from '../../../lib/tools.js';
+
+const route = 'tools/ai-visibility-check/interactive/';
+const url = new URL(route, origin).href;
+let n = 0;
+const groups = promptGroups.map((group) => ({ ...group, prompts: group.prompts.map((text) => ({ text, n: ++n })) }));
+---
+<Portfolio page="tools" route={route} noindex title="AI Visibility Self-Check, interactive version — Shubham Shinde" description="The interactive version of the AI Visibility Pack: score the 15-question self-check and log the 25 prompts in your browser." published={TOOLS_PUBLISHED} modified={TOOLS_UPDATED}>
+  <div class="tl">
+    <header class="services-intro">
+      <h1>AI Visibility Self-Check</h1>
+      <p class="services-deck">The interactive version of the pack. Score the 15 questions, then run the 25 prompts and log who gets named. Everything you enter stays in this browser.</p>
+      <div class="tl-intro-actions"><a class="btn fx-93" href={'/' + route + '#check'}><span class="btn-label">Start the self-check</span></a><a class="tl-ghost" href={'/' + route + '#prompts'}>Go to the 25 prompts</a></div>
+    </header>
+
+    <section class="tl-section" id="check" aria-labelledby="tl-check-title">
+      <header class="tl-section-head">
+        <h2 id="tl-check-title">The 15-question self-check</h2>
+        <p>Answer for your firm’s public website as it is today. “Yes” scores 2, “Partly” 1 and “No” 0, scaled to 100 across five areas. Your answers stay in this browser.</p>
+      </header>
+      <ToolQuiz id="ai-check" groups={aiCheck.groups} options={aiCheck.options} bands={aiCheck.bands} />
+    </section>
+
+    <section class="tl-section tl-pack" id="prompts" data-pack aria-labelledby="tl-pack-title">
+      <header class="tl-section-head">
+        <h2 id="tl-pack-title">The 25-prompt pack</h2>
+        <p>The check above measures readiness. These prompts measure what actually happens. Fill in your details, copy each prompt into ChatGPT, Gemini, Perplexity and Google, and log who gets named.</p>
+      </header>
+      <ol class="tl-steps">
+        <li><b>Fill in the blanks.</b> For example, “best fee-only advisor for physicians in Austin”. The prompts update as you type.</li>
+        <li><b>Run each prompt in a fresh chat.</b> Signed out if you can, so your own history doesn’t colour the answer.</li>
+        <li><b>Log the result.</b> Tap a tool’s name once if it named your firm, twice if it didn’t. Note who was named instead.</li>
+      </ol>
+      <div class="tl-fill">
+        {promptFields.map((field) => <label class="sr-field"><span>{field.label}</span><input type="text" data-fill={field.key} placeholder={field.placeholder} autocomplete="off" /></label>)}
+      </div>
+      {groups.map((group) => (
+        <section class="tl-prompt-group">
+          <header class="tl-group-head"><h3>{group.name}</h3><p>{group.note}</p></header>
+          <ol class="tl-prompts" start={group.prompts[0].n}>
+            {group.prompts.map((prompt) => (
+              <li class="tl-prompt" data-prompt={prompt.n}>
+                <p class="tl-prompt-text"><span class="tl-num">{prompt.n}.</span> <span data-template={prompt.text}>{prompt.text}</span></p>
+                <div class="tl-prompt-tools">
+                  <button type="button" class="tl-copy" data-copy>Copy</button>
+                  <div class="tl-engines" role="group" aria-label="Log the result for each tool">{engines.map((engine) => <button type="button" class="tl-engine" data-engine={engine} data-state="">{engine}</button>)}</div>
+                  <input type="text" class="tl-named" data-named placeholder="Who was named instead?" aria-label={`Who was named instead for prompt ${prompt.n}`} />
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))}
+      <div class="tl-log">
+        <p>Your firm was named in <b data-named-count>0</b> of <b data-logged-count>0</b> answers logged.</p>
+        <div><button type="button" class="tl-ghost" data-export>Download the log (CSV)</button><button type="button" class="tl-link" data-clear>Clear the log</button></div>
+      </div>
+    </section>
+
+    <section class="tl-section tl-next" aria-labelledby="tl-next-title">
+      <h2 id="tl-next-title">Want me to run these for you?</h2>
+      <p>I’ll run the key prompts for your firm myself and email you screenshots of who gets named, free. <a href="/contact/">Tell me your firm’s name and website</a>, or go back to <a href="/tools/ai-visibility-check/">the pack</a>.</p>
+    </section>
+  </div>
+</Portfolio>

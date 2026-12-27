@@ -1,54 +1,55 @@
 ---
-// Wealth Website Grader: a twelve-question self-assessment across five pillars. It does not fetch or scan the visitor's site;
-// the score comes only from their answers, and the page says so.
+// Sales page for the Wealth Website Scorecard. It makes the case, shows what is inside and what a "yes" looks like on a real
+// site, lets a visitor try three of the twelve questions, and exchanges the full scorecard for a name and work email.
+// The complete scorecard lives in the PDF and at ./interactive/. It is a self-assessment; nothing scans the visitor's site.
 import Portfolio from '../../layouts/Portfolio.astro';
-import ToolQuiz from '../../components/ToolQuiz.astro';
+import ToolPitch from '../../components/ToolPitch.astro';
+import ToolTaster from '../../components/ToolTaster.astro';
 import ToolLead from '../../components/ToolLead.astro';
 import ToolAnswers from '../../components/ToolAnswers.astro';
 import ToolRelated from '../../components/ToolRelated.astro';
 import IdentityFaq from '../../components/IdentityFaq.astro';
 import { origin } from '../../lib/seo.js';
 import { faqSchema } from '../../lib/identity-faq.js';
-import { grader, graderAnswers, graderFaq, sources, TOOLS_PUBLISHED, TOOLS_UPDATED } from '../../lib/tools.js';
+import { grader, graderPitch, graderSamples, graderAnswers, graderFaq, sources, TOOLS_PUBLISHED, TOOLS_UPDATED } from '../../lib/tools.js';
 
 const route = 'tools/wealth-website-grader/';
 const url = new URL(route, origin).href;
 const person = { '@id': new URL('#person', origin).href };
-const app = { '@type': 'WebApplication', '@id': url + '#tool', name: 'Wealth Website Grader', url, applicationCategory: 'BusinessApplication', operatingSystem: 'Any', isAccessibleForFree: true, offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' }, description: 'A free twelve-question self-assessment that scores a wealth management or RIA website out of 100 across who you serve, proof and trust, the enquiry path, compliance visibility and AI readability.', author: person, datePublished: TOOLS_PUBLISHED, dateModified: TOOLS_UPDATED };
+const guide = { '@type': 'DigitalDocument', '@id': url + '#scorecard', name: 'Wealth Website Scorecard', url, isAccessibleForFree: true, description: 'A free twelve-question scorecard that grades a wealth management or RIA website out of 100 across who you serve, proof and trust, the enquiry path, compliance visibility and AI readability.', author: person, datePublished: TOOLS_PUBLISHED, dateModified: TOOLS_UPDATED };
 const date = new Date(TOOLS_UPDATED + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const pillars = grader.groups.map((group) => ({ name: group.name, lead: group.lead, points: group.points * group.questions.length }));
+const cta = 'Get the free scorecard';
 ---
-<Portfolio page="tools" route={route} title="Wealth Management Website Grader — Shubham Shinde" description="Free website grader for wealth managers and RIAs: twelve yes-or-no questions, a score out of 100 across five pillars, and a fix for every gap." socialImage="assets/tools/og-website-grader.png" socialImageAlt="Grade your firm’s website: twelve questions, a score out of 100 and a fix for every gap, by Studio Shubham" structuredData={[app, faqSchema(url, [...graderAnswers, ...graderFaq])]} published={TOOLS_PUBLISHED} modified={TOOLS_UPDATED}>
+<Portfolio page="tools" route={route} title="Wealth Management Website Scorecard — Shubham Shinde" description="Free website scorecard for wealth managers and RIAs: twelve yes-or-no questions, a score out of 100 across five pillars, and a fix for every gap." socialImage="assets/tools/og-website-grader.png" socialImageAlt="Is your website turning prospects away? A free twelve-question scorecard for wealth management websites, by Studio Shubham" structuredData={[guide, faqSchema(url, [...graderAnswers, ...graderFaq])]} published={TOOLS_PUBLISHED} modified={TOOLS_UPDATED}>
   <div class="tl">
     <header class="services-intro">
-      <h1>Grade your firm’s website.</h1>
-      <p class="services-deck">A free website grader for wealth management firms, RIAs and financial advisors. Answer twelve yes-or-no questions and get a score out of 100, with a fix for every gap.</p>
-      <div class="tl-intro-actions"><a class="btn fx-93" href={'/' + route + '#grade'}><span class="btn-label">Grade my website</span></a><a class="tl-ghost" href={'/' + route + '#pillars'}>See what is scored</a></div>
-      <p class="tl-byline">By <a href="/about/">Shubham Shinde</a>. Updated <time datetime={TOOLS_UPDATED}>{date}</time>. Free, and no sign-up to see your score.</p>
+      <h1>Is your website turning prospects away?</h1>
+      <p class="services-deck">Many advisory websites describe the firm and forget the client. This free scorecard for wealth management and RIA websites checks the twelve things a prospect looks for, grades your site out of 100, and gives you a fix for every gap.</p>
+      <div class="tl-intro-actions"><a class="btn fx-93" href={'/' + route + '#download'}><span class="btn-label">{cta}</span></a><a class="tl-ghost" href={'/' + route + '#try'}>Try three questions first</a></div>
+      <p class="tl-byline">By <a href="/about/">Shubham Shinde</a>. Updated <time datetime={TOOLS_UPDATED}>{date}</time>. Twelve questions, five pillars, 100 points.</p>
     </header>
+
+    <ToolPitch pitch={graderPitch} insideTitle="What’s in the scorecard" previews={['/assets/tools/preview-scorecard-1.jpg', '/assets/tools/preview-scorecard-2.jpg', '/assets/tools/preview-scorecard-3.jpg']} source={[sources.broadridge]} cta={cta} route={route} />
 
     <section class="tl-section" id="pillars" aria-labelledby="tl-pillars-title">
       <header class="tl-section-head">
         <h2 id="tl-pillars-title">Five pillars, 100 points</h2>
-        <p>This is a self-assessment: you answer for your own site, and nothing is scanned or sent. Open your website in another tab, on your phone if you can, and answer as a stranger would see it.</p>
+        <p>What the scorecard grades, and how much each part counts. It is a self-assessment: you answer for your own site, as a stranger would see it.</p>
       </header>
       <ul class="tl-pillars">
         {pillars.map((pillar) => <li><b>{pillar.name}</b><span>{pillar.lead}</span><i>{pillar.points} points</i></li>)}
       </ul>
     </section>
 
-    <section class="tl-section" id="grade" aria-labelledby="tl-grade-title">
-      <header class="tl-section-head">
-        <h2 id="tl-grade-title">The twelve questions</h2>
-        <p>Be strict. If you have to think about it, the answer is “No”.</p>
-      </header>
-      <ToolQuiz id="website-grader" groups={grader.groups} options={grader.options} bands={grader.bands} labelField={{ label: 'Your firm’s website', placeholder: 'yourfirm.com', note: 'Only used to label your result. This page does not visit or scan it.' }} />
-    </section>
+    <div id="try">
+      <ToolTaster id="website-grader" title="Try three of the twelve." text="Open your website on your phone and answer as a stranger would. If you have to think about it, the answer is “No”." items={graderSamples} options={grader.options} total={12} noun="scorecard" route={route} cta={cta} />
+    </div>
 
     <section class="tl-section tl-case" aria-labelledby="tl-case-title">
       <header class="tl-section-head">
         <h2 id="tl-case-title">What a “yes” looks like</h2>
-        <p>Daulat is a wealth-management firm whose website I designed. In the three months after its June launch, compared with the three months before, the firm had 15% more site visits and form submissions. Three of the fixes above come straight from that project.</p>
+        <p>Daulat is a wealth-management firm whose website I designed. In the three months after its June launch, compared with the three months before, the firm had 15% more site visits and form submissions. Three of the scorecard’s fixes come straight from that project.</p>
       </header>
       <div class="tl-case-grid">
         <figure><img src="/assets/portfolio-files/daulat-case-illustrations.webp" alt="Daulat’s illustration system: green and gold engravings drawn in the fine-line style of a banknote" width="1049" height="1012" loading="lazy" decoding="async" /><figcaption><b>Proof and trust.</b> One illustration style, drawn like a banknote engraving, instead of stock photos of handshakes and charts.</figcaption></figure>
@@ -57,17 +58,18 @@ const pillars = grader.groups.map((group) => ({ name: group.name, lead: group.le
       <p class="tl-case-link"><a class="tl-ghost" href="/project/daulat/">Read the Daulat case study</a></p>
     </section>
 
-    <ToolLead quiz="website-grader" tool="Wealth Website Grader" route={route}
-      heading="Take the scorecard with you."
-      text="Get the twelve questions, the scoring and every fix as a print-ready PDF to share with your partners. Tell me where to send my reply and the file is yours straight away."
-      files={[{ label: 'Wealth Website Scorecard (PDF)', note: 'The twelve questions, the five pillars and a fix for each gap.', href: '/assets/tools/wealth-website-scorecard.pdf', kind: 'PDF' }]}
+    <ToolLead quiz="website-grader" tool="Wealth Website Scorecard" route={route}
+      heading="Get the full scorecard."
+      text="Tell me where to reach you and the files open straight away. A few minutes later you’ll have a score for your site and a short list of what to change first."
+      files={[{ label: 'Wealth Website Scorecard (PDF)', note: 'All twelve questions, the five pillars and a fix for each gap. Five pages, print-ready.', href: '/assets/tools/wealth-website-scorecard.pdf', kind: 'PDF' }]}
+      interactive={{ label: 'Interactive version', note: 'Adds up the pillars for you and lists your gaps, worst first.', href: '/tools/wealth-website-grader/interactive/' }}
       extra={{ value: 'Page-by-page breakdown', label: 'Add a free page-by-page breakdown.', note: 'I’ll look at your site myself and email you annotated notes on the pages that matter most.' }}
       button="Send me the scorecard" />
 
     <ToolAnswers items={graderAnswers} sources={[sources.broadridge, sources.formCrs]} />
     <IdentityFaq items={graderFaq} title="More questions" />
     <ToolRelated links={[
-      { href: '/tools/ai-visibility-check/', label: 'AI Visibility Self-Check', note: 'Fifteen questions and 25 prompts to see whether AI tools recommend your firm.' },
+      { href: '/tools/ai-visibility-check/', label: 'AI Visibility Pack', note: 'Find out whether ChatGPT, Gemini and Perplexity recommend your firm.' },
       { href: '/project/daulat/', label: 'Daulat case study', note: 'A wealth-management website I designed, and what changed after launch.' },
       { href: '/blog/wealth-management-website-redesign-checklist/', label: 'Redesign checklist', note: 'What to fix before redesigning a wealth management website.' },
       { href: '/services/', label: 'Services', note: 'Brand identity, website design, art direction and motion.' },

@@ -6,11 +6,11 @@ import { tools, TOOLS_PUBLISHED, TOOLS_UPDATED } from '../../lib/tools.js';
 const url = new URL('tools/', origin).href;
 const list = { '@type': 'ItemList', '@id': url + '#tools', name: 'Free tools for wealth and advisory firms', itemListElement: tools.map((tool, index) => ({ '@type': 'ListItem', position: index + 1, name: tool.name, url: new URL(tool.route, origin).href, description: tool.summary })) };
 ---
-<Portfolio page="tools" route="tools/" title="Free Tools for Wealth and Advisory Firms — Shubham Shinde" description="Free tools for wealth managers and RIAs by Shubham Shinde: an AI visibility self-check with 25 prompts, and a website grader that scores your site out of 100." socialImageAlt="Free tools for advisory firms: an AI visibility self-check and a website grader, by Studio Shubham" structuredData={list} published={TOOLS_PUBLISHED} modified={TOOLS_UPDATED}>
+<Portfolio page="tools" route="tools/" title="Free Tools for Wealth and Advisory Firms — Shubham Shinde" description="Free downloads for wealth managers and RIAs by Shubham Shinde: an AI visibility pack with 25 prompts, and a scorecard that grades your website out of 100." socialImageAlt="Free tools for advisory firms: an AI visibility self-check and a website grader, by Studio Shubham" structuredData={list} published={TOOLS_PUBLISHED} modified={TOOLS_UPDATED}>
   <div class="tl">
     <header class="services-intro">
       <h1>Free tools for advisory firms.</h1>
-      <p class="services-deck">Two quick checks for wealth managers, RIAs and boutique advisory firms. Can AI tools find and recommend you? Is your website doing its job? Both run in your browser, and you see your score without signing up.</p>
+      <p class="services-deck">Two free downloads for wealth managers, RIAs and boutique advisory firms. One shows whether AI tools recommend you. The other shows where your website loses prospects. Each comes with the fixes.</p>
     </header>
     <section class="tl-hub" aria-label="Tools">
       {tools.map((tool) => (
@@ -25,8 +25,8 @@ const list = { '@type': 'ItemList', '@id': url + '#tools', name: 'Free tools for
     <section class="tl-note" aria-labelledby="tl-why">
       <h2 id="tl-why">Why these are free</h2>
       <div>
-        <p>I design brand identities, websites and launch films for finance, wealth and B2B firms. These are the checks I run before I quote for a website, turned into something you can use on your own.</p>
-        <p>The scores and the prompts are open. If you want the PDF versions, or want me to look at your firm myself, that is the only point where I ask for an email. You can see the kind of work this leads to in the <a href="/project/daulat/">Daulat wealth-management website</a> and on the <a href="/services/">services page</a>.</p>
+        <p>I design brand identities, websites and launch films for finance, wealth and B2B firms. These are the checks I’d run on an advisory firm before quoting for a website, turned into something you can use on your own.</p>
+        <p>I ask for a name and a work email, and the files open straight away. If you’d like me to look at your firm myself, there is a box to tick. You can see the kind of work this leads to in the <a href="/project/daulat/">Daulat wealth-management website</a> and on the <a href="/services/">services page</a>.</p>
       </div>
     </section>
   </div>

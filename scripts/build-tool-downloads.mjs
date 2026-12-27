@@ -1,5 +1,6 @@
 // Builds the downloadable files for the free tools into assets/tools/ from the same content the pages use (src/lib/tools.js):
-//   ai-visibility-pack.pdf, ai-visibility-tracker.csv, wealth-website-scorecard.pdf and three share images.
+//   ai-visibility-pack.pdf, ai-visibility-tracker.csv, wealth-website-scorecard.pdf, page previews of both PDFs and three share images.
+// The page previews need pdftoppm (poppler); without it they are skipped and the existing ones are kept.
 // The outputs are committed, so Vercel never runs this. Re-run it after editing src/lib/tools.js:
 //   CHROME=/path/to/chrome FONT_DIR=/path/to/woff2 node scripts/build-tool-downloads.mjs
 // FONT_DIR is optional (hedvig-letters-serif-latin-400-normal.woff2 and geist-latin-wght-normal.woff2); without it the fonts load from Google Fonts.
@@ -83,7 +84,7 @@ ${cover('AI Visibility Pack', 'A 15-question self-check and 25 copy-paste prompt
 <p class="lede">On 28 October 2026 the PR firm Gregory published a study of 8,389 AI answers to 248 questions about hiring a financial adviser. Of the 100 firms on CNBC’s 2026 Financial Advisor 100 list, 84 were never named. This pack helps you find out where your firm stands.</p>
 <ol class="steps"><li><b>Score your readiness.</b> Answer the 15 questions for your public website as it is today.</li><li><b>Run the prompts.</b> Fill in the brackets and paste each one into a fresh chat in every tool.</li><li><b>Log who is named.</b> Tick a tool if it named your firm. Note who was named instead.</li></ol>
 <h2>The 15-question self-check</h2>
-<p class="lede">“Yes” scores 2, “Partly” 1 and “No” 0. Add them up, divide by 30 and multiply by 100.</p>
+<p class="lede">“Yes” scores 2, “Partly” 1 and “No” 0. Add them up, divide by 30 and multiply by 100. Or let the interactive version do the sums: <span class="url">studioshubham.com/tools/ai-visibility-check/interactive</span></p>
 <div class="score">${aiCheck.bands.map((band, index) => `<div><b>${esc(band.name)}</b><i>${index === 0 ? band.min + ' to 100' : band.min + ' to ' + (aiCheck.bands[index - 1].min - 1)}</i></div>`).join('')}</div>
 ${aiQuestions}</section>
 <section class="page"><h2>The 25 prompts</h2>
@@ -98,7 +99,7 @@ const graderQuestions = grader.groups.map((group) => `<h3>${esc(group.name)}</h3
 const graderHtml = shell('Wealth Website Scorecard', `
 ${cover('Wealth Website Scorecard', 'Twelve yes-or-no questions that score a wealth management or RIA website out of 100, with a fix for every gap. Print it, and answer it as a stranger would see your site.', 'studioshubham.com/tools')}
 <section><h2>Five pillars, 100 points</h2>
-<p class="lede">Open your website on a phone and be strict: if you have to think about it, the answer is “No”. Each “yes” earns the points shown.</p>
+<p class="lede">Open your website on a phone and be strict: if you have to think about it, the answer is “No”. Each “yes” earns the points shown. Or let the interactive version add it up: <span class="url">studioshubham.com/tools/wealth-website-grader/interactive</span></p>
 <table><tr><th>Pillar</th><th>What it checks</th><th class="n">Points</th><th class="n">Your score</th></tr>${grader.groups.map((group) => `<tr><td>${esc(group.name)}</td><td>${esc(group.lead)}</td><td class="n">${group.points * group.questions.length}</td><td class="n"></td></tr>`).join('')}<tr><th>Total</th><td></td><th class="n">100</th><td class="n"></td></tr></table>
 <div class="score">${grader.bands.map((band, index) => `<div><b>${esc(band.name)}</b><i>${index === 0 ? band.min + ' to 100' : band.min + ' to ' + (grader.bands[index - 1].min - 1)}</i></div>`).join('')}</div>
 <h2>The twelve questions</h2>
@@ -118,14 +119,14 @@ fs.writeFileSync(path.join(out, 'ai-visibility-tracker.csv'), '\ufeff' + csv + '
 const og = (title, line) => `<!doctype html><html><head><meta charset="utf-8"><style>${fonts}
 html,body{margin:0}body{width:1200px;height:630px;background:#FAFAF7;color:#202020;font-family:"Geist",Arial,sans-serif;display:flex;flex-direction:column;padding:64px 72px;box-sizing:border-box}
 .mark{display:block;width:150px;color:#141412}.mark svg{display:block;width:100%;height:auto}
-h1{margin:auto 0 0;font:400 92px/1.02 "Hedvig Letters Serif",Georgia,serif;letter-spacing:-.025em;max-width:1000px}
+h1{margin:auto 0 0;font:400 92px/1.02 "Hedvig Letters Serif",Georgia,serif;letter-spacing:-.025em;max-width:1000px;text-wrap:balance}
 p{margin:28px 0 0;font-size:28px;line-height:1.35;color:#62645D;max-width:900px}
 i{position:absolute;right:72px;top:64px;padding:14px 22px;background:#2340E0;color:#fff;font-style:normal;font-size:22px;font-weight:500}
-</style></head><body>${mark}<i>Free tool</i><h1>${esc(title)}</h1><p>${esc(line)}</p></body></html>`;
+</style></head><body>${mark}<i>Free download</i><h1>${esc(title)}</h1><p>${esc(line)}</p></body></html>`;
 const shots = {
-  'og-tools': og('Free tools for advisory firms.', 'An AI visibility self-check and a website grader for wealth managers and RIAs.'),
-  'og-ai-visibility': og('Can AI find your firm?', 'A 15-question self-check and 25 prompts for advisory firms.'),
-  'og-website-grader': og('Grade your firm’s website.', 'Twelve questions. A score out of 100. A fix for every gap.'),
+  'og-tools': og('Free tools for advisory firms.', 'An AI visibility pack and a website scorecard for wealth managers and RIAs.'),
+  'og-ai-visibility': og('AI is naming advisors. Is it naming you?', 'A free 15-question self-check and 25 prompts for advisory firms.'),
+  'og-website-grader': og('Is your website turning prospects away?', 'A free scorecard: twelve questions, a score out of 100, a fix for every gap.'),
 };
 
 const run = (args) => execFileSync(chrome, ['--headless=new', '--no-sandbox', '--disable-gpu', '--hide-scrollbars', '--virtual-time-budget=4000', ...args], { stdio: 'ignore' });
@@ -139,4 +140,10 @@ for (const [name, html] of Object.entries(shots)) {
   fs.writeFileSync(file, html);
   run(['--window-size=1200,630', `--screenshot=${path.join(out, name + '.png')}`, pathToFileURL(file).href]);
 }
+// Page previews for the sales pages: [pdf, page, output name]
+try {
+  for (const [pdf, pageNumber, name] of [['ai-visibility-pack', 1, 'preview-ai-1'], ['ai-visibility-pack', 2, 'preview-ai-2'], ['ai-visibility-pack', 6, 'preview-ai-3'], ['wealth-website-scorecard', 1, 'preview-scorecard-1'], ['wealth-website-scorecard', 2, 'preview-scorecard-2'], ['wealth-website-scorecard', 3, 'preview-scorecard-3']]) {
+    execFileSync('pdftoppm', ['-jpeg', '-jpegopt', 'quality=82', '-r', '92', '-f', String(pageNumber), '-l', String(pageNumber), '-singlefile', path.join(out, pdf + '.pdf'), path.join(out, name)], { stdio: 'ignore' });
+  }
+} catch (error) { console.warn('Skipped page previews (pdftoppm not found).'); }
 console.log('Wrote', fs.readdirSync(out).join(', '));

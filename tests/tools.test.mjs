@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
-import { aiCheck, aiAnswers, aiFaq, grader, graderAnswers, graderFaq, promptGroups, allPrompts, aiMax, graderMax, tools } from '../src/lib/tools.js';
+import { aiCheck, aiAnswers, aiFaq, grader, graderAnswers, graderFaq, promptGroups, allPrompts, aiMax, graderMax, tools, aiPitch, graderPitch, aiSamples, graderSamples, samplePrompts } from '../src/lib/tools.js';
 
 const words = (text) => text.trim().split(/\s+/).length;
 function helpers() {
@@ -31,6 +31,22 @@ test('each buyer question opens with a 40 to 60 word answer, and no FAQ question
 
 test('prompts only use the four placeholders the page can fill in', () => {
   for (const prompt of allPrompts) for (const [, key] of prompt.matchAll(/\[([^\]]+)\]/g)) assert.ok(['your firm', 'client type', 'city', 'competitor'].includes(key), prompt);
+});
+
+test('the sales pages tease three real questions and prompts, never the whole set', () => {
+  const { sample } = helpers();
+  assert.equal(aiSamples.length, 3);
+  assert.equal(graderSamples.length, 3);
+  assert.equal(samplePrompts.length, 3);
+  for (const item of [...aiSamples, ...graderSamples]) assert.ok(item.q && item.why && item.n > 0);
+  for (const prompt of samplePrompts) assert.ok(allPrompts.includes(prompt.text));
+  for (const pitch of [aiPitch, graderPitch]) { assert.equal(pitch.cards.length, 3); assert.equal(pitch.inside.length, 4); }
+  const gaps = sample([{ n: 1, value: 'yes' }, { n: 2, value: 'no' }, { n: 5, value: 'partly' }], 15, 'pack');
+  assert.equal(gaps.yes, 1);
+  assert.match(gaps.text, /^2 of these 3 need work\..*other 12 questions.*pack\.$/);
+  assert.equal(gaps.summary, '1 of 3 yes (Q1 yes, Q2 no, Q5 partly)');
+  assert.match(sample([{ n: 1, value: 'yes' }, { n: 3, value: 'no' }, { n: 7, value: 'yes' }], 12, 'scorecard').text, /^1 of these 3 needs work\./);
+  assert.match(sample([{ n: 1, value: 'yes' }, { n: 3, value: 'yes' }, { n: 7, value: 'yes' }], 12, 'scorecard').text, /^All 3 in place\..*other 9 questions/);
 });
 
 test('scoring: scaled to 100, per group, and only complete when every question is answered', () => {

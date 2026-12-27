@@ -1,22 +1,22 @@
 ---
-// The one place a tool asks for an email: in exchange for the downloadable files, and optionally a manual review.
+// The download form: name and work email in exchange for the files, plus an optional manual review.
 // Posts to the same FormSubmit route as the contact page and fires the same confirmed-lead event (see assets/tools.js).
-const { quiz, tool, route, heading, text, files, extra, button = 'Send me the files' } = Astro.props;
+// Once the request is confirmed the files, and a link to the interactive version, appear in place.
+const { quiz, tool, route, heading, text, files, interactive, extra, button = 'Send me the files' } = Astro.props;
 const email = 'shubhamshinde52@gmail.com';
 ---
 <section class="tl-lead" id="download" aria-labelledby="tl-lead-title">
   <div class="tl-lead-copy">
     <h2 id="tl-lead-title">{heading}</h2>
     <p>{text}</p>
-    <ul class="tl-files">{files.map((file) => <li><b>{file.label}</b><span>{file.note}</span></li>)}</ul>
+    <ul class="tl-files">{files.map((file) => <li><b>{file.label}</b><span>{file.note}</span></li>)}{interactive && <li><b>{interactive.label}</b><span>{interactive.note}</span></li>}</ul>
   </div>
   <form class="sr-form tl-form" data-lead={quiz} action={`https://formsubmit.co/${email}`} method="POST">
     <input type="hidden" name="_subject" value={`${tool}: download request from studioshubham.com`} />
     <input type="hidden" name="_template" value="table" />
     <input type="hidden" name="_next" value={`https://studioshubham.com/${route}?sent=1#download`} />
     <input type="hidden" name="tool" value={tool} />
-    <input type="hidden" name="score" value="not completed" />
-    <input type="hidden" name="gaps" value="" />
+    <input type="hidden" name="sample" value="not answered" />
     <input type="text" name="_honey" class="sr-honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
     <div class="sr-form-row">
       <label class="sr-field"><span>Your name</span><input name="name" type="text" autocomplete="name" required /></label>
@@ -26,11 +26,12 @@ const email = 'shubhamshinde52@gmail.com';
     {extra && <label class="tl-check"><input type="checkbox" name="request" value={extra.value} /><span><b>{extra.label}</b> {extra.note}</span></label>}
     <div class="sr-form-foot">
       <button class="btn fx-93 story-main-cta" type="submit"><span class="btn-label">{button}</span></button>
-      <p class="sr-form-alt">Your details come to me by email, with your score, so my reply is useful.</p>
+      <p class="sr-form-alt">Free. The files open straight away, and your details come only to me.</p>
     </div>
     <p class="sr-form-status" role="status" aria-live="polite"></p>
     <div class="tl-downloads" data-downloads hidden>
       {files.map((file) => <a href={file.href} download>{file.label}<span>{file.kind}</span></a>)}
+      {interactive && <a href={interactive.href}>{interactive.label}<span>Open</span></a>}
     </div>
   </form>
 </section>
