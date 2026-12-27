@@ -1,17 +1,41 @@
-// Click tracking for Vercel Web Analytics custom events. No visual changes.
+// Send only fixed event names and project slugs to GA4.
 (function () {
+  var events = {
+    'Email click': 'email_click',
+    'Start project click': 'contact_click',
+    'Services click': 'services_click',
+    'Blog index click': 'notes_click',
+    'Resume click': 'resume_click',
+    'Case study click': 'case_study_click',
+    'Resume print': 'resume_print',
+    'Enquiry accepted': 'generate_lead'
+  };
   function send(name, data) {
+    try {
+      if (events[name] && window.gtag) {
+        var params = data.project ? {project_slug: data.project} : {};
+        window.gtag('event', events[name], params);
+      }
+    } catch (e) {}
     try { if (window.va) window.va('event', { name: name, data: data || {} }); } catch (e) {}
   }
   function page() { return location.pathname; }
+  document.addEventListener('portfolio:lead', function () {
+    send('Enquiry accepted', {from: page()});
+  });
   document.addEventListener('click', function (e) {
     var el = e.target.closest && e.target.closest('a, button');
     if (!el) return;
-    var href = el.getAttribute('href') || '';
+    if (el.id === 'resume-print') return send('Resume print', {from: page()});
+    if (!el.hasAttribute('href')) {
+      if (el.id === 'search-toggle' || el.id === 'mobile-search') send('Ask chat opened', {from: page()});
+      return;
+    }
+    var href = el.getAttribute('href');
     var text = (el.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60);
-    if (href.indexOf('mailto:') === 0) return send('Email click', { from: page(), label: text });
+    if (href.indexOf('mailto:') === 0) return send('Email click', { from: page() });
     var destination;
-    try { destination = new URL(href, location.href); } catch (e) { destination = null; }
+    try { destination = new URL(href, document.baseURI); } catch (e) { destination = null; }
     if (destination && destination.origin === location.origin && /^\/contact\/?$/.test(destination.pathname)) return send('Start project click', { from: page(), label: text });
     if (destination && destination.origin === location.origin && /^\/services\/?$/.test(destination.pathname)) return send('Services click', { from: page(), label: text });
     if (destination && destination.origin === location.origin && /^\/blog\/?$/.test(destination.pathname)) return send('Blog index click', { from: page(), label: text });
@@ -22,7 +46,6 @@
       var slug = href.replace(/\/$/, '').split('/').pop();
       return send('Case study click', { project: slug, from: page() });
     }
-    if (el.id === 'search-toggle' || el.id === 'mobile-search') return send('Ask chat opened', { from: page() });
     if (destination && /^https?:$/.test(destination.protocol) && destination.hostname !== location.hostname) {
       return send('Outbound click', { host: destination.hostname, from: page() });
     }

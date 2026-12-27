@@ -85,13 +85,15 @@ const next = [
     form.addEventListener('submit', async (event) => {
       if (!window.fetch || !window.FormData) return; // plain POST still works
       event.preventDefault();
+      if (button.disabled) return;
       const data = new FormData(form);
       const needs = data.getAll('needs'); data.delete('needs'); if (needs.length) data.append('needs', needs.join(', '));
       button.disabled = true; label.textContent = 'Sending…'; status.textContent = ''; delete status.dataset.state;
       try {
         const res = await fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), { method: 'POST', headers: { Accept: 'application/json' }, body: data });
         const body = await res.json().catch(() => ({}));
-        if (!res.ok || String(body.success) === 'false') throw new Error(body.message || 'failed');
+        if (!res.ok || String(body.success) !== 'true') throw new Error(body.message || 'failed');
+        if (!data.get('_honey')) document.dispatchEvent(new Event('portfolio:lead'));
         form.reset(); label.textContent = 'Sent'; status.dataset.state = 'ok';
         setTimeout(() => { button.disabled = false; label.textContent = 'Send'; }, 4000);
         status.textContent = 'Thanks, your message is on its way. I’ll reply by email.';
