@@ -1,5 +1,4 @@
 ---
-import Remix from '../components/Remix.astro';
 import Packages from '../components/Packages.astro';
 import Portfolio from '../layouts/Portfolio.astro';
 import ServiceQuestions from '../components/ServiceQuestions.astro';
@@ -21,8 +20,8 @@ const paths = [
     <nav aria-label="Services">
       {paths.map(([slug,kind,title,copy],i)=>
         <a href={'/'+slug+'/'}>
-          <div class="index-label">0{i+1} &nbsp; / &nbsp; {kind}<Remix name="arrow-right-up" size={21}/></div>
-          <i class="ri-art"><Remix name={['rocket-2','pen-nib','window','film'][i]} size="65%"/></i>
+          <div class="index-label">0{i+1} &nbsp; / &nbsp; {kind}<span aria-hidden="true">↗</span></div>
+          <i aria-hidden="true" class={slug}></i>
           <div class="action">{title}</div>
           <div class="copy">{copy}</div>
         </a>
@@ -72,5 +71,4 @@ const paths = [
   .index nav i{grid-row:2;width:85%;justify-self:end}
   .index .copy{grid-column:1/-1}
  }
- .index nav .ri-art{background:none;display:grid;place-items:center;color:var(--blue)}
 </style>
