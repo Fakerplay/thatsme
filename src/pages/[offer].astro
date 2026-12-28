@@ -1,7 +1,9 @@
 ---
+import Packages from '../components/Packages.astro';
 import Portfolio from '../layouts/Portfolio.astro';
 import IdentityFaq from '../components/IdentityFaq.astro';
 import { offers } from '../lib/launch-services.js';
+import { packageCatalog, checkpoints } from '../lib/packages.js';
 import { origin } from '../lib/seo.js';
 import { faqSchema } from '../lib/identity-faq.js';
 import data from '../data/portfolio.json';
@@ -21,7 +23,7 @@ const faq = [
   {question:detail.extra[0],answer:detail.extra[1]},
   {question: 'How is the fee decided?', answer: 'I quote each project individually. Send your brief and target date. We’ll agree on deliverables, revision rounds, timing and the fee in writing before work starts.'}
 ];
-const service = {'@context':'https://schema.org','@type':'Service',url,name:info.name,description:info.intro,provider:{'@id':origin+'#practice'}};
+const service = {'@context':'https://schema.org','@type':'Service',hasOfferCatalog:packageCatalog(Astro.params.offer,origin),url,name:info.name,description:info.intro,provider:{'@id':origin+'#practice'}};
 ---
 <Portfolio page="services" route={route} title={info.name+' — Studio Shubham'} description={info.intro} structuredData={[service,faqSchema(url,faq)]}>
   <article class="offer">
@@ -33,7 +35,7 @@ const service = {'@context':'https://schema.org','@type':'Service',url,name:info
         <p class="deck">{info.intro}</p>
         <div class="actions">
           <a class="inquire" href={contact}>Discuss your project <span aria-hidden="true">↗</span></a>
-          <a class="more" href={'/'+route+'#scope'}>Explore the scope ↓</a>
+          <a class="more" href={'/'+route+'#packages'}>Compare packages ↓</a>
         </div>
       </div>
       <figure>
@@ -41,6 +43,7 @@ const service = {'@context':'https://schema.org','@type':'Service',url,name:info
         <figcaption>{info.caption}</figcaption>
       </figure>
     </header>
+    <Packages slug={Astro.params.offer} />
     <section id="scope" class="block">
       <p class="label">01 &nbsp; / &nbsp; Deliverables</p>
       <h2>What we can make together</h2>
@@ -63,8 +66,15 @@ const service = {'@context':'https://schema.org','@type':'Service',url,name:info
         </figure>)}
       </div>
     </section>
+    <section class="block roadmap">
+      <div><p class="label">03 &nbsp; / &nbsp; Process</p><h2>What you’ll review</h2></div>
+      <ol>{checkpoints[Astro.params.offer].map((step,i)=><li>
+        <strong>{['The brief','The direction','The handover'][i]}</strong>
+        <p>{step}</p>
+      </li>)}</ol>
+    </section>
     <section class="block approach">
-      <div><p class="label">03 &nbsp; / &nbsp; Working together</p><h2>Where to begin</h2><p>{detail.brief}</p><a class="inquire" href={contact}>Send a brief <span aria-hidden="true">↗</span></a></div>
+      <div><p class="label">04 &nbsp; / &nbsp; Working together</p><h2>Where to begin</h2><p>{detail.brief}</p><a class="inquire" href={contact}>Send a brief <span aria-hidden="true">↗</span></a></div>
       <div>{info.sections.map(([heading, copy]) => (
         <details class="method"><summary>{heading}</summary><p>{copy}</p></details>
       ))}</div>
@@ -107,6 +117,12 @@ const service = {'@context':'https://schema.org','@type':'Service',url,name:info
   .pair figure img{aspect-ratio:4/3;object-fit:contain;background:#f0efec}
   .approach{align-items:start;grid-template-columns: .8fr 1.2fr;gap:10%;border-bottom:var(--rule)}
   .approach .inquire{margin-top:26px}
+  .roadmap{display:grid;grid-template-columns:34% 1fr;gap:7%}
+  .roadmap ol{list-style:none;margin:0;padding:0}
+  .roadmap li{display:grid;grid-template-columns:26% 1fr;gap:22px}
+  .roadmap li+li{margin-top:22px;border-top:var(--rule);padding-top:22px}
+  .roadmap strong{font-size:17px;font-weight:500;line-height:1.6;color:var(--blue)}
+  @media(max-width:830px){.roadmap,.roadmap li{grid-template-columns:1fr;gap:8px}.roadmap{gap:32px}}
   .method+.method{border-top:var(--rule);margin-top:30px;padding-top:30px}
   .method summary{font-size:20px;cursor:pointer;display:flex;justify-content:space-between;gap:16px}
   .method summary::after{content:"+";color:var(--blue)}

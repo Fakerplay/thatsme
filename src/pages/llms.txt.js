@@ -33,7 +33,7 @@ Works remotely with teams in the US, Australia and India.
 ${Object.entries(offers).map(([slug,info]) => '- ['+info.name+']('+origin+slug+'/): '+info.intro).join('\n')}
 
 - How a project starts: a short brief with the context, the audience, what is needed and any dates in view. Deliverables, timeline and fee are agreed in writing before work begins.
-- Fees follow the scope; there are no fixed packages. A free brand or website audit is available as a first step.
+- [Compare launch packages](${origin}services/#packages): Brand + website, Complete launch, or Website + film. Packages are starting points with custom scopes and quotes. A free brand or website audit is available as a first step.
 
 ## Free tools
 - [Free tools for wealth and advisory firms](${origin}tools/): two free downloads, each with sample questions on the page

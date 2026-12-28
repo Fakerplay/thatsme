@@ -1,8 +1,10 @@
 ---
+import Packages from '../components/Packages.astro';
 import Portfolio from '../layouts/Portfolio.astro';
 import ServiceQuestions from '../components/ServiceQuestions.astro';
 import LaunchWalkthrough from '../components/LaunchWalkthrough.astro';
 import art from '../images/organic.webp';
+import { packageCatalog } from '../lib/packages.js';
 import { origin } from '../lib/seo.js';
 import { faqSchema } from '../lib/identity-faq.js';
 import { serviceQuestions } from '../lib/service-questions.js';
@@ -17,7 +19,7 @@ const schema = [...services,
   ['launch','startup-launch','Startup branding and website design',launch],
   ['finance','fintech-design',finance,'Design for fintech and wealth management teams.']
 ].map(([,slug,name,description])=>({
-  '@type':'Service', name, description, url:new URL(slug+'/',origin).href,provider:{'@id':origin+'#practice'}
+  '@type':'Service', name, description, ...(slug==='startup-launch'?{hasOfferCatalog:packageCatalog(slug,origin)}:{}), url:new URL(slug+'/',origin).href,provider:{'@id':origin+'#practice'}
 }));
 ---
 <Portfolio page="services" route="services/" title="Branding, Website Design & SaaS Demo Videos — Studio Shubham" description="Hire Shubham Shinde for brand identity, landing pages, website redesigns and product videos for B2B SaaS, fintech and wealth management teams." structuredData={[...schema,faqSchema(new URL('services/',origin).href, serviceQuestions)]}>
@@ -26,6 +28,7 @@ const schema = [...services,
       <div>
         <h1>Branding, websites<br/><em>&amp; product videos.</em></h1>
         <p>I’m Shubham, an independent designer working with B2B SaaS, fintech and wealth management teams.</p>
+        <a class="see-packages" href="/services/#packages">Compare launch packages ↓</a>
       </div>
       <div class="garden" aria-hidden="true"><i class="mark cactus"></i><i class="mark arch"></i></div>
     </section>
@@ -39,12 +42,7 @@ const schema = [...services,
       )}
     </nav>
     <LaunchWalkthrough />
-    <section class="handoff">
-      <h2>What you take away</h2>
-      <div><h3>For your brand</h3><p>Logo files for print and web, colour values and a short guide showing how to use them together.</p></div>
-      <div><h3>For your website</h3><p>Responsive Figma layouts for your developers or a live Framer site with a walkthrough of how to make edits.</p></div>
-      <div><h3>For your launch</h3><p>A finished product video, with versions for your homepage or social channels agreed in the brief.</p></div>
-    </section>
+    <Packages overview />
     <section class="all">
       <i class="mark sun" aria-hidden="true"></i>
       <div><h2>Have a launch date in mind?</h2><p>Send your date and a rough demo. I’ll suggest a scope, schedule and fee.</p></div>
@@ -57,6 +55,7 @@ const schema = [...services,
 <style>
   .paper{max-width:1140px;width:88%;margin:0 auto;color:#191913;--rule:1px solid #24190442;--accent:#172cb3}
   .paper a{color:inherit;text-decoration:none}
+  .paper .see-packages{display:inline-block;margin-top:20px;color:var(--accent);text-underline-offset:5px;text-decoration:underline}
   .paper .mark{display:block;background-image:var(--sheet);background-size:300% 200%;background-repeat:no-repeat;aspect-ratio:1;width:100px;mix-blend-mode:multiply}
   .letter,.all,.footnote{display:flex;align-items:center;justify-content:space-between;gap:34px}
   .letter{padding:clamp(56px,6vw,98px) 0;display:grid;grid-template-columns:60% 36%;gap:4%}
@@ -77,12 +76,8 @@ const schema = [...services,
   .paper nav .title{font-size:clamp(20px,8.45cqw,30px)!important;line-height:1.25!important}
   .paper nav .mark{margin-left:-10px}
   .title span{font:16px Arial,sans-serif;color:var(--accent)}
-  .handoff{border-block:var(--rule);padding:48px 0 54px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px 4%}
-  .paper .handoff h2{grid-column:1/-1;margin:0 0 8px}
-  .handoff h3{font-size:24px;margin:0 0 10px}
-  .handoff p{margin:0}
-  .all{padding:48px 0}
-  @media(max-width:910px){.handoff{grid-template-columns:1fr}}
+  .all{padding:48px 0;border-top:var(--rule)}
+
   .all div{flex:1}
   .all h2,.all p{margin:0 0 8px}
   .paper .all a{background:var(--accent);color:white;padding:16px 22px}

@@ -1,6 +1,7 @@
 ---
 // Contact page, built on the homepage's system: off-white page, centred serif headline, the same blue and outline buttons,
 // a hairline grid for the details, and the client quotes band. Styles live in assets/studio-refresh.css (.sr-contact-*).
+import { packages, topics } from '../lib/packages.js';
 import Portfolio from '../layouts/Portfolio.astro';
 import Testimonials from '../components/Testimonials.astro';
 import { readFileSync } from 'node:fs';
@@ -40,6 +41,14 @@ const next = [
         <label class="sr-field"><span>Company</span><input name="company" type="text" autocomplete="organization" /></label>
         <label class="sr-field"><span>Website <em>(optional)</em></span><input name="website" type="url" inputmode="url" placeholder="https://" /></label>
       </div>
+      <label class="sr-field package-choice"><span>Package (optional)</span>
+        <select name="package">
+          <option value="">Custom brief or help me choose</option>
+          {Object.entries(packages).map(([slug,list])=><optgroup label={topics[slug]}>
+            {list.map(([id,name,,,needs])=><option data-id={id} data-service={slug} data-needs={needs.join('|')} value={name}>{name}</option>)}
+          </optgroup>)}
+        </select>
+      </label>
       <fieldset class="sr-field sr-choices">
         <legend>What do you need?</legend>
         <div>
@@ -98,6 +107,29 @@ const next = [
       source.value = service;
       form.append(source);
     }
+    const packageSelect = form.elements.namedItem('package');
+    const requested = new URLSearchParams(location.search).get('package');
+    const matched = Array.from(packageSelect.options).find(o => o.dataset.service === service && o.dataset.id === requested);
+    const needsInputs = Array.from(form.querySelectorAll('[name="needs"]'));
+    function suggestNeeds(initial) {
+      const suggested = packageSelect.selectedOptions[0]?.dataset.needs?.split('|') || [];
+      for (const input of needsInputs) {
+        if (initial) input.defaultChecked = suggested.includes(input.value);
+        if (initial || input.dataset.auto === 'yes' || !input.checked) {
+          input.checked = suggested.includes(input.value);
+          input.dataset.auto = input.checked ? 'yes' : 'no';
+        }
+      }
+    }
+    if (matched) {
+      matched.defaultSelected = true;
+      suggestNeeds(true);
+    }
+    for (const input of needsInputs) {
+      if (input.defaultChecked) input.dataset.auto = 'yes';
+      input.addEventListener('change', () => { input.dataset.auto = 'no'; });
+    }
+    packageSelect.addEventListener('change', () => suggestNeeds(false));
     const status = form.querySelector('.sr-form-status');
     const button = form.querySelector('button[type=submit]');
     const label = button.querySelector('.btn-label');
@@ -127,7 +159,11 @@ const next = [
 
   <section class="sr-contact-more" aria-label="More about the studio">
     <a href="/work/">See selected work</a>
-    <a href="/services/">See the four services</a>
+    <a href="/services/">Explore design services</a>
     <a href="/about/">Read how I work</a>
   </section>
 </Portfolio>
+
+<style>
+  .package-choice select{font:inherit;color:inherit;background:transparent;width:100%;max-width:100%;padding:14px 10px;border:1px solid #1919134a;border-radius:0}
+</style>
