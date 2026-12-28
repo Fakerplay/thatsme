@@ -6,25 +6,25 @@ import { origin } from '../lib/seo.js';
 import { faqSchema } from '../lib/identity-faq.js';
 import { serviceQuestions } from '../lib/service-questions.js';
 const services = [
-  ['brand-identity','brand-identity','Brand identity','I’ll design a mark that works as a tiny app icon or on a big sign, then pair it with colours and type your team can use.'],
-  ['website-design','framer-websites','Websites','We’ll decide what a visitor should see first. I’ll design the pages in Figma or build a site you can edit in Framer.'],
-  ['motion','saas-launch-films','Launch films','Show me the part of your product you love to demo. I’ll turn it into a short film that makes sense with the sound off.']
+  ['brand-identity','brand-identity','Logo & brand identity','Get a logo, colour palette, typography and brand guidelines your team can use across your website, pitch deck and social posts.'],
+  ['website-design','framer-websites','Framer web design','Launch a new landing page or redesign your website. I can build it in Framer or hand off responsive Figma files to your developers.'],
+  ['motion','saas-launch-films','SaaS demo videos','Turn a screen recording into an animated product demo, a launch video or a silent loop for your homepage.']
 ];
-const launch = 'I design the brand, website and launch film together, from one brief and one timeline.';
-const finance = 'Fintech and wealth management design';
+const launch = 'Get your logo, landing page and product launch video from one designer, with a custom quote for the whole project.';
+const finance = 'Website design for fintech and wealth management firms';
 const schema = [...services,
-  ['launch','startup-launch','Complete startup launch',launch],
+  ['launch','startup-launch','Startup branding and website design',launch],
   ['finance','fintech-design',finance,'Design for fintech and wealth management teams.']
 ].map(([,slug,name,description])=>({
   '@type':'Service', name, description, url:new URL(slug+'/',origin).href,provider:{'@id':origin+'#practice'}
 }));
 ---
-<Portfolio page="services" route="services/" title="Brand, Web & SaaS Launch Film Services — Studio Shubham" description="Hire Shubham Shinde for brand identity, Figma design, Framer websites and product films for B2B SaaS, fintech and wealth management teams." structuredData={[...schema,faqSchema(new URL('services/',origin).href, serviceQuestions)]}>
+<Portfolio page="services" route="services/" title="Branding, Framer Web Design & SaaS Demo Videos — Studio Shubham" description="Hire Shubham Shinde for brand identity, Figma design, Framer websites and product films for B2B SaaS, fintech and wealth management teams." structuredData={[...schema,faqSchema(new URL('services/',origin).href, serviceQuestions)]}>
   <div class="paper" style={'--sheet:url('+art.src+')'}>
     <section class="letter">
       <div>
-        <h1>From first sketch<br/><em>to launch day.</em></h1>
-        <p>I design brands, websites and launch films for B2B SaaS, fintech and wealth management teams.</p>
+        <h1>Branding, websites<br/><em>&amp; product videos.</em></h1>
+        <p>I’m Shubham, an independent designer working with B2B SaaS, fintech and wealth management teams.</p>
       </div>
       <div class="garden" aria-hidden="true"><i class="mark cactus"></i><i class="mark arch"></i></div>
     </section>
@@ -39,8 +39,8 @@ const schema = [...services,
     </nav>
     <section class="all" id="launch">
       <i class="mark sun" aria-hidden="true"></i>
-      <div><h2>Launching from scratch?</h2><p>{launch}</p></div>
-      <a href="/startup-launch/">Plan a full launch ↗</a>
+      <div><h2>Startup branding &amp; website design</h2><p>{launch}</p></div>
+      <a href="/startup-launch/">Explore the launch package ↗</a>
     </section>
     <ServiceQuestions />
     <div class="footnote" id="art-direction"><a href="/fintech-design/">{finance} ↗</a><a href="/contact/">Tell me about your idea ↗</a></div>
@@ -51,38 +51,41 @@ const schema = [...services,
   .paper a{color:inherit;text-decoration:none}
   .paper .mark{display:block;background-image:var(--sheet);background-size:300% 200%;background-repeat:no-repeat;aspect-ratio:1;width:100px;mix-blend-mode:multiply}
   .letter,.all,.footnote{display:flex;align-items:center;justify-content:space-between;gap:34px}
-  .letter{padding:clamp(56px,6vw,98px) 3%}
-  .paper h1{font-size:clamp(44px,5.3vw,84px)!important;letter-spacing:0em!important;line-height:1.14!important;margin:0}
+  .letter{padding:clamp(56px,6vw,98px) 0;display:grid;grid-template-columns:60% 36%;gap:4%}
+  .paper h1{font-size:clamp(36px,5.35vw,69px)!important;letter-spacing:0em!important;line-height:1.14!important;margin:0}
   .paper em{font-family:inherit;color:var(--accent);font-weight:400}
   .paper p,.copy{font-size:17px;line-height:1.55;color:#403c36;text-wrap:pretty}
   .letter p{font-size:20px;max-width:39ch;margin:28px 0 0}
-  .garden{position:relative;width:38%;margin-right:3%;flex-shrink:0}
+  .garden{position:relative;width:100%;flex-shrink:0}
   .garden .cactus{width:83%;margin-left:auto;transform:rotate(3deg)}
   .garden .arch{position:absolute;width:34%;left:0;bottom:0;background-position:100% 100%;transform:rotate(-5deg)}
-  .paper nav{display:grid;grid-template-columns:repeat(3,1fr);gap:6%;border-block:var(--rule);padding:48px 0 58px}
-  .paper nav a{display:block;scroll-margin-top:110px}
+  .paper nav{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;border-block:var(--rule);padding:48px 0 58px}
+  .paper nav a{display:block;container-type:inline-size;scroll-margin-top:110px}
   .brand-identity{background-position:100% 0}
   .website-design{background-position:0 100%}
   .motion{background-position:50% 100%}
   .sun{background-position:50% 0;flex:none}
   .paper .title,.paper h2{font:400 clamp(28px,2.6vw,38px)/1.15 var(--sr-serif,Georgia,serif)!important;letter-spacing:-.01em!important;display:block;margin:16px 0 12px}
-  .title span{font:20px Arial,sans-serif;color:var(--accent)}
+  .paper nav .title{font-size:clamp(20px,8.45cqw,30px)!important;line-height:1.25!important}
+  .paper nav .mark{margin-left:-10px}
+  .title span{font:16px Arial,sans-serif;color:var(--accent)}
   .all{padding:48px 0}
   .all div{flex:1}
   .all h2,.all p{margin:0 0 8px}
   .paper .all a{background:var(--accent);color:white;padding:16px 22px}
   .footnote{border-top:var(--rule);padding:26px 0 56px;font-size:16px}
   .paper a:hover .title,.footnote a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:5px}
-  @media(max-width:800px){
-    .letter{padding:38px 0;flex-direction:column-reverse;text-align:center;gap:14px}
-    .garden{width:152px}
-    .paper h1{font-size:clamp(30px,10.3vw,62px)!important}
+  @media(max-width:910px){
+    .letter{padding:38px 0;display:flex;flex-direction:column-reverse;text-align:left;align-items:start;gap:14px}
+    .garden{width:128px}
+    .paper h1{font-size:clamp(26px,8.85vw,60px)!important}
     .letter p{font-size:17px;margin-top:18px}
     .paper nav{grid-template-columns:1fr;gap:32px;padding:32px 0}
-    .paper nav a{display:grid;grid-template-columns:64px 1fr;gap:9px 16px;align-items:center}
-    .paper nav .mark{width:64px}
+    .paper nav a{display:grid;grid-template-columns:1fr 56px;gap:8px 4px;align-items:center}
+    .paper nav .mark{width:56px;grid-column:2;grid-row:1;margin:0}
+    .paper nav .title{grid-row:1;grid-column:1;font-size:clamp(19px,6.25vw,30px)!important}
     .paper .title{margin:0}
     .copy{grid-column:1/-1;font-size:16px}
-    .all,.footnote{flex-direction:column;gap:16px;text-align:center}
+    .all,.footnote{flex-direction:column;gap:16px;text-align:left;align-items:start}
   }
 </style>
