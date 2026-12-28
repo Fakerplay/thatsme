@@ -6,16 +6,18 @@ export const offers = {
     sections: [
       ['What should buyers remember?', 'For a sales team, “AI copilot” is abstract. Seeing the next follow-up appear beside an account makes the benefit concrete. We’ll find that moment in your product and use it to open the story.', 'See the WizCRM case study', 'project/wizcrm'],
       ['A visual identity you can reuse', 'We can start with your existing brand or develop a mark, type system and palette. I test them on the first screen of the site and a frame from the film before we settle on a direction.', 'Explore brand identity', 'brand-identity'],
-      ['A site your team can take over', 'I can hand editable Figma designs to your engineers or build and publish the site in Framer. We’ll agree on the pages, forms and editing needs before the build.', 'Compare delivery options', 'framer-websites'],
+      ['A site your team can take over', 'I can hand editable Figma designs to your engineers or build and publish the site in Framer. We’ll agree on the pages, forms and editing needs before the build.', 'Compare delivery options', 'website-design'],
       ['The product in motion', 'I turn the chosen workflow into a storyboard and short film. A silent homepage loop and a narrated product walkthrough need different cuts. We’ll choose the right version for each channel.', 'Explore product films', 'saas-launch-films']
     ],
     question: 'Can we start with just the website?', answer: 'Yes. Bring your existing brand and any product material you have. We can design the website first and scope motion separately.'
   },
-  'framer-websites': {
-    name: 'Figma and Framer websites', headline: 'Who will update your site after launch?',
-    intro: 'If your engineers own the site, I’ll design it in Figma. If your marketing team needs to publish changes themselves, I can take it live in Framer.',
+  'website-design': {
+    name: 'Website design, landing pages and redesigns', headline: 'A website built around your buyer’s next step.',
+    intro: 'I design landing pages, multi-page marketing sites and website redesigns. We can work with your existing platform and development team or launch a new site in Framer.',
     image: 'daulat', caption: 'Daulat · Wealth management website', project: 'daulat',
     sections: [
+      ['A landing page for one offer', 'For a product launch or campaign, we’ll focus the page on a single audience, show the product in use and give visitors one clear action.'],
+      ['A new website or a redesign', 'We’ll map the pages buyers need, from the homepage and product pages to pricing and contact. For a redesign, I’ll review your current site first so we keep what works.'],
       ['Figma for your developers', 'We’ll map the page around one decision, like requesting a demo. The handoff covers editable layouts, responsive behaviour, component states and the assets your team needs to build.', 'See a SaaS website', 'project/wizcrm'],
       ['Framer for your team', 'I build responsive pages and test the enquiry path. If you publish frequently, we can set up a CMS for articles or case studies and walk through how to edit, preview and publish a change.', 'See the full launch process', 'startup-launch']
     ],

@@ -4,8 +4,8 @@ export const serviceQuestions = [
     answer: 'Yes. I’m Shubham Shinde, the designer behind Studio Shubham. I work directly with founders and marketing teams on brand identity, website design and product films. You can hire me for any one of those or combine them in a single brief.'
   },
   {
-    question: 'Will I get Figma files or a live Framer website?',
-    answer: 'You can choose either. If you have developers, I’ll hand over editable Figma layouts and build notes. If you want to publish and update the site yourself, I can build it in Framer and show you how to edit it.'
+    question: 'Can you redesign my site without changing platforms?',
+    answer: 'Yes. I can design around your current CMS and hand responsive Figma files to your developers for implementation. If you want me to handle the build too, I offer Framer development.'
   },
   {
     question: 'Can you make a launch film from a screen recording?',

@@ -29,7 +29,7 @@ Works remotely with teams in the US, Australia and India.
 - Self-initiated concepts such as [Solace](${origin}project/solace/), [Solaris](${origin}project/solaris/) and [The Vibe Collective](${origin}project/vibe/) are labelled as concepts, not client commissions.
 
 ## Services
-- [Studio Shubham design services](${origin}services/): Brand identity, Figma handoff, Framer development and product films. Custom quotes for individual services or a complete launch.
+- [Studio Shubham design services](${origin}services/): Brand identity, website design, landing pages, redesigns and product films. Custom quotes for individual services or a complete launch.
 ${Object.entries(offers).map(([slug,info]) => '- ['+info.name+']('+origin+slug+'/): '+info.intro).join('\n')}
 
 - How a project starts: a short brief with the context, the audience, what is needed and any dates in view. Deliverables, timeline and fee are agreed in writing before work begins.

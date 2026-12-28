@@ -12,7 +12,7 @@ export const details = {
     brief: 'Send a demo recording, your launch date and the action you want a visitor to take.',
     extra: ['Our product is changing. When should we start?', 'We can agree on the story and page structure while the interface evolves. Before animating, we’ll confirm which screens are stable so revisions stay manageable.']
   },
-  'framer-websites': {
+  'website-design': {
     scope: [
       ['compasses','Page planning','A sitemap, a rough layout for each page type and a list of the copy and images we need.'],
       ['window','Responsive design','Desktop and mobile Figma layouts, reusable sections and notes for interactive states.'],
@@ -22,7 +22,7 @@ export const details = {
     note: 'On Daulat’s site, the same illustration language carries through to mobile. The order of the content matters as much as the size of the type. These are examples of responsive design.',
     pair: [['daulat-case-mobile','Daulat on mobile','daulat'],['daulat-case-illustrations','The illustrations behind the pages','daulat']],
     brief: 'Share your current URL, the pages you need and who will update them.',
-    extra: ['Can I start in Figma and decide on a build later?', 'Yes. I can hand over the design files first. If you choose Framer later, I’ll scope the build against the approved layouts, integrations and CMS needs.']
+    extra: ['Do I need to switch to Framer?', 'No. I can work within the constraints of your existing site and deliver Figma designs to your developers. If you need a design and build together, I can publish the site in Framer.']
   },
   'saas-launch-films': {
     scope: [

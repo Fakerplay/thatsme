@@ -1,13 +1,14 @@
 ---
 import Portfolio from '../layouts/Portfolio.astro';
 import ServiceQuestions from '../components/ServiceQuestions.astro';
+import LaunchWalkthrough from '../components/LaunchWalkthrough.astro';
 import art from '../images/organic.webp';
 import { origin } from '../lib/seo.js';
 import { faqSchema } from '../lib/identity-faq.js';
 import { serviceQuestions } from '../lib/service-questions.js';
 const services = [
   ['brand-identity','brand-identity','Logo & brand identity','Get a logo, colour palette, typography and brand guidelines your team can use across your website, pitch deck and social posts.'],
-  ['website-design','framer-websites','Framer web design','Launch a new landing page or redesign your website. I can build it in Framer or hand off responsive Figma files to your developers.'],
+  ['website-design','website-design','Website design','From a single landing page to a full marketing website, I design new sites and redesign existing ones around what visitors need to do next.'],
   ['motion','saas-launch-films','SaaS demo videos','Turn a screen recording into an animated product demo, a launch video or a silent loop for your homepage.']
 ];
 const launch = 'Get your logo, landing page and product launch video from one designer, with a custom quote for the whole project.';
@@ -19,7 +20,7 @@ const schema = [...services,
   '@type':'Service', name, description, url:new URL(slug+'/',origin).href,provider:{'@id':origin+'#practice'}
 }));
 ---
-<Portfolio page="services" route="services/" title="Branding, Framer Web Design & SaaS Demo Videos — Studio Shubham" description="Hire Shubham Shinde for brand identity, Figma design, Framer websites and product films for B2B SaaS, fintech and wealth management teams." structuredData={[...schema,faqSchema(new URL('services/',origin).href, serviceQuestions)]}>
+<Portfolio page="services" route="services/" title="Branding, Website Design & SaaS Demo Videos — Studio Shubham" description="Hire Shubham Shinde for brand identity, landing pages, website redesigns and product videos for B2B SaaS, fintech and wealth management teams." structuredData={[...schema,faqSchema(new URL('services/',origin).href, serviceQuestions)]}>
   <div class="paper" style={'--sheet:url('+art.src+')'}>
     <section class="letter">
       <div>
@@ -37,13 +38,20 @@ const schema = [...services,
         </a>
       )}
     </nav>
-    <section class="all" id="launch">
+    <LaunchWalkthrough />
+    <section class="handoff">
+      <h2>What you take away</h2>
+      <div><h3>For your brand</h3><p>Logo files for print and web, colour values and a short guide showing how to use them together.</p></div>
+      <div><h3>For your website</h3><p>Responsive Figma layouts for your developers or a live Framer site with a walkthrough of how to make edits.</p></div>
+      <div><h3>For your launch</h3><p>A finished product video, with versions for your homepage or social channels agreed in the brief.</p></div>
+    </section>
+    <section class="all">
       <i class="mark sun" aria-hidden="true"></i>
-      <div><h2>Startup branding &amp; website design</h2><p>{launch}</p></div>
-      <a href="/startup-launch/">Explore the launch package ↗</a>
+      <div><h2>Have a launch date in mind?</h2><p>Send your date and a rough demo. I’ll suggest a scope, schedule and fee.</p></div>
+      <a href="/contact/?service=startup-launch">Send a brief ↗</a>
     </section>
     <ServiceQuestions />
-    <div class="footnote" id="art-direction"><a href="/fintech-design/">{finance} ↗</a><a href="/contact/">Tell me about your idea ↗</a></div>
+    <div class="footnote" id="art-direction"><a href="/fintech-design/">{finance} ↗</a><a href="/contact/">Contact the studio ↗</a></div>
   </div>
 </Portfolio>
 <style>
@@ -69,7 +77,12 @@ const schema = [...services,
   .paper nav .title{font-size:clamp(20px,8.45cqw,30px)!important;line-height:1.25!important}
   .paper nav .mark{margin-left:-10px}
   .title span{font:16px Arial,sans-serif;color:var(--accent)}
+  .handoff{border-block:var(--rule);padding:48px 0 54px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px 4%}
+  .paper .handoff h2{grid-column:1/-1;margin:0 0 8px}
+  .handoff h3{font-size:24px;margin:0 0 10px}
+  .handoff p{margin:0}
   .all{padding:48px 0}
+  @media(max-width:910px){.handoff{grid-template-columns:1fr}}
   .all div{flex:1}
   .all h2,.all p{margin:0 0 8px}
   .paper .all a{background:var(--accent);color:white;padding:16px 22px}
