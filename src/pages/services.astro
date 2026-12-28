@@ -1,4 +1,5 @@
 ---
+import Remix from '../components/Remix.astro';
 import Packages from '../components/Packages.astro';
 import Portfolio from '../layouts/Portfolio.astro';
 import ServiceQuestions from '../components/ServiceQuestions.astro';
@@ -35,8 +36,8 @@ const schema = [...services,
     <nav aria-label="Services">
       {services.map(([id,slug,title,copy])=>
         <a id={id} href={'/'+slug+'/'}>
-          <i aria-hidden="true" class={'mark '+id}></i>
-          <h2 class="title">{title} <span aria-hidden="true">↗</span></h2>
+          <div class="glyph"><Remix name={{'brand-identity':'pen-nib','website-design':'window',motion:'film'}[id]} size={42}/></div>
+          <h2 class="title">{title} <span><Remix name="arrow-right-up" size={18}/></span></h2>
           <span class="copy">{copy}</span>
         </a>
       )}
@@ -44,7 +45,7 @@ const schema = [...services,
     <LaunchWalkthrough />
     <Packages overview />
     <section class="all">
-      <i class="mark sun" aria-hidden="true"></i>
+      <div class="glyph"><Remix name="calendar-event" size={42}/></div>
       <div><h2>Have a launch date in mind?</h2><p>Send your date and a rough demo. I’ll suggest a scope, schedule and fee.</p></div>
       <a href="/contact/?service=startup-launch">Send a brief ↗</a>
     </section>
@@ -74,11 +75,11 @@ const schema = [...services,
   .sun{background-position:50% 0;flex:none}
   .paper .title,.paper h2{font:400 clamp(28px,2.6vw,38px)/1.15 var(--sr-serif,Georgia,serif)!important;letter-spacing:-.01em!important;display:block;margin:16px 0 12px}
   .paper nav .title{font-size:clamp(20px,8.45cqw,30px)!important;line-height:1.25!important}
-  .paper nav .mark{margin-left:-10px}
+  .glyph{color:var(--accent)}
   .title span{font:16px Arial,sans-serif;color:var(--accent)}
   .all{padding:48px 0;border-top:var(--rule)}
 
-  .all div{flex:1}
+  .all div:not(.glyph){flex:1}
   .all h2,.all p{margin:0 0 8px}
   .paper .all a{background:var(--accent);color:white;padding:16px 22px}
   .footnote{border-top:var(--rule);padding:26px 0 56px;font-size:16px}
@@ -90,7 +91,7 @@ const schema = [...services,
     .letter p{font-size:17px;margin-top:18px}
     .paper nav{grid-template-columns:1fr;gap:32px;padding:32px 0}
     .paper nav a{display:grid;grid-template-columns:1fr 56px;gap:8px 4px;align-items:center}
-    .paper nav .mark{width:56px;grid-column:2;grid-row:1;margin:0}
+    .paper nav .glyph{justify-self:end;grid-column:2;grid-row:1;margin:0}
     .paper nav .title{grid-row:1;grid-column:1;font-size:clamp(19px,6.25vw,30px)!important}
     .paper .title{margin:0}
     .copy{grid-column:1/-1;font-size:16px}

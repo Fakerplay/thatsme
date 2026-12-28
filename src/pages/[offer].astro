@@ -1,7 +1,8 @@
 ---
+import Remix from '../components/Remix.astro';
 import Packages from '../components/Packages.astro';
 import Portfolio from '../layouts/Portfolio.astro';
-import IdentityFaq from '../components/IdentityFaq.astro';
+import ServiceQuestions from '../components/ServiceQuestions.astro';
 import { offers } from '../lib/launch-services.js';
 import { packageCatalog, checkpoints } from '../lib/packages.js';
 import { origin } from '../lib/seo.js';
@@ -49,7 +50,7 @@ const service = {'@context':'https://schema.org','@type':'Service',hasOfferCatal
       <h2>What we can make together</h2>
       <div class="scope-grid">
         {detail.scope.map(([icon,title,copy])=><div>
-          <img class="symbol" src={'/assets/service-icons/'+icon+'-line.svg'} width="40" height="40" alt=""/>
+          <div class="symbol"><Remix name={icon} size={34}/></div>
           <h3>{title}</h3><p>{copy}</p>
         </div>)}
       </div>
@@ -76,11 +77,11 @@ const service = {'@context':'https://schema.org','@type':'Service',hasOfferCatal
     <section class="block approach">
       <div><p class="label">04 &nbsp; / &nbsp; Working together</p><h2>Where to begin</h2><p>{detail.brief}</p><a class="inquire" href={contact}>Send a brief <span aria-hidden="true">↗</span></a></div>
       <div>{info.sections.map(([heading, copy]) => (
-        <details class="method"><summary>{heading}</summary><p>{copy}</p></details>
+        <details class="method"><summary>{heading}<span class="toggle"><Remix name="add" size={22}/></span></summary><p>{copy}</p></details>
       ))}</div>
     </section>
+    <ServiceQuestions items={faq} />
   </article>
-  <IdentityFaq items={faq} title="Frequently asked questions" />
 </Portfolio>
 <style>
   .offer{max-width:1220px;width:90%;margin:auto;color:var(--sr-ink,#141412);--rule:1px solid #17171a30;--blue:var(--sr-blue,#2340e0)}
@@ -110,12 +111,12 @@ const service = {'@context':'https://schema.org','@type':'Service',hasOfferCatal
   .scope-grid>div{padding-inline:clamp(20px,3vw,52px);border-left:var(--rule)}
   .scope-grid>div:first-child{padding-left:0;border:none}
   .scope-grid>div:last-child{padding-right:0}
-  .offer .symbol{display:block;margin-bottom:26px}
+  .offer .symbol{color:var(--blue);display:block;margin-bottom:26px}
   .offer h3+p,.approach h2+p{margin:14px 0 0}
   .pair-intro,.pair{padding:0;grid-template-columns:1fr 1fr;align-items:end}
   .pair{margin-top:38px;gap:20px;align-items:start}
   .pair figure img{aspect-ratio:4/3;object-fit:contain;background:#f0efec}
-  .approach{align-items:start;grid-template-columns: .8fr 1.2fr;gap:10%;border-bottom:var(--rule)}
+  .approach{align-items:start;grid-template-columns: .8fr 1.2fr;gap:10%}
   .approach .inquire{margin-top:26px}
   .roadmap{display:grid;grid-template-columns:34% 1fr;gap:7%}
   .roadmap ol{list-style:none;margin:0;padding:0}
@@ -125,8 +126,6 @@ const service = {'@context':'https://schema.org','@type':'Service',hasOfferCatal
   @media(max-width:830px){.roadmap,.roadmap li{grid-template-columns:1fr;gap:8px}.roadmap{gap:32px}}
   .method+.method{border-top:var(--rule);margin-top:30px;padding-top:30px}
   .method summary{font-size:20px;cursor:pointer;display:flex;justify-content:space-between;gap:16px}
-  .method summary::after{content:"+";color:var(--blue)}
-  .method[open] summary::after{content:"−"}
   .method p{margin-top:14px}
   @media(max-width:830px){
     .offer{width:calc(100% - 44px)}
@@ -141,4 +140,6 @@ const service = {'@context':'https://schema.org','@type':'Service',hasOfferCatal
     .actions{gap:18px}
     .offer p{font-size:16px}
   }
+  .toggle{margin-left:auto;color:#192db5;flex:none}
+  details[open] .toggle{transform:rotate(45deg)}
 </style>
