@@ -15,8 +15,8 @@ const schema = services.map(([,slug,name,description])=>({
   <div class="paper" style={'--sheet:url('+art.src+')'}>
     <section class="letter">
       <div>
-        <h1>Bring me the<br/><em>rough idea.</em></h1>
-        <p>A sketch, a half-built product, a voice note. Whatever you have, we can start there.</p>
+        <h1>From first sketch<br/><em>to launch day.</em></h1>
+        <p>I’ll design your brand, build your website and turn your product demo into a film.</p>
       </div>
       <div class="garden" aria-hidden="true"><i class="mark cactus"></i><i class="mark arch"></i></div>
     </section>
@@ -43,7 +43,7 @@ const schema = services.map(([,slug,name,description])=>({
   .paper .mark{display:block;background-image:var(--sheet);background-size:300% 200%;background-repeat:no-repeat;aspect-ratio:1;width:100px;mix-blend-mode:multiply}
   .letter,.all,.footnote{display:flex;align-items:center;justify-content:space-between;gap:34px}
   .letter{padding:clamp(56px,6vw,98px) 3%}
-  .paper h1{font-size:clamp(64px,7vw,106px)!important;letter-spacing:-.06em!important;line-height:.99!important;margin:0}
+  .paper h1{font-size:clamp(44px,5.3vw,84px)!important;letter-spacing:0em!important;line-height:1.14!important;margin:0}
   .paper em{font-family:inherit;color:var(--accent);font-weight:400}
   .paper p,.copy{font-size:17px;line-height:1.55;color:#403c36;text-wrap:pretty}
   .letter p{font-size:20px;max-width:39ch;margin:28px 0 0}
@@ -56,7 +56,7 @@ const schema = services.map(([,slug,name,description])=>({
   .website-design{background-position:0 100%}
   .motion{background-position:50% 100%}
   .sun{background-position:50% 0;flex:none}
-  .paper .title,.paper h2{font:400 clamp(28px,2.6vw,38px)/1.15 var(--sr-serif,Georgia,serif)!important;letter-spacing:-.04em!important;display:block;margin:16px 0 12px}
+  .paper .title,.paper h2{font:400 clamp(28px,2.6vw,38px)/1.15 var(--sr-serif,Georgia,serif)!important;letter-spacing:-.01em!important;display:block;margin:16px 0 12px}
   .title span{font:20px Arial,sans-serif;color:var(--accent)}
   .all{padding:48px 0}
   .all div{flex:1}
@@ -67,7 +67,7 @@ const schema = services.map(([,slug,name,description])=>({
   @media(max-width:800px){
     .letter{padding:38px 0;flex-direction:column-reverse;text-align:center;gap:14px}
     .garden{width:152px}
-    .paper h1{font-size:clamp(45px,12vw,64px)!important}
+    .paper h1{font-size:clamp(30px,10.3vw,62px)!important}
     .letter p{font-size:17px;margin-top:18px}
     .paper nav{grid-template-columns:1fr;gap:32px;padding:32px 0}
     .paper nav a{display:grid;grid-template-columns:64px 1fr;gap:9px 16px;align-items:center}
