@@ -1,0 +1,22 @@
+---
+import { serviceQuestions } from '../lib/service-questions.js';
+---
+<section class="brief-questions" aria-labelledby="before-brief">
+  <h2 id="before-brief">Before we start</h2>
+  <div>
+    {serviceQuestions.map(({question,answer})=>(
+      <details><summary>{question}</summary><p>{answer}</p></details>
+    ))}
+  </div>
+</section>
+<style>
+  .brief-questions{border-top:1px solid #15152035;padding:48px 0;display:grid;grid-template-columns:1fr 2fr;gap:32px}
+  .brief-questions h2{margin:0;letter-spacing:normal}
+  .brief-questions details+details{border-top:1px solid #15152025}
+  .brief-questions summary{display:flex;justify-content:space-between;gap:20px;cursor:pointer;font-size:clamp(17px,1.45vw,21px);line-height:1.4;padding:17px 0;list-style:none}
+  .brief-questions summary::-webkit-details-marker{display:none}
+  .brief-questions summary::after{content:'+';color:#172cb3}
+  .brief-questions details[open] summary::after{content:'−'}
+  .brief-questions details p{max-width:60ch;margin:0 26px 20px 0;font-size:16px;line-height:1.6}
+  @media(max-width:800px){.brief-questions{grid-template-columns:1fr;gap:10px;padding:28px 0}}
+</style>

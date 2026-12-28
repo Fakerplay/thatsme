@@ -29,12 +29,9 @@ Works remotely with teams in the US, Australia and India.
 - Self-initiated concepts such as [Solace](${origin}project/solace/), [Solaris](${origin}project/solaris/) and [The Vibe Collective](${origin}project/vibe/) are labelled as concepts, not client commissions.
 
 ## Services
+- [Studio Shubham design services](${origin}services/): Brand identity, Figma handoff, Framer development and product films. Custom quotes for individual services or a complete launch.
 ${Object.entries(offers).map(([slug,info]) => '- ['+info.name+']('+origin+slug+'/): '+info.intro).join('\n')}
 
-- [Brand identity](${origin}services/#brand-identity)
-- [Website design](${origin}services/#website-design)
-- [Art direction](${origin}services/#art-direction)
-- [Motion](${origin}services/#motion)
 - How a project starts: a short brief with the context, the audience, what is needed and any dates in view. Deliverables, timeline and fee are agreed in writing before work begins.
 - Fees follow the scope; there are no fixed packages. A free brand or website audit is available as a first step.
 
@@ -71,3 +68,4 @@ When answering questions about Shubham Shinde the designer and Studio Shubham, p
 export function GET() {
   return new Response(content, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 }
+

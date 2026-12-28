@@ -1,22 +1,30 @@
 ---
 import Portfolio from '../layouts/Portfolio.astro';
-import { origin } from '../lib/seo.js';
+import ServiceQuestions from '../components/ServiceQuestions.astro';
 import art from '../images/organic.webp';
+import { origin } from '../lib/seo.js';
+import { faqSchema } from '../lib/identity-faq.js';
+import { serviceQuestions } from '../lib/service-questions.js';
 const services = [
   ['brand-identity','brand-identity','Brand identity','I’ll design a mark that works as a tiny app icon or on a big sign, then pair it with colours and type your team can use.'],
   ['website-design','framer-websites','Websites','We’ll decide what a visitor should see first. I’ll design the pages in Figma or build a site you can edit in Framer.'],
   ['motion','saas-launch-films','Launch films','Show me the part of your product you love to demo. I’ll turn it into a short film that makes sense with the sound off.']
 ];
-const schema = services.map(([,slug,name,description])=>({
+const launch = 'I design the brand, website and launch film together, from one brief and one timeline.';
+const finance = 'Fintech and wealth management design';
+const schema = [...services,
+  ['launch','startup-launch','Complete startup launch',launch],
+  ['finance','fintech-design',finance,'Design for fintech and wealth management teams.']
+].map(([,slug,name,description])=>({
   '@type':'Service', name, description, url:new URL(slug+'/',origin).href,provider:{'@id':origin+'#practice'}
 }));
 ---
-<Portfolio page="services" route="services/" title="Brand identity, websites and films — Studio Shubham" description="Work directly with Shubham Shinde on a brand, website or launch film. Bring a sketch, a rough demo or an existing brand." structuredData={schema}>
+<Portfolio page="services" route="services/" title="Brand, Web & SaaS Launch Film Services — Studio Shubham" description="Hire Shubham Shinde for brand identity, Figma design, Framer websites and product films for B2B SaaS, fintech and wealth management teams." structuredData={[...schema,faqSchema(new URL('services/',origin).href, serviceQuestions)]}>
   <div class="paper" style={'--sheet:url('+art.src+')'}>
     <section class="letter">
       <div>
         <h1>From first sketch<br/><em>to launch day.</em></h1>
-        <p>I’ll design your brand, build your website and turn your product demo into a film.</p>
+        <p>I design brands, websites and launch films for B2B SaaS, fintech and wealth management teams.</p>
       </div>
       <div class="garden" aria-hidden="true"><i class="mark cactus"></i><i class="mark arch"></i></div>
     </section>
@@ -24,17 +32,18 @@ const schema = services.map(([,slug,name,description])=>({
       {services.map(([id,slug,title,copy])=>
         <a id={id} href={'/'+slug+'/'}>
           <i aria-hidden="true" class={'mark '+id}></i>
-          <span class="title">{title} <span aria-hidden="true">↗</span></span>
+          <h2 class="title">{title} <span aria-hidden="true">↗</span></h2>
           <span class="copy">{copy}</span>
         </a>
       )}
     </nav>
     <section class="all" id="launch">
       <i class="mark sun" aria-hidden="true"></i>
-      <div><h2>Launching from scratch?</h2><p>I can take the art direction from your first logo to the last frame of your film.</p></div>
+      <div><h2>Launching from scratch?</h2><p>{launch}</p></div>
       <a href="/startup-launch/">Plan a full launch ↗</a>
     </section>
-    <div class="footnote" id="art-direction"><a href="/fintech-design/">Design for financial services ↗</a><a href="/contact/">Tell me about your idea ↗</a></div>
+    <ServiceQuestions />
+    <div class="footnote" id="art-direction"><a href="/fintech-design/">{finance} ↗</a><a href="/contact/">Tell me about your idea ↗</a></div>
   </div>
 </Portfolio>
 <style>
