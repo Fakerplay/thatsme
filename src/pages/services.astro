@@ -1,49 +1,67 @@
 ---
 import Portfolio from '../layouts/Portfolio.astro';
 import { origin } from '../lib/seo.js';
-import IdentityFaq from '../components/IdentityFaq.astro';
-import { servicesFaq, faqSchema } from '../lib/identity-faq.js';
 
-const serviceTypes = [
-  { id: 'brand-identity', icon: 'shapes-line', name: 'Brand identity', text: 'A logo, colour, type and the rules that hold them together, so a small team can use the brand the same way everywhere. I built the Studio Vistara identity around a line-drawn architectural mark, and the Solaris fintech concept around a sunburst symbol and warm, light-filled imagery.', links: [{ href: '/brand-identity/', label: 'Explore identity design' }, { href: '/project/vistara/', label: 'Studio Vistara — architecture studio identity' }, { href: '/project/solaris/', label: 'Solaris — fintech identity concept' }, { href: '/project/solace/', label: 'Solace AI — identity and website concept' }, { href: '/blog/logo-vs-brand-identity/', label: 'Note: logo vs brand identity' }] },
-  { id: 'website-design', icon: 'window-line', name: 'Website design', text: 'I design responsive websites in Figma for your developers or build and publish them in Framer. The Daulat website brought 15% more site visits and form submissions in the three months after its June launch than in the three months before. The WizCRM landing page brought 60 new leads from September to November.', links: [{ href: '/fintech-design/', label: 'Fintech and wealth management design' }, { href: '/framer-websites/', label: 'Figma handoff or Framer build' }, { href: '/project/daulat/', label: 'Daulat — wealth-management website' }, { href: '/project/wizcrm/', label: 'WizCRM — AI CRM landing page' }, { href: 'https://wizcommerce.com/product/ai-crm-for-distributors-and-wholesalers/', label: 'The live WizCRM page on WizCommerce' }, { href: '/blog/webflow-vs-wordpress-small-business-india/', label: 'Note: Webflow vs WordPress' }, { href: '/tools/wealth-website-grader/', label: 'Free download: Wealth Website Scorecard' }, { href: '/tools/ai-visibility-check/', label: 'Free download: AI Visibility Pack' }] },
-  { id: 'art-direction', icon: 'compasses-line', name: 'Art direction', text: 'One visual point of view carried across a report, a campaign or a film. For WizCommerce’s B2B Commerce Benchmark Report, I set the editorial system and chart style for a 50-page report, which had 150 downloads after its September launch.', links: [{ href: '/project/benchmark-report/', label: 'B2B Commerce Benchmark Report — editorial design and charts' }, { href: 'https://wizcommerce.com/templates/b2b-ecommerce-benchmark-report-2026/', label: 'The live benchmark report on WizCommerce' }, { href: '/project/ecolab/', label: 'Ecolab — event films and campaign visuals' }, { href: '/project/ikea/', label: 'Invisible Hand — IKEA concept campaign' }] },
-  { id: 'motion', icon: 'movie-line', name: 'Motion', text: 'Titles, maps, explainers and product motion that give a story its pace. At Prachyam I designed motion for documentaries and series, and the content I created passed 5M+ views. At WizCommerce I make motion studies that show product features at work.', links: [{ href: '/saas-launch-films/', label: 'SaaS launch films' }, { href: '/project/bhabha/', label: 'Homi Bhabha — 1960s-inspired documentary graphics' }, { href: '/project/lachit/', label: 'Lachit Borphukan — animated panels and custom maps' }, { href: '/project/wizcrm/', label: 'WizCRM — product motion studies' }, { href: '/experiments/dither-tool/', label: 'Note: building the Dither Boil tool' }] },
+const services = [
+  {id:'launch', slug:'startup-launch', icon:'compasses', title:'Complete launch', copy:'One visual direction for your brand, website and product film.'},
+  {id:'brand-identity', slug:'brand-identity', icon:'shapes', title:'Brand identity', copy:'A logo, colours, typography and a guide your team can use.'},
+  {id:'website-design', slug:'framer-websites', icon:'window', title:'Website design', copy:'Editable Figma designs or a live website built in Framer.'},
+  {id:'motion', slug:'saas-launch-films', icon:'movie', title:'Launch films', copy:'Short demos and animations that show your product in action.'}
 ];
-const serviceSchema = serviceTypes.map((service) => ({
-  '@type': 'Service',
-  '@id': new URL(`services/#${service.id}`, origin).href,
-  name: service.name,
-  description: service.text,
-  provider: { '@id': new URL('#person', origin).href },
-  areaServed: [{ '@type': 'Country', name: 'United States' }, { '@type': 'Country', name: 'Australia' }, { '@type': 'Country', name: 'India' }],
-  url: new URL(`services/#${service.id}`, origin).href,
+const schema = services.map(({slug,title,copy})=>({
+  '@type':'Service', name:title, description:copy, url:new URL(slug+'/',origin).href,
+  provider:{'@id':origin+'#practice'}
 }));
 ---
-<Portfolio page="services" route="services/" title="Design Services for B2B SaaS and Fintech — Shubham Shinde" description="Brand identity, website design, art direction and motion by Shubham Shinde for founder-led B2B SaaS, fintech and wealth teams, with projects that prove each." structuredData={[...serviceSchema, faqSchema(new URL('services/', origin).href, servicesFaq)]}>
-  <div class="services-page">
-    <header class="services-intro">
-      <p class="eyebrow">Services</p>
-      <h1>One designer for your brand, website and launch film.</h1>
-      <p class="services-deck">I design brand identities, websites, art direction and motion for founder-led teams in B2B SaaS, fintech and wealth management. Choose a complete launch or bring me in for one part of it.</p>
-      <a class="btn fx-93" href="/startup-launch/"><span class="btn-label">Explore a complete launch</span></a>
+<Portfolio page="services" route="services/" title="Brand, website and launch film services — Studio Shubham" description="Work directly with Shubham Shinde on a brand identity, Figma design, Framer website or product film. Combine them for a complete launch." structuredData={schema}>
+  <div class="studio-menu">
+    <header>
+      <img src="/assets/storymaker-designer-768.webp" width="768" height="512" alt="" />
+      <h1>How can I help?</h1>
+      <p>Work with me on one part of your project or the whole launch.</p>
     </header>
-    <section class="launch-services services-list" aria-label="Services">
-      {serviceTypes.map((service) => (
-        <article class="launch-service" id={service.id}>
-          <div class="service-title">
-            <img class="service-icon" src={`/assets/service-icons/${service.icon}.svg`} alt="" aria-hidden="true" width="42" height="42" loading="lazy" />
-            <h2>{service.name}</h2>
-          </div>
-          <div><p>{service.text}</p><nav aria-label={`${service.name} projects`}>{service.links.map((link) => <a href={link.href}>{link.label} <span aria-hidden="true">↗</span></a>)}</nav></div>
-        </article>
+    <nav aria-label="Design services">
+      {services.map(item => (
+        <a id={item.id} href={'/'+item.slug+'/'}>
+          <img src={'/assets/service-icons/'+item.icon+'-line.svg'} width="34" height="34" alt="" />
+          <span class="name">{item.title}</span>
+          <span class="summary">{item.copy}</span>
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 12h19m-8-8 8 8-8 8"/></svg>
+        </a>
       ))}
+    </nav>
+    <p class="specialty">In financial services? <a href="/fintech-design/">Explore fintech and wealth design ↗</a></p>
+    <section id="art-direction">
+      <h2>Have a brief in mind?</h2>
+      <p>Share your idea or ask about art direction. I’ll send a scope, timeline and fee tailored to the project.</p>
+      <a class="sr-btn" data-sr-dots href="/contact/">Start a project</a>
     </section>
-    <section class="launch-process services-process">
-      <p class="eyebrow">A clear start</p>
-      <h2>First, the brief.<br />Then the right scope.</h2>
-      <div><p>Send a short brief: what you are building, who it is for, what is not working yet and any dates already in view. From that, we agree the deliverables, timeline and fee in writing before the project begins.</p><p>No package is assumed in advance; the scope follows the job. If you are not ready for a full project, start with a free brand or website audit. <a class="company-link" href="/contact/">What to send</a> is on the contact page. Advisory firms can also start with the <a class="company-link" href="/tools/">free tools</a>.</p></div>
-    </section>
-    <IdentityFaq items={servicesFaq} title="Questions before we start" />
   </div>
 </Portfolio>
+<style>
+  .studio-menu{max-width:1040px;width:88%;margin:0 auto;color:var(--sr-ink,#141412);--blue:var(--sr-blue,#2340e0)}
+  .studio-menu :is(header,section){text-align:center;padding:clamp(40px,5vw,72px) 0}
+  .studio-menu header img{display:block;width:154px;height:auto;margin:0 auto 18px;mix-blend-mode:multiply}
+  .studio-menu :is(h1,h2){margin:0;letter-spacing:-.04em;line-height:1.1;text-wrap:balance}
+  .studio-menu h1{font-size:clamp(44px,5vw,72px)!important}
+  .studio-menu h2{font-size:clamp(32px,3vw,46px)!important}
+  .studio-menu p{margin:16px auto 0;color:#514f4b;font-size:18px;line-height:1.55;text-wrap:pretty}
+  .studio-menu nav{display:block;border-top:1px solid #17171a35}
+  .studio-menu nav a{display:grid;grid-template-columns:38px 29% 1fr 24px;align-items:center;gap:24px;padding:32px 6px;text-decoration:none;color:inherit;border-bottom:1px solid #17171a35;scroll-margin-top:110px}
+  .studio-menu .name{font:400 clamp(26px,2.35vw,36px)/1.15 var(--sr-serif,Georgia,serif)!important;letter-spacing:-.04em}
+  .studio-menu .summary{max-width:44ch;color:#514f4b;font-size:17px;line-height:1.5}
+  .studio-menu :is(svg,.specialty a),.studio-menu nav a:is(:hover,:focus-visible) .name{color:var(--blue)}
+  .studio-menu .specialty{font-size:15px;margin-top:26px;text-align:center}
+  .studio-menu .specialty a{text-underline-offset:4px}
+  .studio-menu section{margin:clamp(48px,6vw,88px) auto;background:#efefe9;scroll-margin-top:100px;padding-inline:20px}
+  .studio-menu section p{max-width:46ch;margin-bottom:28px}
+  .studio-menu .sr-btn{display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:white;padding:16px 24px;text-decoration:none}
+  @media(max-width:800px){
+    .studio-menu nav a{grid-template-columns:28px 1fr 20px;gap:8px 14px;padding:24px 0}
+    .studio-menu nav img,.studio-menu svg{width:100%;height:auto}
+    .studio-menu .summary{grid-column:2;grid-row:2;font-size:16px}
+    .studio-menu svg{grid-column:3;grid-row:1}
+    .studio-menu header img{width:120px}
+    .studio-menu p{font-size:16px}
+  }
+</style>

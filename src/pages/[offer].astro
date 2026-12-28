@@ -37,8 +37,8 @@ const service = {'@context':'https://schema.org','@type':'Service',url,name:info
         </div>
       </div>
       <figure>
-        {info.video ? <video controls playsinline muted preload="none" aria-label={info.caption} poster={media.posters[info.video]} src={data.A[info.video]} /> : <a href={'/project/'+info.project+'/'}><img fetchpriority="high" src={data.A[info.image]} alt={info.caption} /></a>}
-        <figcaption><a href={'/project/'+info.project+'/'}>{info.caption} ↗</a></figcaption>
+        {info.video ? <video controls playsinline muted preload="none" aria-label={info.caption} poster={media.posters[info.video]} src={data.A[info.video]} /> : <img fetchpriority="high" src={data.A[info.image]} alt={info.caption} />}
+        <figcaption>{info.caption}</figcaption>
       </figure>
     </header>
     <section id="scope" class="block">
@@ -57,16 +57,16 @@ const service = {'@context':'https://schema.org','@type':'Service',url,name:info
         <p>{detail.note}</p>
       </div>
       <div class="pair">
-        {detail.pair.map(([key,label,project])=><figure>
-          {data.A[key].endsWith('.mp4') ? <video controls playsinline muted preload="none" aria-label={label} poster={media.posters[key]} src={data.A[key]} /> : <a href={'/project/'+project+'/'}><img loading="lazy" src={data.A[key]} alt={label} /></a>}
-          <figcaption><a href={'/project/'+project+'/'}>{label} ↗</a></figcaption>
+        {detail.pair.map(([key,label])=><figure>
+          {data.A[key].endsWith('.mp4') ? <video controls playsinline muted preload="none" aria-label={label} poster={media.posters[key]} src={data.A[key]} /> : <img loading="lazy" src={data.A[key]} alt={label} />}
+          <figcaption>{label}</figcaption>
         </figure>)}
       </div>
     </section>
     <section class="block approach">
       <div><p class="label">03 &nbsp; / &nbsp; Working together</p><h2>Where to begin</h2><p>{detail.brief}</p><a class="inquire" href={contact}>Send a brief <span aria-hidden="true">↗</span></a></div>
-      <div>{info.sections.map(([heading, copy, label, link]) => (
-        <div class="method"><h3>{heading}</h3><p>{copy}</p><a class="more" href={'/'+link+'/'}>{label} ↗</a></div>
+      <div>{info.sections.map(([heading, copy]) => (
+        <details class="method"><summary>{heading}</summary><p>{copy}</p></details>
       ))}</div>
     </section>
   </article>
@@ -108,7 +108,10 @@ const service = {'@context':'https://schema.org','@type':'Service',url,name:info
   .approach{align-items:start;grid-template-columns: .8fr 1.2fr;gap:10%;border-bottom:var(--rule)}
   .approach .inquire{margin-top:26px}
   .method+.method{border-top:var(--rule);margin-top:30px;padding-top:30px}
-  .method .more{margin-top:18px}
+  .method summary{font-size:20px;cursor:pointer;display:flex;justify-content:space-between;gap:16px}
+  .method summary::after{content:"+";color:var(--blue)}
+  .method[open] summary::after{content:"−"}
+  .method p{margin-top:14px}
   @media(max-width:830px){
     .offer{width:calc(100% - 44px)}
     .opening,.approach,.pair-intro,.pair,.scope-grid{grid-template-columns:1fr;gap:32px}
