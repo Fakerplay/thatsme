@@ -28,6 +28,7 @@ Works remotely with teams in the US, Australia and India.
 - Self-initiated concepts such as [Solace](${origin}project/solace/), [Solaris](${origin}project/solaris/) and [The Vibe Collective](${origin}project/vibe/) are labelled as concepts, not client commissions.
 
 ## Services
+- [Startup launch design](${origin}startup-launch/) combines brand identity, a website and a product film under one custom scope. Choose a Figma handoff or a live Framer website.
 - [Brand identity](${origin}services/#brand-identity)
 - [Website design](${origin}services/#website-design)
 - [Art direction](${origin}services/#art-direction)

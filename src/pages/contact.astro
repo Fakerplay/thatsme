@@ -43,10 +43,10 @@ const next = [
       <fieldset class="sr-field sr-choices">
         <legend>What do you need?</legend>
         <div>
-          {['Brand identity','Website','Art direction','Launch film or motion','Not sure yet: a free audit'].map((label) => <label class="sr-choice"><input type="checkbox" name="needs" value={label} /><span>{label}</span></label>)}
+          {['Complete launch','Brand identity','Website','Art direction','Launch film or motion','Not sure yet: a free audit'].map((label) => <label class="sr-choice"><input type="checkbox" name="needs" value={label} /><span>{label}</span></label>)}
         </div>
       </fieldset>
-      <label class="sr-field"><span>Tell me about the project</span><textarea name="message" rows="6" required placeholder="What the business does, who it’s for, what you need, and any dates in view."></textarea></label>
+      <label class="sr-field"><span>Tell me about the project</span><textarea name="message" rows="6" required placeholder="What are you launching, for whom and when? Do you need Figma files, a live Framer site or help deciding?"></textarea></label>
       <div class="sr-form-foot">
         <button class="btn fx-93 story-main-cta" type="submit"><span class="btn-label">Send</span></button>
         <p class="sr-form-alt">Or email <a href={`mailto:${email}`}>{email}</a>.</p>
@@ -110,4 +110,10 @@ const next = [
     <a href="/services/">See the four services</a>
     <a href="/about/">Read how I work</a>
   </section>
+  <script is:inline>
+    if (new URLSearchParams(location.search).get('brief') === 'launch') {
+      const choice = document.querySelector('#contact-form input[value="Complete launch"]');
+      if (choice) choice.checked = true;
+    }
+  </script>
 </Portfolio>

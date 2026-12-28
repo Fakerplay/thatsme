@@ -1,0 +1,51 @@
+---
+import Portfolio from '../layouts/Portfolio.astro';
+import { origin } from '../lib/seo.js';
+import IdentityFaq from '../components/IdentityFaq.astro';
+import { faqSchema } from '../lib/identity-faq.js';
+
+const url = new URL('startup-launch/', origin).href;
+const description = 'Work directly with Shubham Shinde on a startup brand, a website designed in Figma or published in Framer, and a product launch film.';
+const service = {
+  '@type': 'Service', '@id': url + '#service', url, description,
+  name: 'Startup launch design', provider: { '@id': new URL('#person', origin).href }
+};
+const questions = [
+  { question: 'We already have a brand. Can we keep it?', answer: 'Yes. Send your guidelines and a few examples. I can use the type, colours and imagery you already have for the page and film.' },
+  { question: 'Should we choose Figma or Framer?', answer: 'Choose a Figma handoff if your developers will build the site in your existing stack. Choose a Framer build if you want me to publish the site and show your team how to edit it. We agree on hosting, domain setup and any integrations in the brief.' },
+  { question: 'How much does a launch cost?', answer: 'I quote each launch individually. The main variables are how much identity work you need, how many distinct pages we design, who builds them and how much animation the film needs. We agree the fee, timeline and revisions in writing before work starts.' }
+];
+const serviceTypes = [
+  { id: 'identity', icon: 'shapes-line', name: 'The identity', text: 'Start with the first place a buyer will meet you. For a software launch, that might be a tiny app icon or a full-screen demo. I test the mark, type and colour at both sizes before we settle on a direction.', links: [{ href: '/project/solace/', label: 'Solace AI · identity and website concept' }] },
+  { id: 'website', icon: 'window-line', name: 'The website', text: 'Show me the part of your demo that makes buyers lean in. I use that moment to shape the opening of the page, then design the path to a booking, signup or enquiry. You can take the responsive Figma designs to your developers or have me build the site in Framer.', links: [{ href: '/project/daulat/', label: 'Daulat Wealth Management · website' }] },
+  { id: 'film', icon: 'movie-line', name: 'The launch film', text: 'A screen recording gives us the raw material. I storyboard the steps a buyer needs to see, then use close-ups, captions and motion to make the change on screen clear, even with the sound off.', links: [{ href: '/project/wizcrm/', label: 'WizCRM · landing page and product motion studies' }] }
+];
+---
+<Portfolio page="services" route="startup-launch/" title="Startup Brand, Website and Launch Film | Studio Shubham" description={description} structuredData={[service, faqSchema(url, questions)]}>
+  <div class="services-page">
+    <header class="services-intro">
+      <p class="eyebrow">Startup launch design</p>
+      <h1>Give buyers a reason to book the demo.</h1>
+      <p class="services-deck">I’m Shubham Shinde. I work directly with SaaS and fintech founders on the brand, website and film for their launch. Start with a product walkthrough and a date you’re aiming for.</p>
+      <a class="btn fx-93" href="/contact/?brief=launch"><span class="btn-label">Discuss your launch</span></a>
+    </header>
+    <section class="launch-services services-list" aria-label="Services">
+      {serviceTypes.map((service) => (
+        <article class="launch-service" id={service.id}>
+          <div class="service-title">
+            <img class="service-icon" src={`/assets/service-icons/${service.icon}.svg`} alt="" aria-hidden="true" width="42" height="42" loading="lazy" />
+            <h2>{service.name}</h2>
+          </div>
+          <div><p>{service.text}</p><nav aria-label={`${service.name} projects`}>{service.links.map((link) => <a href={link.href}>{link.label} <span aria-hidden="true">↗</span></a>)}</nav></div>
+        </article>
+      ))}
+    </section>
+    <section class="launch-process services-process">
+      <p class="eyebrow">WizCRM</p>
+      <h2>One product, in stills and motion.</h2>
+      <div><p>On the <a class="company-link" href="/project/wizcrm/">WizCRM project page</a>, compare the landing page with the motion studies. Look at what a buyer can learn from a single screen and which interactions need a sequence.</p>
+      <p>Have a rough recording? <a class="company-link" href="/contact/?brief=launch">Send a short launch brief</a> with a link, your audience and what you want them to do next.</p></div>
+    </section>
+    <IdentityFaq items={questions} title="Before we start" />
+  </div>
+</Portfolio>
