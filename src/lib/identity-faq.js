@@ -9,7 +9,7 @@ export const identityFaq = [
 
 // Services page questions. Answers stay free of prices and fixed timelines: both are agreed per project.
 export const servicesFaq = [
-  { question: 'What does Studio Shubham take on?', answer: 'Brand identity, website design, art direction and motion, for founder-led teams in B2B SaaS, fintech and wealth management. A project can combine two of these, such as an identity with the website that launches it.' },
+  { question: 'What does Studio Shubham take on?', answer: 'Brand identity, website design, art direction and motion, for founder-led teams in B2B SaaS, fintech and wealth management. I can handle a complete launch, from identity to website and product film. Choose a Figma handoff or a live Framer build.' },
   { question: 'Who does the work?', answer: 'I do. Studio Shubham is one designer, Shubham Shinde, who directs the work and makes it. You talk to the person designing your project from the first call to the final files.' },
   { question: 'How does a project start?', answer: 'With a short brief: what you are building, who it is for, what is not working yet and where the work needs to show up. From that we agree the deliverables, timeline and fee in writing before any work begins.' },
   { question: 'How is a project priced?', answer: 'By scope. There are no fixed packages, so the fee follows the actual job and is agreed in writing before the project starts. If you are not ready for a full project, ask for a free brand or website audit first.' },

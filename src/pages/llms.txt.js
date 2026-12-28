@@ -1,3 +1,4 @@
+import {offers} from '../lib/launch-services.js';
 import { origin } from '../lib/seo.js';
 import { tools } from '../lib/tools.js';
 
@@ -28,6 +29,8 @@ Works remotely with teams in the US, Australia and India.
 - Self-initiated concepts such as [Solace](${origin}project/solace/), [Solaris](${origin}project/solaris/) and [The Vibe Collective](${origin}project/vibe/) are labelled as concepts, not client commissions.
 
 ## Services
+${Object.entries(offers).map(([slug,info]) => '- ['+info.name+']('+origin+slug+'/): '+info.intro).join('\n')}
+
 - [Brand identity](${origin}services/#brand-identity)
 - [Website design](${origin}services/#website-design)
 - [Art direction](${origin}services/#art-direction)

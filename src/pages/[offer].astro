@@ -1,0 +1,47 @@
+---
+import Portfolio from '../layouts/Portfolio.astro';
+import IdentityFaq from '../components/IdentityFaq.astro';
+import { offers } from '../lib/launch-services.js';
+import { origin } from '../lib/seo.js';
+import { faqSchema } from '../lib/identity-faq.js';
+import data from '../data/portfolio.json';
+import media from '../data/web-media.json';
+
+export function getStaticPaths() {
+  return Object.entries(offers).map(([offer, info]) => ({params: {offer}, props: {info}}));
+}
+const { info } = Astro.props;
+const route = Astro.params.offer + '/';
+const url = new URL(route, origin).href;
+const faq = [
+  {question: info.question, answer: info.answer},
+  {question: 'How is the fee decided?', answer: 'I quote each project individually. Send your brief and target date. We’ll agree on deliverables, revision rounds, timing and the fee in writing before work starts.'}
+];
+const service = {'@context':'https://schema.org','@type':'Service',url,name:info.name,description:info.intro,provider:{'@id':origin+'#practice'}};
+---
+<Portfolio page="services" route={route} title={info.name+' — Studio Shubham'} description={info.intro} structuredData={[service,faqSchema(url,faq)]}>
+  <div class="services-page">
+    <header class="services-intro">
+      <p class="eyebrow">{info.name}</p>
+      <h1>{info.headline}</h1>
+      <p class="services-deck">{info.intro}</p>
+      <a class="btn fx-93" href={'/contact/?service='+Astro.params.offer}><span class="btn-label">Discuss your project</span></a>
+    </header>
+    <figure>
+      {info.video ? <video controls playsinline muted preload="none" aria-label={info.caption} poster={media.posters[info.video]} src={data.A[info.video]} /> : <a href={'/project/'+info.project+'/'}><img src={data.A[info.image]} alt={info.caption} /></a>}
+      <figcaption><a href={'/project/'+info.project+'/'}>{info.caption} ↗</a></figcaption>
+    </figure>
+    <section class="launch-services services-list" aria-label="Scope and examples">
+      {info.sections.map(([heading, copy, label, link]) => (
+        <article class="launch-service"><div><h2>{heading}</h2><p>{copy}</p><nav><a href={'/'+link+'/'}>{label} ↗</a></nav></div></article>
+      ))}
+    </section>
+    <IdentityFaq items={faq} title="Before we start" />
+  </div>
+</Portfolio>
+<style>
+  figure{max-width:740px;margin:36px auto 0}
+  figure img,figure video{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain}
+  figcaption{margin-top:12px;font-size:14px}
+  figcaption a{color:inherit;text-underline-offset:4px}
+</style>

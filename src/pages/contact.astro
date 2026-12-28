@@ -43,9 +43,14 @@ const next = [
       <fieldset class="sr-field sr-choices">
         <legend>What do you need?</legend>
         <div>
-          {['Brand identity','Website','Art direction','Launch film or motion','Not sure yet: a free audit'].map((label) => <label class="sr-choice"><input type="checkbox" name="needs" value={label} /><span>{label}</span></label>)}
+          {['Complete launch','Brand identity','Website','Art direction','Launch film or motion','Not sure yet: a free audit'].map((label) => <label class="sr-choice"><input type="checkbox" name="needs" value={label} /><span>{label}</span></label>)}
         </div>
       </fieldset>
+      <fieldset class="sr-field sr-choices">
+        <legend>Website delivery (optional)</legend>
+        <div>{['Figma handoff','Live Framer site','Help me decide'].map(label => <label class="sr-choice"><input type="radio" name="delivery" value={label} /><span>{label}</span></label>)}</div>
+      </fieldset>
+      <label class="sr-field"><span>How did you find me? <em>(optional)</em></span><input type="text" name="discovery" maxlength="180" placeholder="A referral, a search, an AI answer…" /></label>
       <label class="sr-field"><span>Tell me about the project</span><textarea name="message" rows="6" required placeholder="What the business does, who it’s for, what you need, and any dates in view."></textarea></label>
       <div class="sr-form-foot">
         <button class="btn fx-93 story-main-cta" type="submit"><span class="btn-label">Send</span></button>
@@ -78,6 +83,21 @@ const next = [
   (() => {
     const form = document.getElementById('contact-form');
     if (!form) return;
+    const service = new URLSearchParams(location.search).get('service');
+    const choices = new Map([
+      ['startup-launch','Complete launch'], ['brand-identity','Brand identity'],
+      ['fintech-design','Website'], ['framer-websites','Website'],
+      ['saas-launch-films','Launch film or motion']
+    ]);
+    if (choices.has(service)) {
+      const choice = Array.from(form.querySelectorAll('[name="needs"]')).find(input => input.value === choices.get(service));
+      if (choice) choice.defaultChecked = true;
+      const source = document.createElement('input');
+      source.type = 'hidden';
+      source.name = 'service_page';
+      source.value = service;
+      form.append(source);
+    }
     const status = form.querySelector('.sr-form-status');
     const button = form.querySelector('button[type=submit]');
     const label = button.querySelector('.btn-label');
