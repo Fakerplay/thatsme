@@ -1,5 +1,10 @@
 {
   "A": {
+    "wizshop-detail-02": "assets/wizshop/detail-02.webp",
+    "wizshop-campaign": "assets/wizshop/campaign.webp",
+    "wizshop-detail-04": "assets/wizshop/detail-04.webp",
+    "wizshop-checks": "assets/wizshop/checks.webp",
+    "wizshop-detail-05": "assets/wizshop/detail-05.webp",
     "wizshop": "assets/wizshop/01.webp",
     "wizshop-02": "assets/wizshop/02.webp",
     "wizshop-03": "assets/wizshop/03.webp",
@@ -322,6 +327,11 @@
     }
   ],
   "DIM": {
+    "wizshop-detail-02": [960, 720],
+    "wizshop-campaign": [2048, 1536],
+    "wizshop-detail-04": [960, 720],
+    "wizshop-checks": [2048, 1536],
+    "wizshop-detail-05": [960, 720],
     "wizshop": [1200, 900],
     "wizshop-02": [1200, 900],
     "wizshop-03": [1200, 900],
