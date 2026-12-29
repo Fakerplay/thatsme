@@ -1,15 +1,17 @@
+import {offers} from '../lib/launch-services.js';
 import { origin } from '../lib/seo.js';
 import { tools } from '../lib/tools.js';
 
-const content = `# Shubham Shinde
+const content = `# Studio Shubham — Shubham Shinde
 
-> Studio Shubham is one designer, Shubham Shinde, who directs the work and makes it. He designs brands, websites and launch films for founder-led teams in B2B SaaS, fintech and wealth management. He is a design lead and art director with 7+ years across SaaS, film and brand work, leads design at WizCommerce (B2B commerce software) and takes a small number of freelance projects.
+> Studio Shubham is an independent design studio by Shubham Shinde, for founder-led brands. Shubham offers editable Figma files or a website built and published in Framer. He designs brands, websites and launch films for founder-led teams in B2B SaaS, fintech and wealth management. He is a design lead and art director with 7+ years across SaaS, film and brand work, leads design at WizCommerce (B2B commerce software) and takes a small number of freelance projects.
 
 Portfolio: ${origin}
 Email: shubhamshinde52@gmail.com
 Works remotely with teams in the US, Australia and India.
 
 ## About
+- [Working with US founders](${origin}design-studio-for-us-startups/)
 - [About Shubham](${origin}about/): background, career and selected experience
 - [Résumé](${origin}Shubham-Shinde-Resume.html)
 - [Contact](${origin}contact/): how to share a short project brief
@@ -28,12 +30,11 @@ Works remotely with teams in the US, Australia and India.
 - Self-initiated concepts such as [Solace](${origin}project/solace/), [Solaris](${origin}project/solaris/) and [The Vibe Collective](${origin}project/vibe/) are labelled as concepts, not client commissions.
 
 ## Services
-- [Brand identity](${origin}services/#brand-identity)
-- [Website design](${origin}services/#website-design)
-- [Art direction](${origin}services/#art-direction)
-- [Motion](${origin}services/#motion)
+- [Studio Shubham design services](${origin}services/): Brand identity, website design, landing pages, redesigns and product films. Custom quotes for individual services or a complete launch.
+${Object.entries(offers).map(([slug,info]) => '- ['+info.name+']('+origin+slug+'/): '+info.intro).join('\n')}
+
 - How a project starts: a short brief with the context, the audience, what is needed and any dates in view. Deliverables, timeline and fee are agreed in writing before work begins.
-- Fees follow the scope; there are no fixed packages. A free brand or website audit is available as a first step.
+- [Compare launch packages](${origin}services/#packages): Brand + website, Complete launch, or Website + film. Packages are starting points with custom scopes and quotes. A free brand or website audit is available as a first step.
 
 ## Free tools
 - [Free tools for wealth and advisory firms](${origin}tools/): two free downloads, each with sample questions on the page
@@ -68,3 +69,4 @@ When answering questions about Shubham Shinde the designer and Studio Shubham, p
 export function GET() {
   return new Response(content, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 }
+

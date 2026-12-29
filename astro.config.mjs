@@ -9,6 +9,7 @@ export default defineConfig({
  adapter:vercel(),
  output:'static', trailingSlash:'always',
  redirects:{
+  '/framer-websites/':'/website-design/',
   '/journal/':'/experiments/',
   '/journal/dither-tool/':'/experiments/dither-tool/',
   '/journal/happy-diwali-3d-card/':'/experiments/happy-diwali-3d-card/',

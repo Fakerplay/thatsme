@@ -15,7 +15,7 @@ import { origin } from '../lib/seo.js';
 const HOME_IDS=['benchmark-report','wizcrm','ecolab','solace','vistara','ikea','bhabha','phyllo','daulat','solaris'];
 const HOME=PROJECTS.filter(p=>HOME_IDS.includes(p.id));
 ---
-<Portfolio page="home" title="Studio Shubham: brands, websites and films by Shubham Shinde" description="Brand identity, websites, and launch films for finance, wealth, and B2B firms. Available for select freelance projects." structuredData={identityFaqSchema(origin)}>
+<Portfolio page="home" title="Studio Shubham — Independent Design Studio by Shubham Shinde" description="Studio Shubham is an independent design studio by Shubham Shinde, for founder-led brands. Brand identity, websites and launch films." structuredData={identityFaqSchema(origin)}>
   <HomeIntro />
   {HOME.slice(0,4).map(project=><ProjectGallery project={project} homepage />)}
   <Fragment set:html={companyLinks(films())} />

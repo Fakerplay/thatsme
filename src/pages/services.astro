@@ -1,49 +1,99 @@
 ---
+import Packages from '../components/Packages.astro';
 import Portfolio from '../layouts/Portfolio.astro';
+import ServiceQuestions from '../components/ServiceQuestions.astro';
+import LaunchWalkthrough from '../components/LaunchWalkthrough.astro';
+import art from '../images/organic.webp';
+import { packageCatalog } from '../lib/packages.js';
 import { origin } from '../lib/seo.js';
-import IdentityFaq from '../components/IdentityFaq.astro';
-import { servicesFaq, faqSchema } from '../lib/identity-faq.js';
-
-const serviceTypes = [
-  { id: 'brand-identity', icon: 'shapes-line', name: 'Brand identity', text: 'A logo, colour, type and the rules that hold them together, so a small team can use the brand the same way everywhere. I built the Studio Vistara identity around a line-drawn architectural mark, and the Solaris fintech concept around a sunburst symbol and warm, light-filled imagery.', links: [{ href: '/project/vistara/', label: 'Studio Vistara — architecture studio identity' }, { href: '/project/solaris/', label: 'Solaris — fintech identity concept' }, { href: '/project/solace/', label: 'Solace AI — identity and website concept' }, { href: '/blog/logo-vs-brand-identity/', label: 'Note: logo vs brand identity' }] },
-  { id: 'website-design', icon: 'window-line', name: 'Website design', text: 'Page structure, type and imagery that explain the offer and lead visitors to one next step. The Daulat website brought 15% more site visits and form submissions in the three months after its June launch than in the three months before. The WizCRM landing page brought 60 new leads from September to November.', links: [{ href: '/project/daulat/', label: 'Daulat — wealth-management website' }, { href: '/project/wizcrm/', label: 'WizCRM — AI CRM landing page' }, { href: 'https://wizcommerce.com/product/ai-crm-for-distributors-and-wholesalers/', label: 'The live WizCRM page on WizCommerce' }, { href: '/blog/webflow-vs-wordpress-small-business-india/', label: 'Note: Webflow vs WordPress' }, { href: '/tools/wealth-website-grader/', label: 'Free download: Wealth Website Scorecard' }, { href: '/tools/ai-visibility-check/', label: 'Free download: AI Visibility Pack' }] },
-  { id: 'art-direction', icon: 'compasses-line', name: 'Art direction', text: 'One visual point of view carried across a report, a campaign or a film. For WizCommerce’s B2B Commerce Benchmark Report, I set the editorial system and chart style for a 50-page report, which had 150 downloads after its September launch.', links: [{ href: '/project/benchmark-report/', label: 'B2B Commerce Benchmark Report — editorial design and charts' }, { href: 'https://wizcommerce.com/templates/b2b-ecommerce-benchmark-report-2026/', label: 'The live benchmark report on WizCommerce' }, { href: '/project/ecolab/', label: 'Ecolab — event films and campaign visuals' }, { href: '/project/ikea/', label: 'Invisible Hand — IKEA concept campaign' }] },
-  { id: 'motion', icon: 'movie-line', name: 'Motion', text: 'Titles, maps, explainers and product motion that give a story its pace. At Prachyam I designed motion for documentaries and series, and the content I created passed 5M+ views. At WizCommerce I make motion studies that show product features at work.', links: [{ href: '/project/bhabha/', label: 'Homi Bhabha — 1960s-inspired documentary graphics' }, { href: '/project/lachit/', label: 'Lachit Borphukan — animated panels and custom maps' }, { href: '/project/wizcrm/', label: 'WizCRM — product motion studies' }, { href: '/experiments/dither-tool/', label: 'Note: building the Dither Boil tool' }] },
+import { faqSchema } from '../lib/identity-faq.js';
+import { serviceQuestions } from '../lib/service-questions.js';
+const services = [
+  ['brand-identity','brand-identity','Logo & brand identity','Get a logo, colour palette, typography and brand guidelines your team can use across your website, pitch deck and social posts.'],
+  ['website-design','website-design','Website design','From a single landing page to a full marketing website, I design new sites and redesign existing ones around what visitors need to do next.'],
+  ['motion','saas-launch-films','SaaS demo videos','Turn a screen recording into an animated product demo, a launch video or a silent loop for your homepage.']
 ];
-const serviceSchema = serviceTypes.map((service) => ({
-  '@type': 'Service',
-  '@id': new URL(`services/#${service.id}`, origin).href,
-  name: service.name,
-  description: service.text,
-  provider: { '@id': new URL('#person', origin).href },
-  areaServed: [{ '@type': 'Country', name: 'United States' }, { '@type': 'Country', name: 'Australia' }, { '@type': 'Country', name: 'India' }],
-  url: new URL(`services/#${service.id}`, origin).href,
+const launch = 'Get your logo, landing page and product launch video from one designer, with a custom quote for the whole project.';
+const finance = 'Website design for fintech and wealth management firms';
+const schema = [...services,
+  ['launch','startup-launch','Startup branding and website design',launch],
+  ['finance','fintech-design',finance,'Design for fintech and wealth management teams.']
+].map(([,slug,name,description])=>({
+  '@type':'Service', name, description, ...(slug==='startup-launch'?{hasOfferCatalog:packageCatalog(slug,origin)}:{}), url:new URL(slug+'/',origin).href,provider:{'@id':origin+'#practice'}
 }));
 ---
-<Portfolio page="services" route="services/" title="Design Services for B2B SaaS and Fintech — Shubham Shinde" description="Brand identity, website design, art direction and motion by Shubham Shinde for founder-led B2B SaaS, fintech and wealth teams, with projects that prove each." structuredData={[...serviceSchema, faqSchema(new URL('services/', origin).href, servicesFaq)]}>
-  <div class="services-page">
-    <header class="services-intro">
-      <p class="eyebrow">Services</p>
-      <h1>Four services. One designer doing the work.</h1>
-      <p class="services-deck">I design brand identities, websites, art direction and motion for founder-led teams in B2B SaaS, fintech and wealth management. Each service links to the projects that show it.</p>
-      <a class="btn fx-93" href="/contact/"><span class="btn-label">Start a project</span></a>
-    </header>
-    <section class="launch-services services-list" aria-label="Services">
-      {serviceTypes.map((service) => (
-        <article class="launch-service" id={service.id}>
-          <div class="service-title">
-            <img class="service-icon" src={`/assets/service-icons/${service.icon}.svg`} alt="" aria-hidden="true" width="42" height="42" loading="lazy" />
-            <h2>{service.name}</h2>
-          </div>
-          <div><p>{service.text}</p><nav aria-label={`${service.name} projects`}>{service.links.map((link) => <a href={link.href}>{link.label} <span aria-hidden="true">↗</span></a>)}</nav></div>
-        </article>
-      ))}
+<Portfolio page="services" route="services/" title="Branding, Website Design & SaaS Demo Videos — Studio Shubham" description="Hire Shubham Shinde for brand identity, landing pages, website redesigns and product videos for B2B SaaS, fintech and wealth management teams." structuredData={[...schema,faqSchema(new URL('services/',origin).href, serviceQuestions)]}>
+  <div class="paper" style={'--sheet:url('+art.src+')'}>
+    <section class="letter">
+      <div>
+        <h1>Branding, websites<br/><em>&amp; product videos.</em></h1>
+        <p>Studio Shubham is an independent design studio by Shubham Shinde, for founder-led brands.</p>
+        <a class="see-packages" href="/services/#packages">Compare launch packages ↓</a>
+      </div>
+      <div class="garden" aria-hidden="true"><i class="mark cactus"></i><i class="mark arch"></i></div>
     </section>
-    <section class="launch-process services-process">
-      <p class="eyebrow">A clear start</p>
-      <h2>First, the brief.<br />Then the right scope.</h2>
-      <div><p>Send a short brief: what you are building, who it is for, what is not working yet and any dates already in view. From that, we agree the deliverables, timeline and fee in writing before the project begins.</p><p>No package is assumed in advance; the scope follows the job. If you are not ready for a full project, start with a free brand or website audit. <a class="company-link" href="/contact/">What to send</a> is on the contact page. Advisory firms can also start with the <a class="company-link" href="/tools/">free tools</a>.</p></div>
+    <nav aria-label="Services">
+      {services.map(([id,slug,title,copy])=>
+        <a id={id} href={'/'+slug+'/'}>
+          <i aria-hidden="true" class={'mark '+id}></i>
+          <h2 class="title">{title} <span aria-hidden="true">↗</span></h2>
+          <span class="copy">{copy}</span>
+        </a>
+      )}
+    </nav>
+    <LaunchWalkthrough />
+    <Packages overview />
+    <section class="all">
+      <i class="mark sun" aria-hidden="true"></i>
+      <div><h2>Have a launch date in mind?</h2><p>Send your date and a rough demo. I’ll suggest a scope, schedule and fee.</p></div>
+      <a href="/contact/?service=startup-launch">Send a brief ↗</a>
     </section>
-    <IdentityFaq items={servicesFaq} title="Questions before we start" />
+    <ServiceQuestions />
+    <div class="footnote" id="art-direction"><a href="/fintech-design/">{finance} ↗</a><a href="/design-studio-for-us-startups/">Working with US founders ↗</a><a href="/contact/">Contact the studio ↗</a></div>
   </div>
 </Portfolio>
+<style>
+  .paper{max-width:1140px;width:88%;margin:0 auto;color:#191913;--rule:1px solid #24190442;--accent:#172cb3}
+  .paper a{color:inherit;text-decoration:none}
+  .paper .see-packages{display:inline-block;margin-top:20px;color:var(--accent);text-underline-offset:5px;text-decoration:underline}
+  .paper .mark{display:block;background-image:var(--sheet);background-size:300% 200%;background-repeat:no-repeat;aspect-ratio:1;width:100px;mix-blend-mode:multiply}
+  .letter,.all,.footnote{display:flex;align-items:center;justify-content:space-between;gap:34px}
+  .letter{padding:clamp(56px,6vw,98px) 0;display:grid;grid-template-columns:60% 36%;gap:4%}
+  .paper h1{font-size:clamp(36px,5.35vw,69px)!important;letter-spacing:0em!important;line-height:1.14!important;margin:0}
+  .paper em{font-family:inherit;color:var(--accent);font-weight:400}
+  .paper p,.copy{font-size:17px;line-height:1.55;color:#403c36;text-wrap:pretty}
+  .letter p{font-size:20px;max-width:39ch;margin:28px 0 0}
+  .garden{position:relative;width:100%;flex-shrink:0}
+  .garden .cactus{width:83%;margin-left:auto;transform:rotate(3deg)}
+  .garden .arch{position:absolute;width:34%;left:0;bottom:0;background-position:100% 100%;transform:rotate(-5deg)}
+  .paper nav{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;border-block:var(--rule);padding:48px 0 58px}
+  .paper nav a{display:block;container-type:inline-size;scroll-margin-top:110px}
+  .brand-identity{background-position:100% 0}
+  .website-design{background-position:0 100%}
+  .motion{background-position:50% 100%}
+  .sun{background-position:50% 0;flex:none}
+  .paper .title,.paper h2{font:400 clamp(28px,2.6vw,38px)/1.15 var(--sr-serif,Georgia,serif)!important;letter-spacing:-.01em!important;display:block;margin:16px 0 12px}
+  .paper nav .title{font-size:clamp(20px,8.45cqw,30px)!important;line-height:1.25!important}
+  .paper nav .mark{margin-left:-10px}
+  .title span{font:16px Arial,sans-serif;color:var(--accent)}
+  .all{padding:48px 0;border-top:var(--rule)}
+
+  .all div{flex:1}
+  .all h2,.all p{margin:0 0 8px}
+  .paper .all a{background:var(--accent);color:white;padding:16px 22px}
+  .footnote{border-top:var(--rule);padding:26px 0 56px;font-size:16px}
+  .paper a:hover .title,.footnote a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:5px}
+  @media(max-width:910px){
+    .letter{padding:38px 0;display:flex;flex-direction:column-reverse;text-align:left;align-items:start;gap:14px}
+    .garden{width:128px}
+    .paper h1{font-size:clamp(26px,8.85vw,60px)!important}
+    .letter p{font-size:17px;margin-top:18px}
+    .paper nav{grid-template-columns:1fr;gap:32px;padding:32px 0}
+    .paper nav a{display:grid;grid-template-columns:1fr 56px;gap:8px 4px;align-items:center}
+    .paper nav .mark{width:56px;grid-column:2;grid-row:1;margin:0}
+    .paper nav .title{grid-row:1;grid-column:1;font-size:clamp(19px,6.25vw,30px)!important}
+    .paper .title{margin:0}
+    .copy{grid-column:1/-1;font-size:16px}
+    .all,.footnote{flex-direction:column;gap:16px;text-align:left;align-items:start}
+  }
+</style>

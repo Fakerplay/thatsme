@@ -1,0 +1,56 @@
+---
+import Portfolio from '../layouts/Portfolio.astro';
+import ServiceQuestions from '../components/ServiceQuestions.astro';
+import { origin } from '../lib/seo.js';
+import { faqSchema } from '../lib/identity-faq.js';
+const route = 'design-studio-for-us-startups/';
+const url = new URL(route, origin).href;
+const description = 'Work directly with Shubham Shinde in Bengaluru on your US startup’s brand, website and launch film. Choose a Figma handoff or a published Framer site.';
+const service = {'@type':'Service',name:'Launch design for US startups',url,description,provider:{'@id':origin+'#practice'},areaServed:{'@type':'Country',name:'United States'}};
+const questions = [
+  {question:'When can we meet across time zones?',answer:'I’m based in Bengaluru, India. Send your US time zone and two windows that work for you. We’ll agree on a review time before kickoff and use written feedback between calls.'},
+  {question:'Can our engineers build the site?',answer:'Yes. I can deliver responsive Figma designs for your existing stack. If you need a working website, I can also build and publish it in Framer. We’ll specify who handles the domain, hosting and forms in the brief.'},
+  {question:'What should we send for a quote?',answer:'Share the launch date, your current brand files, a short product recording with sample data and the action you want buyers to take. I’ll scope the pages, film length, revisions and handoff with you, then confirm the fee in writing.'}
+];
+---
+<Portfolio page="services" route={route} title="Design Studio for US Startups | Studio Shubham" description={description} structuredData={[service,faqSchema(url,questions)]}>
+  <article class="us">
+    <header>
+      <a href="/services/">← Studio Shubham</a>
+      <h1>One designer for your US startup’s launch.</h1>
+      <p>I’m Shubham Shinde, an independent designer based in Bengaluru. I work directly with founders on brand identity, websites and product films.</p>
+      <a class="action" href="/contact/?service=design-studio-for-us-startups">Discuss your launch ↗</a>
+    </header>
+    <section>
+      <h2>Start with the moment that sells the demo.</h2>
+      <p>For WizCRM at WizCommerce, I designed the landing page and product visuals. The page introduces the sales workflow. The animation shows what the copilot does during an account review.</p>
+      <div class="pair">
+        <img src="/assets/wizcrm-showcase/crm-home-desktop.webp" alt="WizCRM sales software landing page" />
+        <video controls playsinline muted preload="none" aria-label="WizCRM account review animation" poster="/assets/web/wizcrm-showcase/original-crm-home-copilot-poster.webp" src="/assets/wizcrm-showcase/original-crm-home-copilot.mp4"></video>
+      </div>
+      <a href="/project/wizcrm/">Explore WizCRM ↗</a>
+    </section>
+    <section>
+      <h2>What does your team already have?</h2>
+      <div class="pair">
+        <div><h3>A brand and an engineering team</h3><p>Keep your identity and technology. I’ll design the landing page in Figma and storyboard a short demo around the feature your customers ask about most.</p><a href="/website-design/">See website options ↗</a></div>
+        <div><h3>A product and a launch date</h3><p>We’ll test the identity on a homepage and a film frame before production. I can publish the site in Framer and deliver a matching product film.</p><a href="/startup-launch/">Compare launch scopes ↗</a></div>
+      </div>
+    </section>
+    <ServiceQuestions items={questions} />
+    <a class="action" href="/contact/?service=design-studio-for-us-startups">Send your brief ↗</a>
+  </article>
+</Portfolio>
+<style>
+  .us{width:min(88%,1120px);margin:clamp(70px,10vw,150px) auto;color:inherit}
+  h1,h2,h3{font-weight:400;line-height:1.04;letter-spacing:-.045em;text-wrap:balance;margin:24px 0}
+  h1{font-size:clamp(42px,7vw,96px);max-width:19ch}
+  h2{font-size:clamp(32px,4.5vw,62px);max-width:25ch}
+  h3{font-size:clamp(24px,2.6vw,36px)}
+  p{font-size:clamp(17px,1.5vw,21px);line-height:1.55;max-width:60ch;margin:20px 0}
+  a{color:inherit;text-decoration:underline;text-underline-offset:.22em}
+  .action{display:inline-block;text-decoration:none;border:1px solid;border-radius:40px;padding:15px 24px;margin:18px 0}
+  section{border-top:1px solid currentColor;margin-top:64px;padding:28px 0}
+  .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,365px),1fr));align-items:center;gap:32px;margin:28px 0}
+  img,video{display:block;width:100%;height:auto}
+</style>

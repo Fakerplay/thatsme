@@ -1,0 +1,10 @@
+---
+// Remix Icon 4.6.0, Apache 2.0. Original paths with a shared SVG wrapper.
+// See public/licenses/remixicon.txt.
+const paths = {
+  "check": "<path d=\"M9.9997 15.1709L19.1921 5.97852L20.6063 7.39273L9.9997 17.9993L3.63574 11.6354L5.04996 10.2212L9.9997 15.1709Z\"/>",
+};
+const {name,size=24}=Astro.props;
+---
+<svg class="studio-ri" width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" set:html={paths[name]}></svg>
+<style>.studio-ri{flex:none;vertical-align:middle;display:inline-block}</style>

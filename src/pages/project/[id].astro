@@ -16,4 +16,23 @@ const fullTitle=(p)=>p.title+' — '+p.type+' | Shubham Shinde';
 const project=story?{...localProject,title:story.content.title}:localProject;
 const pageTitle=fullTitle(project).length<=60?fullTitle(project):project.title+' | Shubham Shinde';
 ---
-<Portfolio page="project" route={'project/'+project.id+'/'} project={project} title={pageTitle} description={project.metaDescription||projectSummary(project)} structuredData={project.page?.qa?.length?faqSchema(new URL('project/'+project.id+'/',origin).href,project.page.qa.map(x=>({question:x.q,answer:x.a.replace(/\[([^\]]+)\]\([^)]+\)/g,'$1')}))):undefined}>{story ? <StoryblokComponent blok={story.content} /> : <Fragment set:html={companyLinks(projectPage(project))} />}<ProjectRelatedNotes projectId={project.id} /></Portfolio>
+<Portfolio page="project" route={'project/'+project.id+'/'} project={project} title={pageTitle} description={project.metaDescription||projectSummary(project)} structuredData={project.page?.qa?.length?faqSchema(new URL('project/'+project.id+'/',origin).href,project.page.qa.map(x=>({question:x.q,answer:x.a.replace(/\[([^\]]+)\]\([^)]+\)/g,'$1')}))):undefined}>{story ? <StoryblokComponent blok={story.content} /> : <Fragment set:html={companyLinks(projectPage(project))} />}{project.id === 'wizcrm' && (
+  <section class="crm-pair" aria-labelledby="crm-pair-title">
+    <h2 id="crm-pair-title">From the landing page to the copilot</h2>
+    <p>I designed the WizCRM page and product visuals at WizCommerce. The page introduces the sales workflow. The animation zooms in on one part of it, showing how the AI copilot fits into an account review.</p>
+    <div>
+      <img loading="lazy" src="assets/wizcrm-showcase/crm-home-desktop.webp" alt="WizCRM landing page on a desktop display" />
+      <video controls muted playsinline preload="none" aria-label="WizCRM copilot product animation" poster="assets/web/wizcrm-showcase/original-crm-home-copilot-poster.webp" src="assets/wizcrm-showcase/original-crm-home-copilot.mp4"></video>
+    </div>
+    <a href="/startup-launch/">Plan your product launch ↗</a>
+  </section>
+)}<ProjectRelatedNotes projectId={project.id} /></Portfolio>
+
+<style>
+  .crm-pair{max-width:1120px;margin:clamp(48px,8vw,100px) auto;padding:0 var(--pad,24px)}
+  .crm-pair h2{font-size:clamp(32px,4vw,56px);line-height:1.08;letter-spacing:-.04em;font-weight:400}
+  .crm-pair p{max-width:640px;line-height:1.65;margin:20px 0}
+  .crm-pair div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:center;gap:16px;margin:28px 0}
+  .crm-pair :is(img,video){width:100%;height:auto}
+  .crm-pair a{color:inherit;text-underline-offset:4px}
+</style>

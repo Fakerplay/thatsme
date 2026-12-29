@@ -1,0 +1,43 @@
+---
+import {serviceQuestions} from '../lib/service-questions.js';
+const {items=serviceQuestions}=Astro.props;
+---
+<section class="brief-questions" aria-labelledby="before-brief">
+  <div class="heading">
+    <h2 id="before-brief">Frequently asked questions</h2>
+  </div>
+  <div class="answers">
+    {items.map(({question,answer},i)=>(
+      <details name="service-faq" open={i===0}>
+        <summary>
+          <span>{question}</span>
+          <span class="plus" aria-hidden="true">+</span>
+          <span class="minus" aria-hidden="true">−</span>
+        </summary>
+        <p>{answer}</p>
+      </details>
+    ))}
+  </div>
+</section>
+<style>
+  .brief-questions{border-top:1px solid #19191340;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);align-items:start;gap:7%;padding:clamp(56px,6vw,86px) 0;--faq-blue:#172cb3}
+  .heading{color:var(--faq-blue)}
+  .brief-questions h2{font-size:clamp(34px,3.3vw,48px)!important;font-weight:400;line-height:1.12;letter-spacing:-.01em;margin:0;color:#191913;text-wrap:balance}
+  .answers{border-bottom:1px solid #19191338}
+  details+details{border-top:1px solid #19191338}
+  summary{display:grid;grid-template-columns:1fr 24px;align-items:start;gap:24px;cursor:pointer;list-style:none;padding:24px 0;font-size:clamp(18px,1.5vw,22px);font-weight:500;line-height:1.4;text-align:left;letter-spacing:normal}
+  summary::-webkit-details-marker{display:none}
+  details:first-child summary{padding-top:0}
+  summary:is(:hover,:focus-visible),details[open] summary,.plus,.minus{color:var(--faq-blue)}
+  .minus,details[open] .plus{display:none}
+  details[open] .minus{display:block}
+  details[open] summary{padding-bottom:12px}
+  .brief-questions p{margin:0 48px 26px 0;max-width:62ch;color:#444440;line-height:1.65;font-size:17px;text-align:left}
+  @media(max-width:850px){
+    .brief-questions{grid-template-columns:1fr;gap:30px;padding:44px 0}
+    .brief-questions h2{font-size:34px!important;max-width:16ch;margin-top:0}
+    .answers{border-top:1px solid #19191338}
+    summary,details:first-child summary{padding:20px 0;gap:12px}
+    .brief-questions p{font-size:16px;margin:0 0 22px}
+  }
+</style>

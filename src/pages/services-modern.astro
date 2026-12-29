@@ -1,0 +1,74 @@
+---
+import Packages from '../components/Packages.astro';
+import Portfolio from '../layouts/Portfolio.astro';
+import ServiceQuestions from '../components/ServiceQuestions.astro';
+import art from '../images/modern.webp';
+const paths = [
+  ['startup-launch','Full launch','Startup launch design','Start with a demo. Leave with a visual identity, a working website and a film that introduces the product.'],
+  ['brand-identity','Identity','Logo & brand identity','Create a new logo or refresh your existing brand with a colour palette, typography and brand guidelines.'],
+  ['website-design','Web','Website design','Launch a landing page, design a new marketing site or redesign your existing website with your developers.'],
+  ['saas-launch-films','Motion','SaaS demo videos','Turn a complex workflow into a short product film for your homepage, sales team or launch day.']
+];
+---
+<Portfolio page="services" route="services-modern/" title="Design services — Studio Shubham" description="Brand, web and motion design for product teams." noindex={true}>
+  <div class="index" style={'--sheet:url('+art.src+')'}>
+    <section class="mast">
+      <div><div class="index-label">Studio Shubham &nbsp; / &nbsp; Services</div>
+      <h1><span>Brand, web<br/>and motion.</span></h1></div>
+      <div class="pitch"><i aria-hidden="true"></i><p>Brand identity, marketing websites and product films for B2B SaaS, fintech and wealth management teams.</p></div>
+    </section>
+    <nav aria-label="Services">
+      {paths.map(([slug,kind,title,copy],i)=>
+        <a href={'/'+slug+'/'}>
+          <div class="index-label">0{i+1} &nbsp; / &nbsp; {kind}<span aria-hidden="true">↗</span></div>
+          <i aria-hidden="true" class={slug}></i>
+          <div class="action">{title}</div>
+          <div class="copy">{copy}</div>
+        </a>
+      )}
+    </nav>
+    <Packages overview />
+    <ServiceQuestions />
+    <div class="out"><a href="/fintech-design/">Working in fintech? Explore financial services design ↗</a><a href="/contact/">Discuss a project ↗</a></div>
+  </div>
+</Portfolio>
+<style>
+ .index{width:88%;max-width:1280px;margin:auto;color:#10112c;--rule:1px solid #11153455;--blue:#1b32cc}
+ .index a{color:inherit;text-decoration:none}
+ .mast,.out{display:flex;align-items:end;justify-content:space-between;gap:32px;padding:clamp(44px,5vw,84px) 0}
+ .index .index-label{display:flex;align-items:center;justify-content:space-between;font:500 13px/1.4 'JetBrains Mono',monospace!important;text-transform:uppercase;letter-spacing:.04em;color:var(--blue)}
+ .index .index-label span{font:24px Arial}
+ .index .mast h1 span,.index .mast h1,.index .action{font:500 clamp(54px,6.5vw,104px)/1.12 var(--sr-sans,Arial,sans-serif)!important;letter-spacing:-.02em!important;margin:24px 0 0}
+ .pitch{width:31%}
+ .pitch p{font-size:19px;line-height:1.5;margin:10px 0 0}
+ .index i{display:block;aspect-ratio:1;width:96px;mix-blend-mode:multiply;background:var(--sheet) 100% 100% / 300% 200% no-repeat}
+ .index nav{display:grid;grid-template-columns:repeat(2,1fr);border-block:var(--rule)}
+ .index nav a{display:grid;grid-template-columns:1fr 30%;column-gap:6%;padding:30px 6% 44px;align-items:center}
+ .index nav a:nth-child(odd){border-right:var(--rule);padding-left:0}
+ .index nav a:nth-child(even){padding-right:0}
+ .index nav a:nth-child(n+3){border-top:var(--rule)}
+ .index nav .index-label{grid-column:1/-1;margin-bottom:24px}
+ .index nav i{grid-column:2;grid-row:2/4;width:100%}
+ .index .startup-launch{background-position:0 0}
+ .index .brand-identity{background-position:100% 0}
+ .index .website-design{background-position:50% 0}
+ .index .saas-launch-films{background-position:50% 100%}
+ .index .action{font-size:clamp(28px,2.65vw,42px)!important;line-height:1.1!important;margin:0;letter-spacing:-.015em!important}
+ .copy{font-size:16px;line-height:1.55;margin-top:14px;color:#434452;text-wrap:pretty}
+ .index a:hover .action,.index .out a:hover{color:var(--blue)}
+ .out{padding:34px 0 70px;align-items:center}
+ .out a:last-child{background:var(--blue);color:white;padding:16px 22px}
+ @media(max-width:900px){
+  .mast,.out{align-items:start;flex-direction:column;gap:20px}
+  .index .mast h1 span,.index .mast h1{font-size:clamp(34px,12vw,80px)!important}
+  .pitch{width:auto;max-width:460px}
+  .pitch p{font-size:17px}
+  .pitch i{display:none}
+  .index nav{grid-template-columns:1fr}
+  .index nav a:nth-child(n){padding:24px 0;border-right:0}
+  .index nav a+a{border-top:var(--rule)}
+  .index nav .index-label{margin-bottom:12px}
+  .index nav i{grid-row:2;width:85%;justify-self:end}
+  .index .copy{grid-column:1/-1}
+ }
+</style>
