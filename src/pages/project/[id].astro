@@ -4,8 +4,9 @@ import {getCaseStudy} from '../../lib/storyblok.js';
 import WizShop from '../../components/WizShop.astro';
 import Portfolio from '../../layouts/Portfolio.astro';
 import {PROJECTS} from '../../lib/projects.js';
-import {projectPage,projectSummary} from '../../lib/render.js';
-import {companyLinks} from '../../lib/links.js';
+import CaseLayout from '../../components/CaseLayout.astro';
+import {projectSummary} from '../../lib/render.js';
+
 import ProjectRelatedNotes from '../../components/ProjectRelatedNotes.astro';
 import {faqSchema} from '../../lib/identity-faq.js';
 import {origin} from '../../lib/seo.js';
@@ -17,7 +18,7 @@ const fullTitle=(p)=>p.title+' — '+p.type+' | Shubham Shinde';
 const project=story?{...localProject,title:story.content.title}:localProject;
 const pageTitle=fullTitle(project).length<=60?fullTitle(project):project.title+' | Shubham Shinde';
 ---
-<Portfolio page="project" route={'project/'+project.id+'/'} project={project} title={pageTitle} description={project.metaDescription||projectSummary(project)} structuredData={project.page?.qa?.length?faqSchema(new URL('project/'+project.id+'/',origin).href,project.page.qa.map(x=>({question:x.q,answer:x.a.replace(/\[([^\]]+)\]\([^)]+\)/g,'$1')}))):undefined}>{project.id==='wizshop' ? <WizShop /> : story ? <StoryblokComponent blok={story.content} /> : <Fragment set:html={companyLinks(projectPage(project))} />}{project.id === 'wizcrm' && (
+<Portfolio page="project" route={'project/'+project.id+'/'} project={project} title={pageTitle} description={project.metaDescription||projectSummary(project)} structuredData={project.page?.qa?.length?faqSchema(new URL('project/'+project.id+'/',origin).href,project.page.qa.map(x=>({question:x.q,answer:x.a.replace(/\[([^\]]+)\]\([^)]+\)/g,'$1')}))):undefined}>{story ? <StoryblokComponent blok={story.content} /> : project.id==='wizshop' ? <CaseLayout project={project}><WizShop /></CaseLayout> : <CaseLayout project={project} />}{project.id === 'wizcrm' && (
   <section class="crm-pair" aria-labelledby="crm-pair-title">
     <h2 id="crm-pair-title">From the landing page to the copilot</h2>
     <p>I designed the WizCRM page and product visuals at WizCommerce. The page introduces the sales workflow. The animation zooms in on one part of it, showing how the AI copilot fits into an account review.</p>
