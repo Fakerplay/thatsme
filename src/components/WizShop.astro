@@ -3,7 +3,9 @@ const sections=[
   ['A store takes shape','I opened with a prompt and let the storefront build around it. The changing photography, navigation and product cards show what a wholesaler can create before the page asks them to read a feature list.',[['01','From a prompt to a furniture storefront']]],
   ['Where buyers get stuck','For wholesale buyers, a catalogue is only part of the job. They need their own prices and a way to order. I put the two setup processes side by side so buyers could compare the work involved at a glance.',[['03','The usual way vs WizShop']]],
   ['One decision at a time','In the close-up, motion sets the reading order. Each card gets a moment on its own before the comparison comes into view.',[['Section','The comparison sequence in detail']]],
-  ['Behind the storefront','I used the integration agent to show how customer records and price lists move between the store and an ERP. The page closes with the four steps a team takes to go live.',[['04','Mapping data with the AI integration agent'],['05','Taking a store live']]],
+  ['Behind the storefront','I used the integration agent to show how customer records and price lists move between the store and an ERP. The full-page view shows where that sync fits into the launch process.',[['04','Mapping data with the AI integration agent'],['05','Taking a store live']]],
+  ['Going live, up close','I used three small changes to show what happens next. A price list syncs from NetSuite, the store switches from draft to live, and a restock email is ready for review.',[['detail-02','Syncing price lists from NetSuite'],['detail-04','Switching the store from draft to live'],['detail-05','Preparing a spring restock email with WizAgents']]],
+  ['After launch','I paired two everyday tasks. The first card shows how a team can reach buyers who haven’t ordered in 60 days. The second shows what the store checks each day, from broken links to missing prices.',[['campaign','A win-back campaign for inactive retailers'],['checks','Daily checks for broken links, empty searches and missing prices']]],
   ['Two launch films','Just Ask starts with the people behind the products. Say It starts with a request and follows the storefront as it changes, right down to adding a quote form.',[['Just','Just Ask'],['Say','Say It']]]
 ] as const;
 ---
@@ -12,10 +14,10 @@ const sections=[
 <h1>WizShop</h1>
 <p>I designed the website, product animations and two launch films for WizShop at WizCommerce. The challenge was showing wholesalers how an AI-built store could handle the way their customers actually buy.</p>
 <small>Art direction · Website design · Motion design &nbsp; / &nbsp; 2026</small></header>
-{sections.map(([heading,copy,clips],i)=><section>
+{sections.map(([heading,copy,clips])=><section>
 <div class="intro"><h2>{heading}</h2><p>{copy}</p></div>
 <div class="clips">{clips.map(([id,label])=><figure>
-<video src={'/assets/wizshop/'+id+'.webm'} poster={'/assets/wizshop/'+id+'.webp'} aria-label={label} width="1600" height={id==='Just'?900:id==='Say'?1000:id==='Section'?1022:1200} controls={i===4} muted={i!==4} loop={i!==4} playsinline preload="none"></video>
+{id==='campaign'||id==='checks' ? <img src={'/assets/wizshop/'+id+'.webp'} width="2048" height="1536" alt={label} loading="lazy" decoding="async" /> : <video src={'/assets/wizshop/'+id+'.webm'} poster={'/assets/wizshop/'+id+'.webp'} aria-label={label} width="1600" height={id==='Just'?900:id==='Say'?1000:id==='Section'?1022:1200} controls={id==='Just'||id==='Say'} muted={id!=='Just'&&id!=='Say'} loop={id!=='Just'&&id!=='Say'} playsinline preload="none"></video>}
 <figcaption>{label}</figcaption></figure>)}</div></section>)}
 <nav><a href="/project/wizcrm/">Explore WizCRM ↗</a><a href="/contact/">Discuss a project ↗</a></nav>
 </article>
@@ -37,7 +39,7 @@ const sections=[
 .intro{margin-bottom:34px}
 .ws h2{font-size:clamp(30px,3.6vw,55px);line-height:1.08;letter-spacing:-.04em;margin:0;font-weight:500}
 .ws figure{margin:0;min-width:0}
-.ws video{display:block;width:100%;height:auto}
+.ws img,.ws video{display:block;width:100%;height:auto}
 .ws figcaption{margin-top:12px;font-size:15px}
 .ws nav{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 .ws a{text-decoration:underline;text-underline-offset:5px}
