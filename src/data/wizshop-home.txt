@@ -2,8 +2,7 @@ Storefront hero
 ERP sync
 Win-back campaign
 Go live
-Daily store checks
 WizAgents email
 The usual way vs WizShop
 Integration agent
-Launch steps
+Daily store checks
