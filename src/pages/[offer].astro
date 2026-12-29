@@ -6,8 +6,8 @@ import { offers } from '../lib/launch-services.js';
 import { packageCatalog, checkpoints } from '../lib/packages.js';
 import { origin } from '../lib/seo.js';
 import { faqSchema } from '../lib/identity-faq.js';
-import data from '../data/portfolio.json';
-import media from '../data/web-media.json';
+import art from '../images/organic.webp';
+const position = {'startup-launch':'50% 0','website-design':'0 100%','brand-identity':'100% 0','saas-launch-films':'50% 100%','fintech-design':'100% 100%'}[Astro.params.offer];
 
 export function getStaticPaths() {
   return Object.entries(offers).map(([offer, info]) => ({params: {offer}, props: {info}}));
@@ -30,7 +30,6 @@ const service = {'@context':'https://schema.org','@type':'Service',hasOfferCatal
     <header class="opening">
       <div>
         <a class="label" href="/services/">← Services</a>
-        <p class="label category">{info.name}</p>
         <h1>{info.headline}</h1>
         <p class="deck">{info.intro}</p>
         <div class="actions">
@@ -38,14 +37,10 @@ const service = {'@context':'https://schema.org','@type':'Service',hasOfferCatal
           <a class="more" href={'/'+route+'#packages'}>Compare packages ↓</a>
         </div>
       </div>
-      <figure>
-        {info.video ? <video controls playsinline muted preload="none" aria-label={info.caption} poster={media.posters[info.video]} src={data.A[info.video]} /> : <img fetchpriority="high" src={data.A[info.image]} alt={info.caption} />}
-        <figcaption>{info.caption}</figcaption>
-      </figure>
+      <div class="service-mark" aria-hidden="true" style={{backgroundImage:`url(${art.src})`,backgroundPosition:position}}></div>
     </header>
     <Packages slug={Astro.params.offer} />
     <section id="scope" class="block">
-      <p class="label">01 &nbsp; / &nbsp; Deliverables</p>
       <h2>What we can make together</h2>
       <div class="scope-grid">
         {detail.scope.map(([icon,title,copy])=><div>
@@ -54,52 +49,37 @@ const service = {'@context':'https://schema.org','@type':'Service',hasOfferCatal
         </div>)}
       </div>
     </section>
-    <section class="block">
-      <div class="pair-intro">
-        <div><p class="label">02 &nbsp; / &nbsp; Selected work</p><h2>{detail.feature}</h2></div>
-        <p>{detail.note}</p>
-      </div>
-      <div class="pair">
-        {detail.pair.map(([key,label])=><figure>
-          {data.A[key].endsWith('.mp4') ? <video controls playsinline muted preload="none" aria-label={label} poster={media.posters[key]} src={data.A[key]} /> : <img loading="lazy" src={data.A[key]} alt={label} />}
-          <figcaption>{label}</figcaption>
-        </figure>)}
-      </div>
-    </section>
     <section class="block roadmap">
-      <div><p class="label">03 &nbsp; / &nbsp; Process</p><h2>What you’ll review</h2></div>
+      <div><h2>What you’ll review</h2></div>
       <ol>{checkpoints[Astro.params.offer].map((step,i)=><li>
         <strong>{['The brief','The direction','The handover'][i]}</strong>
         <p>{step}</p>
       </li>)}</ol>
     </section>
     <section class="block approach">
-      <div><p class="label">04 &nbsp; / &nbsp; Working together</p><h2>Where to begin</h2><p>{detail.brief}</p><a class="inquire" href={contact}>Send a brief <span aria-hidden="true">↗</span></a></div>
-      <div>{info.sections.map(([heading, copy]) => (
-        <details class="method"><summary>{heading}</summary><p>{copy}</p></details>
-      ))}</div>
+      <h2>Where to begin</h2>
+      <div><p>{detail.brief}</p><a class="inquire" href={contact}>Send a brief <span aria-hidden="true">↗</span></a></div>
     </section>
     <ServiceQuestions items={faq} />
   </article>
 </Portfolio>
 <style>
   .offer{max-width:1220px;width:90%;margin:auto;color:var(--sr-ink,#141412);--rule:1px solid #17171a30;--blue:var(--sr-blue,#2340e0)}
-  .offer :is(h1,h2,h3,p,figure){margin:0}
+  .offer :is(h1,h2,h3,p){margin:0}
   .offer :is(h1,h2,h3){text-wrap:balance;font-weight:400;font-family:var(--sr-serif,Georgia,serif);line-height:1.08;letter-spacing:-.04em}
   .offer h1{font-size:clamp(46px,4.8vw,74px)}
-  .offer h2{font-size:clamp(34px,3.3vw,48px)!important;margin-top:20px}
+  .offer h2{font-size:clamp(34px,3.3vw,48px)!important}
   .offer h3{font-size:clamp(24px,2vw,30px)}
   .offer p{line-height:1.62;font-size:17px;color:#504f4c;text-wrap:pretty}
   .offer a{color:inherit;text-decoration:none}
   .offer .label{font:500 13px/1.45 var(--sr-sans,sans-serif);color:var(--blue);letter-spacing:.025em}
   .offer a.label{color:#5b5a56}
-  .offer .category{margin:42px 0 14px}
-  .opening,.approach,.pair-intro,.pair{display:grid;grid-template-columns:1fr 1.12fr;align-items:center;gap:6%;padding-block:clamp(48px,6vw,92px)}
+  .opening a.label{display:inline-block;margin-bottom:32px}
+  .opening,.approach{display:grid;grid-template-columns:1fr 1.12fr;align-items:center;gap:6%;padding-block:clamp(48px,6vw,92px)}
   .offer .deck{font-size:clamp(18px,1.4vw,21px);margin-top:22px}
-  .offer :is(figure img,video){width:100%;height:auto;display:block}
-  .offer video{aspect-ratio:4/3;object-fit:contain;background:#f0edf8}
-  .offer figcaption{margin-top:13px;font-size:14px}
-  .offer figcaption a:hover,.offer a.label:hover{color:var(--blue)}
+  .opening{grid-template-columns:minmax(0,1fr) 30%}
+  .service-mark{width:min(100%,260px);justify-self:center;aspect-ratio:1;background-size:300% 200%;background-repeat:no-repeat;mix-blend-mode:multiply}
+  .offer a.label:hover{color:var(--blue)}
   .actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:30px}
   .offer .inquire{display:inline-flex;gap:20px;align-items:center;justify-content:center;color:white;background:var(--blue);border-radius:0;padding:15px 22px;font-size:16px}
   .offer .inquire:hover{background:#152da9}
@@ -111,10 +91,7 @@ const service = {'@context':'https://schema.org','@type':'Service',hasOfferCatal
   .scope-grid>div:first-child{padding-left:0;border:none}
   .scope-grid>div:last-child{padding-right:0}
   .offer .symbol{display:block;margin-bottom:26px}
-  .offer h3+p,.approach h2+p{margin:14px 0 0}
-  .pair-intro,.pair{padding:0;grid-template-columns:1fr 1fr;align-items:end}
-  .pair{margin-top:38px;gap:20px;align-items:start}
-  .pair figure img{aspect-ratio:4/3;object-fit:contain;background:#f0efec}
+  .offer h3+p{margin:14px 0 0}
   .approach{align-items:start;grid-template-columns: .8fr 1.2fr;gap:10%}
   .approach .inquire{margin-top:26px}
   .roadmap{display:grid;grid-template-columns:34% 1fr;gap:7%}
@@ -123,21 +100,15 @@ const service = {'@context':'https://schema.org','@type':'Service',hasOfferCatal
   .roadmap li+li{margin-top:22px;border-top:var(--rule);padding-top:22px}
   .roadmap strong{font-size:17px;font-weight:500;line-height:1.6;color:var(--blue)}
   @media(max-width:830px){.roadmap,.roadmap li{grid-template-columns:1fr;gap:8px}.roadmap{gap:32px}}
-  .method+.method{border-top:var(--rule);margin-top:30px;padding-top:30px}
-  .method summary{font-size:20px;cursor:pointer;display:flex;justify-content:space-between;gap:16px}
-  .method summary::after{content:"+";color:var(--blue)}
-  .method[open] summary::after{content:"−"}
-  .method p{margin-top:14px}
   @media(max-width:830px){
     .offer{width:calc(100% - 44px)}
-    .opening,.approach,.pair-intro,.pair,.scope-grid{grid-template-columns:1fr;gap:32px}
-    .offer .category{margin-top:28px}
+    .opening,.approach,.scope-grid{grid-template-columns:1fr;gap:32px}
     .offer h1{font-size:clamp(39px,9vw,55px)}
     .scope-grid{margin-top:32px}
     .scope-grid>div{padding:0;border:0;display:grid;grid-template-columns:34px 1fr;column-gap:16px}
     .scope-grid p{grid-column:2}
     .offer .symbol{width:32px;height:32px;margin:0}
-    .pair-intro{gap:18px}
+    .service-mark{display:none}
     .actions{gap:18px}
     .offer p{font-size:16px}
   }
