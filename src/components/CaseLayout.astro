@@ -1,0 +1,7 @@
+---
+import {projectPage} from '../lib/render.js';
+import {companyLinks} from '../lib/links.js';
+const {project}=Astro.props;
+const media=Astro.slots.has('default') ? await Astro.slots.render('default') : undefined;
+---
+<Fragment set:html={companyLinks(projectPage(project,media))} />

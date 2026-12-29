@@ -121,12 +121,12 @@ function projectNotes(p){
   return `<section class="sr-case" aria-label="${esc(p.title)} case study">${block('The brief',paras(n.brief))}${block('What I did',paras(n.did))}${block('The outcome',paras(n.outcome))}${qa}${(n.related||[]).length?block('Related work',list(n.related,x=>x.note)):''}${(n.reading||[]).length?block('Further reading',list(n.reading,x=>x.source)):''}</section>`;
 }
 
-function projectPage(p){
+function projectPage(p, customMedia){
   const next=PROJECTS[(PROJECTS.indexOf(p)+1)%PROJECTS.length];
   const motion=new Set(motionAssets);
   const ordered=[...p.assets.filter(k=>motion.has(k)),...p.assets.filter(k=>!motion.has(k))];
   const links=[...(p.watchLinks||[]),...(p.externalLinks?.length?p.externalLinks:(SOURCES[p.id]?[{label:'View on Behance',url:SOURCES[p.id]}]:[]))];
-  const media=ordered.map((key,i)=>{
+  const media=customMedia ?? ordered.map((key,i)=>{
     const caption=p.captions[p.assets.indexOf(key)]||p.title;
     const ratio=DIM[key][0]/DIM[key][1];
     const full=!['crm-tablet','crm-laptop'].includes(key)&&(motion.has(key)||ratio>1.7||ratio<.65||/overview|typograph|guideline|brief|website|layout|editorial|report|direction|opportunit|capabilit|dashboard|pipeline|landing|presentation/i.test(caption));

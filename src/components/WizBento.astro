@@ -60,9 +60,9 @@ const {group}=Astro.props as {group:keyof typeof groups};
  });
 </script>
 <style>
-.bento{--gap:clamp(10px,1.15vw,18px);display:grid;gap:var(--gap);margin-top:32px}
+.bento{--gap:clamp(10px,1.15vw,18px);display:grid;gap:var(--gap);margin:0}
 .band{display:flex;gap:var(--gap)}
-.tile{position:relative;min-width:0;flex:var(--ratio) 1 0;overflow:hidden;border-radius:clamp(10px,1.2vw,18px);background:#e8f7f7}
+.tile{position:relative;min-width:0;flex:var(--ratio) 1 0;overflow:hidden;background:#e8f7f7}
 .tile video{display:block;width:100%;height:auto;aspect-ratio:var(--ratio);object-fit:contain}
 .expand,:global(.wiz-detail button){border:0;background:#fff;color:#142e32;box-shadow:0 2px 14px #173b4121;border-radius:30px;cursor:pointer;display:grid;place-items:center}
 .expand{position:absolute;right:12px;top:12px;width:40px;height:40px;opacity:.85;transition:opacity .18s}

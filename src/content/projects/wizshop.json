@@ -29,5 +29,19 @@
     "The usual setup compared with WizShop",
     "Mapping store data to an ERP",
     "Four steps to launch"
-  ]
+  ],
+  "page": {
+    "brief": "How do you show a wholesaler that an AI-built storefront can handle their pricing, pack sizes and warehouse rules? I wanted a buyer to see those decisions play out on screen.",
+    "did": [
+      "I opened with a prompt that turns into a furniture storefront. Then I zoomed in on individual interactions, from splitting an order across two warehouses to approving a product update.",
+      "I used stacked numbers to explain pack sizes and a branching route to show where an order goes. The two launch films take different starting points. Just Ask opens with the people behind the products. Say It follows a request through to a working storefront."
+    ],
+    "related": [
+      {
+        "href": "/project/wizcrm/",
+        "label": "WizCRM",
+        "note": "Website design and product visuals for WizCommerce"
+      }
+    ]
+  }
 }
