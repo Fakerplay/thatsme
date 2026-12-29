@@ -43,5 +43,11 @@
         "note": "Website design and product visuals for WizCommerce"
       }
     ]
-  }
+  },
+  "externalLinks": [
+    {
+      "label": "View live website",
+      "url": "https://wizcommerce.com/product/b2b-ecommerce-platform/"
+    }
+  ]
 }
