@@ -1,4 +1,5 @@
 ---
+import WizBento from './WizBento.astro';
 const sections=[
   ['A store takes shape','I opened with a prompt and let the storefront build around it. The changing photography, navigation and product cards show what a wholesaler can create before the page asks them to read a feature list.',[['01','From a prompt to a furniture storefront']]],
   ['Where buyers get stuck','For wholesale buyers, a catalogue is only part of the job. They need their own prices and a way to order. I put the two setup processes side by side so buyers could compare the work involved at a glance.',[['03','The usual way vs WizShop']]],
@@ -14,11 +15,21 @@ const sections=[
 <h1>WizShop</h1>
 <p>I designed the website, product animations and two launch films for WizShop at WizCommerce. The challenge was showing wholesalers how an AI-built store could handle the way their customers actually buy.</p>
 <small>Art direction · Website design · Motion design &nbsp; / &nbsp; 2026</small></header>
-{sections.map(([heading,copy,clips])=><section>
+<WizBento group="opening" />
+{sections.map(([heading,copy,clips])=><Fragment>
+{heading==='Going live, up close' && <section>
+<div class="intro"><h2>Wholesale in detail</h2><p>I zoomed in on the moments that change an order. A buyer sees two warehouses fulfil one request, a minimum pack size changes the quantity, and a missing price stops checkout.</p></div>
+<WizBento group="details" />
+</section>}
+{heading==='Two launch films' && <section>
+<div class="intro"><h2>Motion studies</h2><p>I tried four ways to make an invisible process visible. Stacked numbers count packs, a route branches across warehouses, a dial tracks a scan, and search terms line up in perspective.</p></div>
+<WizBento group="motion" />
+</section>}
+<section>
 <div class="intro"><h2>{heading}</h2><p>{copy}</p></div>
 <div class="clips">{clips.map(([id,label])=><figure>
 {id==='campaign'||id==='checks' ? <img src={'/assets/wizshop/'+id+'.webp'} width="2048" height="1536" alt={label} loading="lazy" decoding="async" /> : <video src={'/assets/wizshop/'+id+'.webm'} poster={'/assets/wizshop/'+id+'.webp'} aria-label={label} width="1600" height={id==='Just'?900:id==='Say'?1000:id==='Section'?1022:1200} controls={id==='Just'||id==='Say'} muted={id!=='Just'&&id!=='Say'} loop={id!=='Just'&&id!=='Say'} playsinline preload="none"></video>}
-<figcaption>{label}</figcaption></figure>)}</div></section>)}
+<figcaption>{label}</figcaption></figure>)}</div></section></Fragment>)}
 <nav><a href="/project/wizcrm/">Explore WizCRM ↗</a><a href="/contact/">Discuss a project ↗</a></nav>
 </article>
 <script>
