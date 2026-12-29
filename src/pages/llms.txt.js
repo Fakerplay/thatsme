@@ -19,6 +19,7 @@ Works remotely with teams in the US, Australia and India.
 ## Work
 - [Selected work](${origin}work/)
 - [Case studies](${origin}studies/)
+- [WizShop](${origin}project/wizshop/) — Website design, product motion and two launch films for WizShop, WizCommerce’s B2B storefront builder for wholesalers.
 - [WizCRM](${origin}project/wizcrm/): landing page and product visuals for WizCommerce's AI CRM for distributors and wholesalers. 60 new leads from September to November. Live page: https://wizcommerce.com/product/ai-crm-for-distributors-and-wholesalers/
 - [WizCommerce benchmark report](${origin}project/benchmark-report/): art direction, editorial design and charts for a 50-page report on B2B wholesale commerce, plus its download landing page. 150 downloads after the September launch. Live report: https://wizcommerce.com/templates/b2b-ecommerce-benchmark-report-2026/
 - [Ecolab](${origin}project/ecolab/): visual design and design direction for films, event screens and internal showcases, including Spark Growth and RELIGHT (in-house, Senior Marketing Visual Designer, 2025–26). Recognised by stakeholders, with increased engagement with the Creative Team.

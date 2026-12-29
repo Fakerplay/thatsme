@@ -1,0 +1,45 @@
+---
+const sections=[
+  ['A store takes shape','I opened with a prompt and let the storefront build around it. The changing photography, navigation and product cards show what a wholesaler can create before the page asks them to read a feature list.',[['01','From a prompt to a furniture storefront']]],
+  ['Where buyers get stuck','For wholesale buyers, a catalogue is only part of the job. They need their own prices and a way to order. I paired the friction points with a side-by-side view of the setup process.',[['02','Why B2B websites lose orders'],['03','The usual way vs WizShop']]],
+  ['One decision at a time','In the close-up, motion sets the reading order. Each card gets a moment on its own before the comparison comes into view.',[['Section','The comparison sequence in detail']]],
+  ['Behind the storefront','I used the integration agent to show how customer records and price lists move between the store and an ERP. The page closes with the four steps a team takes to go live.',[['04','Mapping data with the AI integration agent'],['05','Taking a store live']]],
+  ['Two launch films','Just Ask starts with the people behind the products. Say It starts with a request and follows the storefront as it changes, right down to adding a quote form.',[['Just','Just Ask'],['Say','Say It']]]
+] as const;
+---
+<article class="ws">
+<header><a href="/work/">← All work</a>
+<h1>WizShop</h1>
+<p>I designed the website, product animations and two launch films for WizShop at WizCommerce. The challenge was showing wholesalers how an AI-built store could handle the way their customers actually buy.</p>
+<small>Art direction · Website design · Motion design &nbsp; / &nbsp; 2026</small></header>
+{sections.map(([heading,copy,clips],i)=><section>
+<div class="intro"><h2>{heading}</h2><p>{copy}</p></div>
+<div class="clips">{clips.map(([id,label])=><figure>
+<video src={'/assets/wizshop/'+id+'.webm'} poster={'/assets/wizshop/'+id+'.webp'} aria-label={label} width="1600" height={id==='Just'?900:id==='Say'?1000:id==='Section'?1022:1200} controls={i===4} muted={i!==4} loop={i!==4} playsinline preload="none"></video>
+<figcaption>{label}</figcaption></figure>)}</div></section>)}
+<nav><a href="/project/wizcrm/">Explore WizCRM ↗</a><a href="/contact/">Discuss a project ↗</a></nav>
+</article>
+<script>
+ document.querySelectorAll<HTMLVideoElement>('.ws video[loop]').forEach(v=>{
+   if(matchMedia('(prefers-reduced-motion: reduce)').matches)v.controls=true;
+   v.addEventListener('click',()=>{if(!v.controls){v.controls=true;v.pause()}});
+   v.tabIndex=0;
+   v.addEventListener('focus',()=>{v.controls=true});
+ });
+</script>
+<style>
+.ws{width:min(91%,1320px);margin:clamp(70px,10vw,160px) auto}
+.ws h1{font:inherit;font-size:clamp(60px,11vw,160px);letter-spacing:-.065em;line-height:1;margin:36px 0 22px}
+.ws p{font-size:clamp(17px,1.55vw,23px);line-height:1.45;max-width:57ch;margin:0}
+.ws small{display:block;margin-top:24px;font-size:15px}
+.ws section,.ws nav{margin-top:clamp(56px,7vw,110px);padding-top:26px;border-top:1px solid #8886}
+.intro,.clips{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:24px}
+.intro{margin-bottom:34px}
+.ws h2{font-size:clamp(30px,3.6vw,55px);line-height:1.08;letter-spacing:-.04em;margin:0;font-weight:500}
+.ws figure{margin:0;min-width:0}
+.ws video{display:block;width:100%;height:auto}
+.ws figcaption{margin-top:12px;font-size:15px}
+.ws nav{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.ws a{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:760px){.intro,.clips{grid-auto-flow:row;gap:20px}}
+</style>

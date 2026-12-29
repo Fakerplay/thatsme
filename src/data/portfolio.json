@@ -1,5 +1,10 @@
 {
   "A": {
+    "wizshop": "assets/wizshop/01.webp",
+    "wizshop-02": "assets/wizshop/02.webp",
+    "wizshop-03": "assets/wizshop/03.webp",
+    "wizshop-04": "assets/wizshop/04.webp",
+    "wizshop-05": "assets/wizshop/05.webp",
     "bhabha": "assets/bhabha.webp",
     "ecolab": "assets/ecolab1.webp",
     "solaris": "assets/solaris0.webp",
@@ -317,6 +322,11 @@
     }
   ],
   "DIM": {
+    "wizshop": [1200, 900],
+    "wizshop-02": [1200, 900],
+    "wizshop-03": [1200, 900],
+    "wizshop-04": [1200, 900],
+    "wizshop-05": [1200, 900],
     "bhabha": [
       1536,
       1024

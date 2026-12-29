@@ -1,0 +1,35 @@
+{
+  "id": "wizshop",
+  "title": "WizShop",
+  "type": "Website & launch films",
+  "category": "Web & digital",
+  "industry": "B2B SaaS",
+  "year": "2026",
+  "role": "Art direction, web design & motion",
+  "summary": "Website design, product motion and two launch films for WizShop, WizCommerce’s B2B storefront builder for wholesalers.",
+  "desc": "Website design, product motion and two launch films for WizShop, WizCommerce’s B2B storefront builder for wholesalers.",
+  "lead": "Website design, product motion and two launch films for WizShop, WizCommerce’s B2B storefront builder for wholesalers.",
+  "body": "Website design, product motion and two launch films for WizShop, WizCommerce’s B2B storefront builder for wholesalers.",
+  "metaDescription": "Website design, product motion and two launch films for WizShop, WizCommerce’s B2B storefront builder for wholesalers.",
+  "tags": [
+    "Website design",
+    "Motion design",
+    "Art direction"
+  ],
+  "color": "#b4eee6",
+  "order": -1,
+  "assets": [
+    "wizshop",
+    "wizshop-02",
+    "wizshop-03",
+    "wizshop-04",
+    "wizshop-05"
+  ],
+  "captions": [
+    "Building a wholesale storefront with AI",
+    "Where wholesale buyers get stuck",
+    "The usual setup compared with WizShop",
+    "Mapping store data to an ERP",
+    "Four steps to launch"
+  ]
+}
