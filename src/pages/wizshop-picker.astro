@@ -1,0 +1,54 @@
+---
+import {choices,selected} from '../lib/wizshop-home.js';
+import data from '../data/portfolio.json';
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>WizShop carousel | Studio Shubham</title></head>
+<body><main>
+<header>Studio Shubham &nbsp; / &nbsp; Homepage <a href="/" target="_blank">View live site ↗</a></header>
+<h1>WizShop carousel</h1>
+<p>Select the slides to show. Use the arrows to change their order. The first slide leads the carousel.</p>
+<div class="tools"><strong id="count"></strong><button id="reset">Reset to live</button><button id="copy">Copy selection</button></div>
+<div id="status" role="status">Edits stay in this browser until you publish.</div>
+<div id="grid" data-live={JSON.stringify(selected.map(s=>s.name))}>
+{choices.map(({key,name})=><article data-name={name}>
+<label><img src={'/'+data.A[key]} alt="" width="400" height="300"/><span><input type="checkbox" />{name}</span></label>
+<footer><b></b><button aria-label={'Move '+name+' earlier'}>←</button><button aria-label={'Move '+name+' later'}>→</button></footer>
+</article>)}
+</div>
+<h2>Preview</h2><div id="preview"></div>
+<h2>Publish your selection</h2>
+<p>Copy the list, then <a href="https://github.com/Fakerplay/thatsme/edit/main/src/data/wizshop-home.txt" target="_blank" rel="noopener">open the homepage list on GitHub ↗</a>. Replace the entire list with your selection and commit to main. If GitHub requires a pull request, merge it to publish.</p>
+<textarea readonly aria-label="Selected slides in order"></textarea>
+<button id="copy2">Copy selection</button>
+</main>
+<script is:inline>
+const el=id=>document.getElementById(id),grid=el('grid'),cards=[...grid.children],live=JSON.parse(grid.dataset.live),key='wizshop-draft-v1',list=document.querySelector('textarea');
+let picks=live.slice();
+try{const saved=JSON.parse(localStorage.getItem(key));if(saved?.length&&saved.every(s=>cards.some(c=>c.dataset.name===s))&&new Set(saved).size===saved.length)picks=saved}catch{}
+function draw(){
+ const changed=JSON.stringify(picks)!==JSON.stringify(live);
+ el('status').textContent=changed?'Draft saved in this browser. The live site is unchanged.':'Matches the published selection.';
+ try{if(changed)localStorage.setItem(key,JSON.stringify(picks));else localStorage.removeItem(key)}catch{el('status').textContent='Browser storage unavailable. Copy your selection before leaving.'}
+ el('count').textContent=picks.length+' of '+cards.length+' selected';
+ el('reset').disabled=!changed;
+ list.value=picks.join('\n');
+ el('preview').replaceChildren();
+ const ordered=[...picks,...cards.map(c=>c.dataset.name).filter(n=>!picks.includes(n))];
+ ordered.forEach((name,i)=>{
+ const c=cards.find(c=>c.dataset.name===name),on=i<picks.length,cb=c.querySelector('input'),[left,right]=c.querySelectorAll('button');
+ grid.append(c);cb.checked=on;cb.disabled=on&&picks.length===1;c.querySelector('b').textContent=on?(i===0?'01 · First':String(i+1).padStart(2,'0')):'Hidden';
+ left.disabled=!on||i===0;right.disabled=!on||i===picks.length-1;
+ cb.onchange=()=>{picks=cb.checked?[...picks,name]:picks.filter(s=>s!==name);draw();cb.focus({preventScroll:true})};
+ const move=d=>{[picks[i],picks[i+d]]=[picks[i+d],picks[i]];draw()};
+ left.onclick=()=>move(-1);right.onclick=()=>move(1);
+ if(on){const img=c.querySelector('img').cloneNode();img.alt=name;el('preview').append(img)}
+ });
+}
+el('reset').onclick=()=>{picks=live.slice();draw()};
+el('copy').onclick=el('copy2').onclick=async()=>{try{await navigator.clipboard.writeText(list.value);el('status').textContent='Selection copied. Paste it into the GitHub list.';el('copy2').textContent='Copied';setTimeout(()=>el('copy2').textContent='Copy selection',2000)}catch{list.focus();list.select();el('status').textContent='Press Command+C or Ctrl+C to copy.'}};
+draw();
+</script>
+<style is:global>
+*{box-sizing:border-box}body{margin:0;background:#f7f8f5;color:#132e30;font:16px/1.5 system-ui}main{max-width:1140px;margin:auto;padding:32px 5% 80px}header,.tools,footer,span{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:1px solid #cad6d5;padding-bottom:22px;font-weight:600}a{color:#00686d}h1,h2{font:normal clamp(40px,6vw,76px)/1 Georgia;letter-spacing:-.05em;margin:44px 0 16px}h2{font-size:36px}p{max-width:70ch}.tools{margin-top:28px}strong,b{margin-right:auto}button{border:1px solid #cad6d5;background:white;border-radius:24px;padding:10px 16px;font:inherit;color:inherit;cursor:pointer}button:disabled{opacity:.4;cursor:default}#copy,#copy2,button:enabled:hover{background:#105759;color:white}#status{font-size:14px;margin:12px 0 22px;color:#466566}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:18px}article{border-radius:16px;background:white;overflow:hidden;border:1px solid #dae3df}article:has(:checked){border-color:#448886}label{cursor:pointer}img{width:100%;height:auto;display:block}article:not(:has(:checked)) img{opacity:.5}span,footer{padding:14px;font-weight:600}footer{padding-top:0;color:#116166}footer button{padding:5px 13px}input{accent-color:#00686d;width:20px;height:20px;margin:0}#preview{display:flex;overflow:auto;gap:16px;padding-bottom:12px}#preview img{width:min(80%,360px);flex:none}textarea{width:100%;height:210px;padding:14px;border:1px solid #cad6d5;border-radius:12px;font:16px/1.25 system-ui;margin-bottom:12px}
+</style></body></html>
