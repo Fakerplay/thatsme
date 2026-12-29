@@ -5,7 +5,7 @@ export const serviceQuestions = [
   },
   {
     question: 'Can you redesign my site without changing platforms?',
-    answer: 'Yes. I can design around your current CMS and hand responsive Figma files to your developers for implementation. If you want me to handle the build too, I offer Framer development.'
+    answer: 'Yes. I can design around your current CMS and hand responsive Figma files to your developers for implementation. If you want me to handle the build too, I can build and publish the website in Framer.'
   },
   {
     question: 'Can you make a launch film from a screen recording?',

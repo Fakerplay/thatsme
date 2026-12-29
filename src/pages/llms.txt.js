@@ -2,15 +2,16 @@ import {offers} from '../lib/launch-services.js';
 import { origin } from '../lib/seo.js';
 import { tools } from '../lib/tools.js';
 
-const content = `# Shubham Shinde
+const content = `# Studio Shubham — Shubham Shinde
 
-> Studio Shubham is one designer, Shubham Shinde, who directs the work and makes it. He designs brands, websites and launch films for founder-led teams in B2B SaaS, fintech and wealth management. He is a design lead and art director with 7+ years across SaaS, film and brand work, leads design at WizCommerce (B2B commerce software) and takes a small number of freelance projects.
+> Studio Shubham is an independent design studio by Shubham Shinde, for founder-led brands. Shubham offers editable Figma files or a website built and published in Framer. He designs brands, websites and launch films for founder-led teams in B2B SaaS, fintech and wealth management. He is a design lead and art director with 7+ years across SaaS, film and brand work, leads design at WizCommerce (B2B commerce software) and takes a small number of freelance projects.
 
 Portfolio: ${origin}
 Email: shubhamshinde52@gmail.com
 Works remotely with teams in the US, Australia and India.
 
 ## About
+- [Working with US founders](${origin}design-studio-for-us-startups/)
 - [About Shubham](${origin}about/): background, career and selected experience
 - [Résumé](${origin}Shubham-Shinde-Resume.html)
 - [Contact](${origin}contact/): how to share a short project brief
