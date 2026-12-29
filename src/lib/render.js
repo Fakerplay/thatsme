@@ -1,3 +1,4 @@
+import {selected as wizHome} from './wizshop-home.js';
 import motionAssets from '../data/motion-assets.json';
 import mobileMedia from '../data/mobile-media.json';
 import webMedia from '../data/web-media.json';
@@ -63,15 +64,7 @@ function footer(){return `<footer class="portfolio-footer" aria-label="Portfolio
 
 function homeGallery(p){
  if(p.id==='wizshop'){
-   const slides=[
-     [p.assets[0],p.captions[0]],
-     ['wizshop-detail-02','Syncing price lists from NetSuite'],
-     ['wizshop-campaign','Win-back campaign for inactive retailers'],
-     ['wizshop-detail-04','Switching the store from draft to live'],
-     ['wizshop-checks','Daily storefront checks'],
-     ['wizshop-detail-05','Preparing a spring restock email with WizAgents'],
-     ...p.assets.slice(1).map((key,i)=>[key,p.captions[i+1]])
-   ];
+   const slides=wizHome.map(s=>[s.key,s.caption]);
    return gallery({...p,assets:slides.map(([key])=>key),captions:slides.map(([,caption])=>caption)});
  }
  const excluded=HOME_MEDIA_EXCLUSIONS[p.id]||[];if(excluded.length){const indices=p.assets.map((key,i)=>i).filter(i=>!excluded.includes(p.assets[i]));p={...p,assets:indices.map(i=>p.assets[i]),captions:indices.map(i=>p.captions[i])};}if(p.id==='benchmark-report'){return gallery({...p,assets:["original-benchmark-insight", "original-benchmark-criteria", "benchmark-poster-orders", "benchmark-poster-images", "benchmark-poster-seats", "benchmark-data", "benchmark-contents"],captions:["Data to insight \u2014 animated report introduction", "Benchmark criteria \u2014 motion sequence", "Digital order capture \u2014 animated poster", "Product images \u2014 animated poster", "Rep seats \u2014 animated poster", "Benchmark charts and company overview", "Contents and introduction \u2014 editorial layout"]})}return gallery(p.id==='wizcrm'?{...p,assets:["original-crm-features", "original-crm-home-copilot", "crm-home-pipeline", "crm-home-dashboard", "crm-home-desktop", "crm-home-features"],captions:["WizCRM — feature animation", "AI copilot and deal pipeline — motion study", "Deals pipeline — product visual", "Accounts, activities and reporting — product visual", "WizCRM — desktop landing page", "WizCRM — core capability illustrations"]}:p)}
