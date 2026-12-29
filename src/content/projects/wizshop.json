@@ -20,14 +20,12 @@
   "order": -1,
   "assets": [
     "wizshop",
-    "wizshop-02",
     "wizshop-03",
     "wizshop-04",
     "wizshop-05"
   ],
   "captions": [
     "Building a wholesale storefront with AI",
-    "Where wholesale buyers get stuck",
     "The usual setup compared with WizShop",
     "Mapping store data to an ERP",
     "Four steps to launch"
